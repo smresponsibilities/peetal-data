@@ -1,0 +1,1039 @@
+{
+  "reviewDate": "2026-11-19",
+  "notice": "Source discovery and documentation support only. Reading a source does not verify a supplier, product, tax treatment or laboratory scope. Recheck current official guidance before acting.",
+  "sources": [
+    {
+      "id": "dk-customs",
+      "title": "Online shopping outside the EU",
+      "publisher": "Danish Customs Agency",
+      "url": "https://toldst.dk/en-us/individuals/online-shopping/online-shopping-outside-the-eu",
+      "countries": [
+        "Denmark"
+      ],
+      "topics": [
+        "imports",
+        "gifting"
+      ],
+      "sourceType": "government",
+      "checkedAt": "2026-11-18",
+      "accessStatus": "content-reviewed",
+      "supports": "Official starting point for Danish consumer import charges and online purchases.",
+      "limitations": "Consumer guidance; confirm shipment type, current rules and business-import requirements. No rates copied into calculations."
+    },
+    {
+      "id": "no-purchases",
+      "title": "Purchases from abroad",
+      "publisher": "Norwegian Tax Administration",
+      "url": "https://www.skatteetaten.no/en/person/duties/purchases-from-abroad/",
+      "countries": [
+        "Norway"
+      ],
+      "topics": [
+        "imports",
+        "gifting"
+      ],
+      "sourceType": "government",
+      "checkedAt": "2026-11-18",
+      "accessStatus": "content-reviewed",
+      "supports": "Explains foreign online purchases, VAT collection and potential carrier clearance charges.",
+      "limitations": "Check current VOEC conditions and shipment eligibility. Does not establish any merchant's registration."
+    },
+    {
+      "id": "no-voec",
+      "title": "VOEC register of online shops and marketplaces",
+      "publisher": "Norwegian Tax Administration",
+      "url": "https://www.skatteetaten.no/en/person/duties/purchases-from-abroad/nettbutikker-og-e-markedsplasser-som-er-registrert-i-voec-registeret/",
+      "countries": [
+        "Norway"
+      ],
+      "topics": [
+        "imports",
+        "supplier-checks"
+      ],
+      "sourceType": "government",
+      "checkedAt": "2026-11-18",
+      "accessStatus": "content-reviewed",
+      "supports": "Official lookup route for VOEC registration.",
+      "limitations": "Register changes. No individual seller lookup or Vedic Hearth registration verification performed."
+    },
+    {
+      "id": "se-customs",
+      "title": "Shopping online",
+      "publisher": "Swedish Customs",
+      "url": "https://www.tullverket.se/en/startpage/private/online/shoppingonline.4.311bf4f016e69d6ea0d3f2.html",
+      "countries": [
+        "Sweden"
+      ],
+      "topics": [
+        "imports",
+        "gifting"
+      ],
+      "sourceType": "government",
+      "checkedAt": "2026-11-18",
+      "accessStatus": "content-reviewed",
+      "supports": "Official route to Swedish online-import rules and current duties and fees.",
+      "limitations": "Rules depend on dispatch country and goods. Recheck current page; no thresholds or fixed fees embedded."
+    },
+    {
+      "id": "fi-customs",
+      "title": "Declare your parcel",
+      "publisher": "Finnish Customs",
+      "url": "https://tulli.fi/en/declare-your-parcel",
+      "countries": [
+        "Finland"
+      ],
+      "topics": [
+        "imports",
+        "gifting"
+      ],
+      "sourceType": "government",
+      "checkedAt": "2026-11-18",
+      "accessStatus": "partial",
+      "supports": "Official parcel declaration entry point, identified by search and cached page access.",
+      "limitations": "Live reader encountered an access challenge and a later fetch returned 403. Detailed current rules were not reviewed; open official guidance manually."
+    },
+    {
+      "id": "is-imports",
+      "title": "Paying import charges on shipments to Iceland",
+      "publisher": "Island.is",
+      "url": "https://island.is/en/import-charges-on-shipments-to-iceland",
+      "countries": [
+        "Iceland"
+      ],
+      "topics": [
+        "imports",
+        "gifting"
+      ],
+      "sourceType": "government",
+      "checkedAt": "2026-11-18",
+      "accessStatus": "content-reviewed",
+      "supports": "Explains shipment declarations, import-charge responsibility and conditional private-gift treatment.",
+      "limitations": "Reader content was accessible; another fetch returned 403. Do not apply private-gift conditions to purchases or corporate shipments automatically."
+    },
+    {
+      "id": "eu-trade-assistant",
+      "title": "My Trade Assistant for Goods",
+      "publisher": "European Commission",
+      "url": "https://trade.ec.europa.eu/access-to-markets/en/my-trade-assistant",
+      "countries": [
+        "European Union",
+        "Denmark",
+        "Finland",
+        "Sweden"
+      ],
+      "topics": [
+        "imports",
+        "procurement"
+      ],
+      "sourceType": "government",
+      "checkedAt": "2026-11-18",
+      "accessStatus": "partial",
+      "supports": "Official lookup entry point for goods trade requirements.",
+      "limitations": "Interactive results require product classification, origin and destination; no tariff query was executed. Norway and Iceland require their own official guidance."
+    },
+    {
+      "id": "epch-members",
+      "title": "Handicraft exporter member directory",
+      "publisher": "Export Promotion Council for Handicrafts",
+      "url": "https://www.epch.in/member",
+      "countries": [
+        "India"
+      ],
+      "topics": [
+        "supplier-checks",
+        "procurement"
+      ],
+      "sourceType": "trade-body",
+      "checkedAt": "2026-11-18",
+      "accessStatus": "content-reviewed",
+      "supports": "Official council directory entry point for candidate exporter research.",
+      "limitations": "Membership or directory inclusion does not establish capacity, quality, origin, certification or current trading status. Individual listings were not verified."
+    },
+    {
+      "id": "epch-countries",
+      "title": "Country-specific export information",
+      "publisher": "Export Promotion Council for Handicrafts",
+      "url": "https://www.epch.in/country-specific",
+      "countries": [
+        "India"
+      ],
+      "topics": [
+        "imports",
+        "procurement"
+      ],
+      "sourceType": "trade-body",
+      "checkedAt": "2026-11-18",
+      "accessStatus": "content-reviewed",
+      "supports": "Council-organised country research and export-information entry point.",
+      "limitations": "Check dates and follow current destination authorities. Archived council documents may be outdated."
+    },
+    {
+      "id": "epch-new-exporter",
+      "title": "Export guidelines for beginners",
+      "publisher": "Export Promotion Council for Handicrafts",
+      "url": "https://www.epch.in/guidelines-new-exporter",
+      "countries": [
+        "India"
+      ],
+      "topics": [
+        "procurement",
+        "supplier-checks"
+      ],
+      "sourceType": "trade-body",
+      "checkedAt": "2026-11-18",
+      "accessStatus": "content-reviewed",
+      "supports": "Exporter preparation and documentation research route.",
+      "limitations": "Reference guidance only; confirm current requirements with the issuing authority and actual transaction parties."
+    },
+    {
+      "id": "mhsc",
+      "title": "Metal Handicrafts Service Centre",
+      "publisher": "Metal Handicrafts Service Centre",
+      "url": "https://www.metalfinishanddesign.in/",
+      "countries": [
+        "India"
+      ],
+      "topics": [
+        "testing",
+        "procurement"
+      ],
+      "sourceType": "institution",
+      "checkedAt": "2026-11-18",
+      "accessStatus": "content-reviewed",
+      "supports": "Institution describes metal finishing, testing, research and design services.",
+      "limitations": "Service and accreditation statements are the institution's own. Confirm current laboratory scope, method, validity, price and availability separately."
+    },
+    {
+      "id": "nabl-search",
+      "title": "Find an accredited laboratory",
+      "publisher": "NABL / Quality Council of India",
+      "url": "https://nabl-india.org/lab-accreditation/",
+      "countries": [
+        "India"
+      ],
+      "topics": [
+        "testing",
+        "supplier-checks"
+      ],
+      "sourceType": "accreditation-body",
+      "checkedAt": "2026-11-18",
+      "accessStatus": "content-reviewed",
+      "supports": "Search route for laboratory certificates, validity and accredited scope.",
+      "limitations": "No individual laboratory's scope or certificate verified here. Match the precise material, method and test to the current certificate."
+    },
+    {
+      "id": "eu-food-contact",
+      "title": "Food contact materials legislation",
+      "publisher": "European Commission",
+      "url": "https://food.ec.europa.eu/food-safety/chemical-safety/food-contact-materials/legislation_en",
+      "countries": [
+        "European Union",
+        "Denmark",
+        "Finland",
+        "Sweden"
+      ],
+      "topics": [
+        "food-contact",
+        "documentation"
+      ],
+      "sourceType": "government",
+      "checkedAt": "2026-11-18",
+      "accessStatus": "content-reviewed",
+      "supports": "Framework, manufacturing practice, documentation and material-specific legislation reference.",
+      "limitations": "Material-specific and national rules require review. Plastic-specific documentation requirements must not be applied automatically to peetal cookware. No product compliance determination."
+    },
+    {
+      "id": "edqm-metals",
+      "title": "Metals and alloys used in food contact materials and articles",
+      "publisher": "EDQM / Council of Europe",
+      "url": "https://www.edqm.eu/en-US/metals-and-alloys-used-in-food-contact-materials-and-articles",
+      "countries": [
+        "Europe"
+      ],
+      "topics": [
+        "food-contact",
+        "testing",
+        "documentation"
+      ],
+      "sourceType": "intergovernmental",
+      "checkedAt": "2026-11-18",
+      "accessStatus": "content-reviewed",
+      "supports": "Publisher's overview of the metals and alloys technical guide for manufacturers and regulators.",
+      "limitations": "Overview reviewed, not the complete guide or a test report. Guidance is not a product certificate or proof of compliance in every jurisdiction."
+    },
+    {
+      "id": "cci-metals",
+      "title": "Care of metal objects: conservation resources",
+      "publisher": "Canadian Conservation Institute",
+      "url": "https://www.canada.ca/en/conservation-institute/services/care-objects/metals.html",
+      "countries": [
+        "Canada"
+      ],
+      "topics": [
+        "conservation",
+        "documentation"
+      ],
+      "sourceType": "government",
+      "checkedAt": "2026-11-18",
+      "accessStatus": "content-reviewed",
+      "supports": "Professional conservation references for metal collections, storage and corrosion.",
+      "limitations": "Museum-object care does not establish food-contact safety or authorize cookware cleaning chemicals, coatings or home repair."
+    },
+    {
+      "id": "lme-data",
+      "title": "Reports and data",
+      "publisher": "London Metal Exchange",
+      "url": "https://www.lme.com/market-data/reports-and-data/",
+      "countries": [
+        "Global"
+      ],
+      "topics": [
+        "metal-prices",
+        "quote-comparison"
+      ],
+      "sourceType": "exchange",
+      "checkedAt": "2026-11-18",
+      "accessStatus": "content-reviewed",
+      "supports": "Explains available exchange reports and delayed versus near-real-time data routes.",
+      "limitations": "No prices imported. Exchange metal contracts differ from local scrap, alloy and finished-goods quotations. Licensing and redistribution rights need separate review."
+    },
+    {
+      "id": "fiskars-museum",
+      "title": "Fiskars Museum",
+      "publisher": "Fiskars Museum",
+      "url": "https://fiskarsmuseum.fi/en/front-page/",
+      "countries": [
+        "Finland"
+      ],
+      "topics": [
+        "craft-history",
+        "museums"
+      ],
+      "sourceType": "museum",
+      "checkedAt": "2026-11-18",
+      "accessStatus": "content-reviewed",
+      "supports": "Museum's own reference point for Fiskars ironworks history and collections.",
+      "limitations": "Museum reference, not a current workshop, supplier endorsement or evidence of food-contact suitability."
+    },
+    {
+      "id": "fiskars-village",
+      "title": "Fiskars Museum visitor reference",
+      "publisher": "Fiskars Village",
+      "url": "https://fiskarsvillage.fi/en/experiences/fiskars-museum/",
+      "countries": [
+        "Finland"
+      ],
+      "topics": [
+        "craft-history",
+        "museums"
+      ],
+      "sourceType": "operator",
+      "checkedAt": "2026-11-18",
+      "accessStatus": "content-reviewed",
+      "supports": "Village operator's museum and ironworks visitor reference.",
+      "limitations": "Operator information, not independent corroboration. Confirm opening times separately; no workshop availability claim."
+    },
+    {
+      "id": "fiskars-erih",
+      "title": "Fiskars Museum industrial heritage reference",
+      "publisher": "European Route of Industrial Heritage",
+      "url": "https://www.erih.net/i-want-to-go-there/site/fiskars-museum",
+      "countries": [
+        "Finland"
+      ],
+      "topics": [
+        "craft-history",
+        "museums"
+      ],
+      "sourceType": "heritage-network",
+      "checkedAt": "2026-11-18",
+      "accessStatus": "content-reviewed",
+      "supports": "Additional institutional context for Fiskars ironworks and museum history.",
+      "limitations": "Industrial heritage context does not establish a present-day supplier or verify any metal article."
+    },
+    {
+      "id": "skultuna-history",
+      "title": "About Skultuna",
+      "publisher": "Skultuna 1607",
+      "url": "https://skultuna.com/en-eu/pages/about",
+      "countries": [
+        "Sweden"
+      ],
+      "topics": [
+        "craft-history",
+        "maker-research"
+      ],
+      "sourceType": "manufacturer",
+      "checkedAt": "2026-11-18",
+      "accessStatus": "content-reviewed",
+      "supports": "Manufacturer's own account of its brass-foundry history and location.",
+      "limitations": "Commercial self-description, not independent supplier verification, authentication or confirmation of order capacity."
+    },
+    {
+      "id": "unesco-thatheras",
+      "title": "Thatheras of Jandiala Guru utensil-making craft",
+      "publisher": "UNESCO Intangible Cultural Heritage",
+      "url": "https://ich.unesco.org/en/RL/traditional-brass-and-copper-craft-of-utensil-making-among-the-thatheras-of-jandiala-guru-punjab-india-00845",
+      "countries": [
+        "India"
+      ],
+      "topics": [
+        "craft-history",
+        "provenance"
+      ],
+      "sourceType": "intergovernmental",
+      "checkedAt": "2026-11-18",
+      "accessStatus": "content-reviewed",
+      "supports": "Primary reference for the inscribed utensil-making tradition.",
+      "limitations": "Heritage inscription does not certify a particular maker, product, origin claim or commercial offer."
+    },
+    {
+      "id": "uk-imports",
+      "title": "Tax and customs for goods sent from abroad",
+      "publisher": "UK Government",
+      "url": "https://www.gov.uk/goods-sent-from-abroad",
+      "countries": [
+        "United Kingdom"
+      ],
+      "topics": [
+        "imports",
+        "gifting"
+      ],
+      "sourceType": "government",
+      "checkedAt": "2026-11-18",
+      "accessStatus": "content-reviewed",
+      "supports": "Official starting point for postal and courier imports into the UK.",
+      "limitations": "Great Britain and Northern Ireland rules differ. Check dispatch country, shipment type and current requirements."
+    },
+    {
+      "id": "uk-gifts",
+      "title": "Duties and import VAT on gifts",
+      "publisher": "HM Revenue & Customs",
+      "url": "https://www.gov.uk/guidance/import-vat-and-customs-duty-on-gifts",
+      "countries": [
+        "United Kingdom"
+      ],
+      "topics": [
+        "imports",
+        "gifting"
+      ],
+      "sourceType": "government",
+      "checkedAt": "2026-11-18",
+      "accessStatus": "content-reviewed",
+      "supports": "Explains conditions for private gifts and distinguishes purchases delivered as gifts.",
+      "limitations": "A retail purchase sent to a recipient is not automatically a customs gift. No exemption or numeric threshold applied by the plugin."
+    },
+    {
+      "id": "us-personal-imports",
+      "title": "Clearing personal goods purchased overseas",
+      "publisher": "US Customs and Border Protection",
+      "url": "https://www.help.cbp.gov/s/article/Article-1135?language=en_US",
+      "countries": [
+        "United States"
+      ],
+      "topics": [
+        "imports",
+        "gifting"
+      ],
+      "sourceType": "government",
+      "checkedAt": "2026-11-18",
+      "accessStatus": "partial",
+      "supports": "Official help article identified by search for personal import procedures.",
+      "limitations": "Search text was available but direct reading returned only a page shell. Detailed current procedures and eligibility not reviewed."
+    },
+    {
+      "id": "au-online",
+      "title": "Buying online",
+      "publisher": "Australian Border Force",
+      "url": "https://www.abf.gov.au/buying-online/buying-online",
+      "countries": [
+        "Australia"
+      ],
+      "topics": [
+        "imports",
+        "gifting"
+      ],
+      "sourceType": "government",
+      "checkedAt": "2026-11-18",
+      "accessStatus": "partial",
+      "supports": "Official buying-online entry point.",
+      "limitations": "The direct page exposed a heading and navigation but no substantive guidance. Open current linked postal or import guidance before advising."
+    },
+    {
+      "id": "sg-overseas",
+      "title": "Buying from overseas",
+      "publisher": "Singapore Customs",
+      "url": "https://www.customs.gov.sg/personal-shipment/buying-from-overseas/",
+      "countries": [
+        "Singapore"
+      ],
+      "topics": [
+        "imports",
+        "gifting"
+      ],
+      "sourceType": "government",
+      "checkedAt": "2026-11-18",
+      "accessStatus": "content-reviewed",
+      "supports": "Routes to postal and courier procedures, charges, GST and refund information.",
+      "limitations": "Personal-shipment guidance is not a complete business-import procedure. Do not assume GST registration or relief eligibility."
+    },
+    {
+      "id": "ca-mail",
+      "title": "Importing by mail",
+      "publisher": "Canada Border Services Agency",
+      "url": "https://cbsa-asfc.gc.ca/import/personal-personnel/postal-postale-eng.html",
+      "countries": [
+        "Canada"
+      ],
+      "topics": [
+        "imports",
+        "gifting"
+      ],
+      "sourceType": "government",
+      "checkedAt": "2026-11-18",
+      "accessStatus": "partial",
+      "supports": "Official postal-import guidance identified by search.",
+      "limitations": "Direct reading timed out. Detailed content remains unreviewed; use official current guidance and distinguish mail from courier shipments."
+    },
+    {
+      "id": "ch-online",
+      "title": "Internet purchases, postal and courier shipments",
+      "publisher": "Swiss Federal Office for Customs and Border Security",
+      "url": "https://www.bazg.admin.ch/en/internet-purchases-postal-shipments-information-import",
+      "countries": [
+        "Switzerland"
+      ],
+      "topics": [
+        "imports",
+        "gifting"
+      ],
+      "sourceType": "government",
+      "checkedAt": "2026-11-18",
+      "accessStatus": "content-reviewed",
+      "supports": "Explains import-charge estimates, carrier costs and conditional private-gift treatment.",
+      "limitations": "Carrier costs may be unknown. Private gift treatment is conditional and is not an automatic exemption for commercial gifts."
+    },
+    {
+      "id": "nz-receiving",
+      "title": "Receive items from overseas",
+      "publisher": "New Zealand Customs Service",
+      "url": "https://www.customs.govt.nz/sending-and-receiving/receive-items-from-overseas",
+      "countries": [
+        "New Zealand"
+      ],
+      "topics": [
+        "imports",
+        "gifting"
+      ],
+      "sourceType": "government",
+      "checkedAt": "2026-11-18",
+      "accessStatus": "content-reviewed",
+      "supports": "Official reference for incoming goods, clearance, restrictions and supporting documentation.",
+      "limitations": "Personal and commercial imports differ. Current charges, currency basis and clearance requirements need transaction-specific checks."
+    },
+    {
+      "id": "jp-personal",
+      "title": "Personal import FAQ 3001",
+      "publisher": "Japan Customs",
+      "url": "https://www.customs.go.jp/english/c-answer_e/kojin/3001_e.htm",
+      "countries": [
+        "Japan"
+      ],
+      "topics": [
+        "imports",
+        "gifting"
+      ],
+      "sourceType": "government",
+      "checkedAt": "2026-11-18",
+      "accessStatus": "content-reviewed",
+      "supports": "Explains personal-import context and different transport routes.",
+      "limitations": "Personal-use overview is not a commercial import determination. Check related clearance requirements and prohibited articles."
+    },
+    {
+      "id": "bristol-direct-reference",
+      "title": "Historic England: Saltford Brass Battery Mill, list entry 1004607",
+      "publisher": "Historic England",
+      "url": "https://historicengland.org.uk/listing/the-list/list-entry/1004607/",
+      "countries": [
+        "United Kingdom"
+      ],
+      "topics": [
+        "craft-history",
+        "provenance"
+      ],
+      "sourceType": "government",
+      "checkedAt": "2026-11-18",
+      "accessStatus": "content-reviewed",
+      "supports": "Primary heritage listing supports the Saltford brass-mill association with the Bristol industry.",
+      "limitations": "Regional or heritage context only. Does not verify an individual supplier, commercial availability, product or food-contact suitability."
+    },
+    {
+      "id": "sheffield-direct-reference",
+      "title": "Sheffield Museums: Sykes Gallery Metalwork Collection at Millennium Gallery",
+      "publisher": "Sheffield Museums Trust",
+      "url": "https://sheffieldmuseums.org.uk/whats-on/the-sykes-gallery-metalwork-collection/",
+      "countries": [
+        "United Kingdom"
+      ],
+      "topics": [
+        "craft-history",
+        "provenance"
+      ],
+      "sourceType": "museum",
+      "checkedAt": "2026-11-18",
+      "accessStatus": "content-reviewed",
+      "supports": "Museum collection page supports Sheffield cutlery, flatware and holloware heritage. It identifies Millennium Gallery, correcting the previous source title naming Kelham Island.",
+      "limitations": "Regional or heritage context only. Does not verify an individual supplier, commercial availability, product or food-contact suitability."
+    },
+    {
+      "id": "tsubame-direct-reference",
+      "title": "JNTO: Gyokusendo tsuiki copperware in Tsubame",
+      "publisher": "Japan National Tourism Organization",
+      "url": "https://www.japan.travel/en/experiences-in-japan/4968/",
+      "countries": [
+        "Japan"
+      ],
+      "topics": [
+        "craft-history",
+        "provenance"
+      ],
+      "sourceType": "tourism-body",
+      "checkedAt": "2026-11-18",
+      "accessStatus": "content-reviewed",
+      "supports": "National tourism reference describes tsuiki copperware and Gyokusendo in Tsubame.",
+      "limitations": "Regional or heritage context only. Does not verify an individual supplier, commercial availability, product or food-contact suitability."
+    },
+    {
+      "id": "takaoka-direct-reference",
+      "title": "JNTO: Takaoka copper and tin casting traditions",
+      "publisher": "Japan National Tourism Organization",
+      "url": "https://www.japan.travel/en/japan-magazine/1808_takaoka/",
+      "countries": [
+        "Japan"
+      ],
+      "topics": [
+        "craft-history",
+        "provenance"
+      ],
+      "sourceType": "tourism-body",
+      "checkedAt": "2026-11-18",
+      "accessStatus": "content-reviewed",
+      "supports": "National tourism reference describes Takaoka copper and tin casting traditions.",
+      "limitations": "Regional or heritage context only. Does not verify an individual supplier, commercial availability, product or food-contact suitability."
+    },
+    {
+      "id": "india-gi-1013",
+      "title": "IP India: Sarthebari Metal Craft",
+      "publisher": "Intellectual Property India",
+      "url": "https://search.ipindia.gov.in/GIRPublicSearch/Application/Details/1013",
+      "countries": [
+        "India"
+      ],
+      "topics": [
+        "provenance",
+        "supplier-checks"
+      ],
+      "sourceType": "government",
+      "checkedAt": "2026-11-19",
+      "accessStatus": "content-reviewed",
+      "supports": "Application 1013 names Sarthebari Metal Craft; observed status: Registered.",
+      "limitations": "GI record status applies to the named geographical indication, not an individual maker, authorised-user claim, product or safety certificate. Recheck the live record before relying on status."
+    },
+    {
+      "id": "india-gi-1240",
+      "title": "IP India: Copper Bell of Kutch (Gujarat)",
+      "publisher": "Intellectual Property India",
+      "url": "https://search.ipindia.gov.in/GIRPublicSearch/Application/Details/1240",
+      "countries": [
+        "India"
+      ],
+      "topics": [
+        "provenance",
+        "supplier-checks"
+      ],
+      "sourceType": "government",
+      "checkedAt": "2026-11-19",
+      "accessStatus": "content-reviewed",
+      "supports": "Application 1240 names Copper Bell of Kutch (Gujarat); observed status: Examination.",
+      "limitations": "GI record status applies to the named geographical indication, not an individual maker, authorised-user claim, product or safety certificate. Recheck the live record before relying on status."
+    },
+    {
+      "id": "india-gi-1322",
+      "title": "IP India: Sadeibareni Dhokra Craft",
+      "publisher": "Intellectual Property India",
+      "url": "https://search.ipindia.gov.in/GIRPublicSearch/Application/Details/1322",
+      "countries": [
+        "India"
+      ],
+      "topics": [
+        "provenance",
+        "supplier-checks"
+      ],
+      "sourceType": "government",
+      "checkedAt": "2026-11-19",
+      "accessStatus": "content-reviewed",
+      "supports": "Application 1322 names Sadeibareni Dhokra Craft; observed status: Examination.",
+      "limitations": "GI record status applies to the named geographical indication, not an individual maker, authorised-user claim, product or safety certificate. Recheck the live record before relying on status."
+    },
+    {
+      "id": "india-gi-1380",
+      "title": "IP India: Jandiala Guru Handcrafted Metal Utensils",
+      "publisher": "Intellectual Property India",
+      "url": "https://search.ipindia.gov.in/GIRPublicSearch/Application/Details/1380",
+      "countries": [
+        "India"
+      ],
+      "topics": [
+        "provenance",
+        "supplier-checks"
+      ],
+      "sourceType": "government",
+      "checkedAt": "2026-11-19",
+      "accessStatus": "content-reviewed",
+      "supports": "Application 1380 names Jandiala Guru Handcrafted Metal Utensils; observed status: Pre Examination.",
+      "limitations": "GI record status applies to the named geographical indication, not an individual maker, authorised-user claim, product or safety certificate. Recheck the live record before relying on status."
+    },
+    {
+      "id": "india-gi-1752",
+      "title": "IP India: Kashmir Kandkari Copperware",
+      "publisher": "Intellectual Property India",
+      "url": "https://search.ipindia.gov.in/GIRPublicSearch/Application/Details/1752",
+      "countries": [
+        "India"
+      ],
+      "topics": [
+        "provenance",
+        "supplier-checks"
+      ],
+      "sourceType": "government",
+      "checkedAt": "2026-11-19",
+      "accessStatus": "content-reviewed",
+      "supports": "Application 1752 names Kashmir Kandkari Copperware; observed status: Pre Examination.",
+      "limitations": "GI record status applies to the named geographical indication, not an individual maker, authorised-user claim, product or safety certificate. Recheck the live record before relying on status."
+    },
+    {
+      "id": "india-gi-196",
+      "title": "IP India: \"Nachiarkoil Lamps\" - popularly known as \"Nachiarkoil Kuthuvilakku\"",
+      "publisher": "Intellectual Property India",
+      "url": "https://search.ipindia.gov.in/GIRPublicSearch/Application/Details/196",
+      "countries": [
+        "India"
+      ],
+      "topics": [
+        "provenance",
+        "supplier-checks"
+      ],
+      "sourceType": "government",
+      "checkedAt": "2026-11-19",
+      "accessStatus": "content-reviewed",
+      "supports": "Application 196 names \"Nachiarkoil Lamps\" - popularly known as \"Nachiarkoil Kuthuvilakku\"; observed status: Registered.",
+      "limitations": "GI record status applies to the named geographical indication, not an individual maker, authorised-user claim, product or safety certificate. Recheck the live record before relying on status."
+    },
+    {
+      "id": "india-gi-20",
+      "title": "IP India: Bidriware",
+      "publisher": "Intellectual Property India",
+      "url": "https://search.ipindia.gov.in/GIRPublicSearch/Application/Details/20",
+      "countries": [
+        "India"
+      ],
+      "topics": [
+        "provenance",
+        "supplier-checks"
+      ],
+      "sourceType": "government",
+      "checkedAt": "2026-11-19",
+      "accessStatus": "content-reviewed",
+      "supports": "Application 20 names Bidriware; observed status: Registered.",
+      "limitations": "GI record status applies to the named geographical indication, not an individual maker, authorised-user claim, product or safety certificate. Recheck the live record before relying on status."
+    },
+    {
+      "id": "india-gi-398",
+      "title": "IP India: BENARAS METAL REPOUSE CRAFT",
+      "publisher": "Intellectual Property India",
+      "url": "https://search.ipindia.gov.in/GIRPublicSearch/Application/Details/398",
+      "countries": [
+        "India"
+      ],
+      "topics": [
+        "provenance",
+        "supplier-checks"
+      ],
+      "sourceType": "government",
+      "checkedAt": "2026-11-19",
+      "accessStatus": "content-reviewed",
+      "supports": "Application 398 names BENARAS METAL REPOUSE CRAFT; observed status: Registered.",
+      "limitations": "GI record status applies to the named geographical indication, not an individual maker, authorised-user claim, product or safety certificate. Recheck the live record before relying on status."
+    },
+    {
+      "id": "india-gi-440",
+      "title": "IP India: Sarthebari Bell Metal Crafts",
+      "publisher": "Intellectual Property India",
+      "url": "https://search.ipindia.gov.in/GIRPublicSearch/Application/Details/440",
+      "countries": [
+        "India"
+      ],
+      "topics": [
+        "provenance",
+        "supplier-checks"
+      ],
+      "sourceType": "government",
+      "checkedAt": "2026-11-19",
+      "accessStatus": "content-reviewed",
+      "supports": "Application 440 names Sarthebari Bell Metal Crafts; observed status: Refused.",
+      "limitations": "GI record status applies to the named geographical indication, not an individual maker, authorised-user claim, product or safety certificate. Recheck the live record before relying on status."
+    },
+    {
+      "id": "india-gi-53",
+      "title": "IP India: Silver Filigree of Karimnagar",
+      "publisher": "Intellectual Property India",
+      "url": "https://search.ipindia.gov.in/GIRPublicSearch/Application/Details/53",
+      "countries": [
+        "India"
+      ],
+      "topics": [
+        "provenance",
+        "supplier-checks"
+      ],
+      "sourceType": "government",
+      "checkedAt": "2026-11-19",
+      "accessStatus": "content-reviewed",
+      "supports": "Application 53 names Silver Filigree of Karimnagar; observed status: Registered.",
+      "limitations": "GI record status applies to the named geographical indication, not an individual maker, authorised-user claim, product or safety certificate. Recheck the live record before relying on status."
+    },
+    {
+      "id": "india-gi-563",
+      "title": "IP India: Bengal Dokra",
+      "publisher": "Intellectual Property India",
+      "url": "https://search.ipindia.gov.in/GIRPublicSearch/Application/Details/563",
+      "countries": [
+        "India"
+      ],
+      "topics": [
+        "provenance",
+        "supplier-checks"
+      ],
+      "sourceType": "government",
+      "checkedAt": "2026-11-19",
+      "accessStatus": "content-reviewed",
+      "supports": "Application 563 names Bengal Dokra; observed status: Registered.",
+      "limitations": "GI record status applies to the named geographical indication, not an individual maker, authorised-user claim, product or safety certificate. Recheck the live record before relying on status."
+    },
+    {
+      "id": "india-gi-64",
+      "title": "IP India: Swamimalai Bronze Icons",
+      "publisher": "Intellectual Property India",
+      "url": "https://search.ipindia.gov.in/GIRPublicSearch/Application/Details/64",
+      "countries": [
+        "India"
+      ],
+      "topics": [
+        "provenance",
+        "supplier-checks"
+      ],
+      "sourceType": "government",
+      "checkedAt": "2026-11-19",
+      "accessStatus": "content-reviewed",
+      "supports": "Application 64 names Swamimalai Bronze Icons; observed status: Registered.",
+      "limitations": "GI record status applies to the named geographical indication, not an individual maker, authorised-user claim, product or safety certificate. Recheck the live record before relying on status."
+    },
+    {
+      "id": "india-gi-747",
+      "title": "IP India: Udaipur Koftgari Metal Craft",
+      "publisher": "Intellectual Property India",
+      "url": "https://search.ipindia.gov.in/GIRPublicSearch/Application/Details/747",
+      "countries": [
+        "India"
+      ],
+      "topics": [
+        "provenance",
+        "supplier-checks"
+      ],
+      "sourceType": "government",
+      "checkedAt": "2026-11-19",
+      "accessStatus": "content-reviewed",
+      "supports": "Application 747 names Udaipur Koftgari Metal Craft; observed status: Registered.",
+      "limitations": "GI record status applies to the named geographical indication, not an individual maker, authorised-user claim, product or safety certificate. Recheck the live record before relying on status."
+    },
+    {
+      "id": "india-gi-767",
+      "title": "IP India: Cuttack Silver Filigree (Chandi Tarakasi)",
+      "publisher": "Intellectual Property India",
+      "url": "https://search.ipindia.gov.in/GIRPublicSearch/Application/Details/767",
+      "countries": [
+        "India"
+      ],
+      "topics": [
+        "provenance",
+        "supplier-checks"
+      ],
+      "sourceType": "government",
+      "checkedAt": "2026-11-19",
+      "accessStatus": "content-reviewed",
+      "supports": "Application 767 names Cuttack Silver Filigree (Chandi Tarakasi); observed status: Registered.",
+      "limitations": "GI record status applies to the named geographical indication, not an individual maker, authorised-user claim, product or safety certificate. Recheck the live record before relying on status."
+    },
+    {
+      "id": "india-gi-83",
+      "title": "IP India: Bastar Dhokra",
+      "publisher": "Intellectual Property India",
+      "url": "https://search.ipindia.gov.in/GIRPublicSearch/Application/Details/83",
+      "countries": [
+        "India"
+      ],
+      "topics": [
+        "provenance",
+        "supplier-checks"
+      ],
+      "sourceType": "government",
+      "checkedAt": "2026-11-19",
+      "accessStatus": "content-reviewed",
+      "supports": "Application 83 names Bastar Dhokra; observed status: Registered.",
+      "limitations": "GI record status applies to the named geographical indication, not an individual maker, authorised-user claim, product or safety certificate. Recheck the live record before relying on status."
+    },
+    {
+      "id": "india-gi-89",
+      "title": "IP India: Budithi Bell & Brass Metal Craft",
+      "publisher": "Intellectual Property India",
+      "url": "https://search.ipindia.gov.in/GIRPublicSearch/Application/Details/89",
+      "countries": [
+        "India"
+      ],
+      "topics": [
+        "provenance",
+        "supplier-checks"
+      ],
+      "sourceType": "government",
+      "checkedAt": "2026-11-19",
+      "accessStatus": "content-reviewed",
+      "supports": "Application 89 names Budithi Bell & Brass Metal Craft; observed status: Registered.",
+      "limitations": "GI record status applies to the named geographical indication, not an individual maker, authorised-user claim, product or safety certificate. Recheck the live record before relying on status."
+    },
+    {
+      "id": "india-odop-moradabad",
+      "title": "ODOP: Moradabad metal craft",
+      "publisher": "Uttar Pradesh ODOP",
+      "url": "https://www.odopup.in/en/districts/moradabad",
+      "countries": [
+        "India"
+      ],
+      "topics": [
+        "craft-history",
+        "provenance"
+      ],
+      "sourceType": "government",
+      "checkedAt": "2026-11-19",
+      "accessStatus": "content-reviewed",
+      "supports": "Regional metalcraft association; not an item-level origin or quality certificate.",
+      "limitations": "Regional evidence only. Confirm current maker identity, item specification, capacity, quotation and intended-use documentation separately."
+    },
+    {
+      "id": "india-odop-aligarh",
+      "title": "ODOP: Aligarh locks and hardware",
+      "publisher": "Uttar Pradesh ODOP",
+      "url": "https://www.odopup.in/en/districts/aligarh",
+      "countries": [
+        "India"
+      ],
+      "topics": [
+        "craft-history",
+        "provenance"
+      ],
+      "sourceType": "government",
+      "checkedAt": "2026-11-19",
+      "accessStatus": "content-reviewed",
+      "supports": "Regional locks and hardware association; does not establish cookware production or suitability.",
+      "limitations": "Regional evidence only. Confirm current maker identity, item specification, capacity, quotation and intended-use documentation separately."
+    },
+    {
+      "id": "india-jagadhri",
+      "title": "Jagadhri town history",
+      "publisher": "District Yamunanagar",
+      "url": "https://yamunanagar.nic.in/town-jagadhri/",
+      "countries": [
+        "India"
+      ],
+      "topics": [
+        "craft-history",
+        "provenance"
+      ],
+      "sourceType": "government",
+      "checkedAt": "2026-11-19",
+      "accessStatus": "content-reviewed",
+      "supports": "District history describes historical brassware and a shift toward stainless-steel work. Current peetal supply must be confirmed.",
+      "limitations": "Regional evidence only. Confirm current maker identity, item specification, capacity, quotation and intended-use documentation separately."
+    },
+    {
+      "id": "india-mirzapur",
+      "title": "Mirzapur culture and heritage",
+      "publisher": "District Mirzapur",
+      "url": "https://mirzapur.nic.in/culture-heritage/",
+      "countries": [
+        "India"
+      ],
+      "topics": [
+        "craft-history",
+        "provenance"
+      ],
+      "sourceType": "government",
+      "checkedAt": "2026-11-19",
+      "accessStatus": "content-reviewed",
+      "supports": "District page describes a brassware industry association; no individual supplier or service verification.",
+      "limitations": "Regional evidence only. Confirm current maker identity, item specification, capacity, quotation and intended-use documentation separately."
+    },
+    {
+      "id": "india-udyam",
+      "title": "Official Udyam registration portal",
+      "publisher": "Ministry of MSME",
+      "url": "https://udyamregistration.gov.in/",
+      "countries": [
+        "India"
+      ],
+      "topics": [
+        "supplier-checks",
+        "procurement"
+      ],
+      "sourceType": "government",
+      "checkedAt": "2026-11-19",
+      "accessStatus": "content-reviewed",
+      "supports": "The official portal describes self-declaration registration and QR-linked enterprise certificate details.",
+      "limitations": "No individual enterprise was checked. Udyam status alone is not supplier-quality, capacity or product certification."
+    },
+    {
+      "id": "india-gst",
+      "title": "GST common portal",
+      "publisher": "Goods and Services Tax Network",
+      "url": "https://www.gst.gov.in/",
+      "countries": [
+        "India"
+      ],
+      "topics": [
+        "supplier-checks",
+        "procurement"
+      ],
+      "sourceType": "government",
+      "checkedAt": "2026-11-19",
+      "accessStatus": "partial",
+      "supports": "Official GST portal entry point for buyer-led checks of a seller-supplied GST registration claim.",
+      "limitations": "Reader encountered a security challenge. No taxpayer search executed; GST applicability is transaction/business dependent. Do not share login credentials or OTPs."
+    },
+    {
+      "id": "india-dgft",
+      "title": "DGFT official portal",
+      "publisher": "Directorate General of Foreign Trade",
+      "url": "https://www.dgft.gov.in/CP/",
+      "countries": [
+        "India"
+      ],
+      "topics": [
+        "supplier-checks",
+        "procurement"
+      ],
+      "sourceType": "government",
+      "checkedAt": "2026-11-19",
+      "accessStatus": "partial",
+      "supports": "Official starting point for IEC and export-process research.",
+      "limitations": "Reader returned 403. No IEC or exporter status verified. Determine applicability for the actual export transaction."
+    }
+  ]
+}
