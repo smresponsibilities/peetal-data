@@ -65,7 +65,7 @@ def validate_json(name, value):
 
 
 def validate_csv(path):
-    lines = [line for line in path.read_text(encoding="utf-8-sig").splitlines() if line.strip() and not line.lstrip().startswith("#")]
+    lines = [line for line in path.read_text(encoding="utf-8-sig").splitlines() if line.strip() and not line.lstrip().startswith(("#", '"#'))]
     rows = list(csv.reader(io.StringIO("\n".join(lines))))
     require(rows and rows[0] and all(column.strip() for column in rows[0]), f"{path.name}: missing CSV header")
     require(len(rows[0]) == len(set(rows[0])), f"{path.name}: duplicate CSV columns")
