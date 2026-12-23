@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "status": "not_imported",
+  "publisher": "World Bank Group",
+  "dataset": "Commodity Price Data (The Pink Sheet)",
+  "datasetPage": "https://www.worldbank.org/en/research/commodity-markets",
+  "sourceWorkbookUrl": null,
+  "publicationDate": null,
+  "importedAt": null,
+  "benchmarks": [],
+  "provenance": "A dated snapshot is written only after scripts/import_world_bank_metals.py validates the World Bank workbook's publication date, observation months, currency and units.",
+  "limitations": [
+    "Monthly commodity-market benchmarks are not live or intraday exchange quotations.",
+    "These data are not supplier quotations, local landed prices, scrap prices, alloy prices or finished-product prices.",
+    "The series do not establish material quality, purity, availability or a transaction price.",
+    "Check World Bank terms of use before redistributing data in commercial products."
+  ],
+  "notice": "No valid snapshot is bundled yet. Do not present exchange-related commodity benchmarks as supplier quotations."
+}

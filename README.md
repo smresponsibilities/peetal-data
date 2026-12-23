@@ -6,21 +6,26 @@ Canonical, versioned data repository for Buypeetal. The current datasets were mi
 
 - `peetal-clusters.json` and `world-clusters.json`: regional craft records and their cited sources.
 - `sourcing-sources.json`: source registry with coverage, review dates, supported uses and limitations.
-- `mandi-rates.json` and `mandi-rates.csv`: dated benchmark data and its attribution.
+- `mandi-rates.json` and `mandi-rates.csv`: existing dated benchmark data and its attribution.
+- `metal-benchmarks.json`: separately attributed monthly World Bank Pink Sheet benchmarks; not supplier quotations.
 - `keyword-guides.json` and `keywords-discovered.json`: buyer-guide content and keyword research.
 
 The directory-export CSV and JSON are build outputs, not independent source datasets; Buypeetal regenerates them when it builds.
 
 ## Automation
 
-GitHub Actions validates the manifest, JSON and CSV structure, stable record IDs, and HTTPS source URLs on pushes, pull requests and manual runs. A separate daily workflow checks whether cited public pages respond and uploads a review report. It reports availability only: it does not rewrite source records, refresh review dates, infer facts from page responses, or update market prices. Those changes require source-specific ingestion and human review.
+GitHub Actions validates the manifest, JSON and CSV structure, stable record IDs, HTTPS source URLs, and any cluster citation `sourceId` links against the canonical source registry on pushes, pull requests and manual runs. A separate daily workflow checks URLs from both the source registry and cluster citations, then uploads a review report. It reports availability only: it does not rewrite source records, refresh review dates, infer facts from page responses, or update market prices. Those changes require source-specific ingestion and human review.
 
-Run the same checks locally with Python 3.12 or newer:
+Run the same checks locally with Python 3.12 or newer. Import a fresh World Bank Pink Sheet snapshot separately; the importer refuses future-dated, stale, malformed or unit-ambiguous workbooks and leaves the existing snapshot untouched when rejected.
 
 ```sh
+python scripts/import_world_bank_metals.py
 python scripts/validate_data.py
+python -m unittest discover -s tests
 python scripts/audit_sources.py --output reports/source-audit.json
 ```
+
+The metal importer uses only the World Bank's public monthly workbook and Python's standard library. It records the workbook publication date separately from each observation month and never overwrites `mandi-rates.json` or `mandi-rates.csv`.
 
 ## Data changes
 

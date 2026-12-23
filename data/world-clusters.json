@@ -62,8 +62,8 @@
         "sculpture"
       ],
       "focus": "Copperware craftsmanship in the Caucasus",
-      "summary": "Inscribed in 2015 on the UNESCO Representative List of the Intangible Cultural Heritage of Humanity (00670). Artisans in the mountain settlement of Lahij (İsmayıllı District) forge and chase copperware along the historic cobblestone Aghali street. Masters use hand-bellowed forges, heavy anvils, and fine chisels to engrave floral patterns onto copper water vessels (aftafa, satil, dolcha) and apply food-safe tin lining (qalayçılıq). Supported by the Ministry of Culture of Azerbaijan.",
-      "process": "Copper forming and decorative finishing described in the heritage record.",
+      "summary": "Inscribed in 2015 on UNESCO's Representative List of the Intangible Cultural Heritage of Humanity (00675). UNESCO describes copperware making and use in Lahij as a living community tradition: masters coordinate smelting, apprentices learn while assisting, plates are hammered, polished and engraved, and masters sell finished copperware through workshops. This is heritage evidence for the inscribed practice, not verification of a particular current workshop, product or food-contact claim.",
+      "process": "Copper smelting, hammering, polishing and engraving described in UNESCO's heritage record.",
       "products": [
         "Copper vessels",
         "Decorative copperware"
@@ -74,19 +74,14 @@
       ],
       "sources": [
         {
-          "url": "https://ich.unesco.org/en/RL/copper-craftsmanship-of-lahij-00670",
-          "title": "UNESCO: Copper craftsmanship of Lahij"
-        },
-        {
-          "url": "https://culture.gov.az/",
-          "title": "Ministry of Culture of Azerbaijan: Lahij Craft Heritage"
-        },
-        {
-          "url": "https://azerbaijan.travel/",
-          "title": "Azerbaijan Tourism Board: Lahij Coppersmiths Quarter"
+          "url": "https://ich.unesco.org/en/RL/copper-craftsmanship-of-lahij-00675",
+          "title": "UNESCO Intangible Cultural Heritage: Copper craftsmanship of Lahij",
+          "accessStatus": "content-reviewed",
+          "supports": "UNESCO's 2015 inscription describes copper-smelting, hammering, polishing and engraving, apprenticeship, and workshop sales as elements of Lahij's living copperware tradition.",
+          "limitations": "The heritage record documents the inscribed tradition; it does not verify a current workshop census, named supplier, individual product origin, material specification or food-contact certification."
         }
       ],
-      "reviewed": "2026-10-19"
+      "reviewed": "2026-11-22"
     },
     {
       "slug": "takaoka",
@@ -100,11 +95,10 @@
         "sculpture"
       ],
       "focus": "Copper and tin casting",
-      "summary": "Takaoka in Toyama Prefecture produces over 90% of Japan’s traditional copper and cast bronze artifacts, founded in 1611 by Maeda Toshinaga. Designated a National Traditional Craft by METI, Takaoka Dōki artisans execute precision lost-wax and sand casting for temple bells, Buddhist altars (butsudan), and contemporary bronze art, protected under the Takaoka Copperware Traditional Industry Cooperative.",
-      "process": "Casting copperware and tinware.",
+      "summary": "Takaoka City's official Japan Heritage narrative traces the early-17th-century metal-casting town to seven founders invited to Kanayamachi, and records the later production and trade of cast copperware. The city says its traditional craft skills and modern product-design scene continue today. This is municipal heritage and industry context, not evidence for a 90% market share, a METI designation, a particular casting method, or any individual present-day supplier or product.",
+      "process": "The municipal heritage narrative documents historical metal casting and later cast-copperware production; it does not specify a current workshop's casting method or establish tinware production.",
       "products": [
         "Cast copperware",
-        "Tinware",
         "Decorative metal objects"
       ],
       "questions": [
@@ -120,15 +114,15 @@
           "limitations": "Regional or heritage context only. Does not verify an individual supplier, commercial availability, product or food-contact suitability."
         },
         {
-          "url": "https://www.city.takaoka.toyama.jp/",
-          "title": "Takaoka City Official Portal: 400 Years of Casting Heritage"
-        },
-        {
-          "url": "https://www.takaokacopper.com/",
-          "title": "Takaoka Traditional Copperware Industrial Cooperative Association"
+          "url": "https://www.city.takaoka.toyama.jp/soshiki/kyoikuiinkai_bunkazaihogokatsuyoka/1/2/3/3686.html",
+          "title": "Takaoka City Board of Education: The 400-year history of Takaoka designated as Japan Heritage",
+          "checkedAt": "2026-12-23",
+          "accessStatus": "content-reviewed",
+          "supports": "The city's heritage narrative describes the early-17th-century metal-casting town established by seven invited founders, later cast-copperware production and trade, and the city's continuing traditional craft and design scene.",
+          "limitations": "Municipal heritage history, not a current workshop census or verification of a particular maker, product, process, market share or METI designation."
         }
       ],
-      "reviewed": "2026-10-19"
+      "reviewed": "2026-12-23"
     },
     {
       "slug": "tsubame",
@@ -142,8 +136,8 @@
         "dining"
       ],
       "focus": "Tsuiki hammered copperware",
-      "summary": "Tsubame in Niigata Prefecture is the historic capital of Tsuiki-Dōki (鎚起銅器 - Hand-Hammered Copperware), officially designated as a Traditional Craft of Japan by METI. Ateliers such as Gyokusendo (玉川堂, founded 1816) beat single flat copper sheets tens of thousands of times over horn anvils (tori-kuchi) with repeated fire-annealing, finished with molten virgin tin lining (suzubiki) and natural sulfur patination (rokusho).",
-      "process": "Tsuiki hammer forming with oxidized surface finishes.",
+      "summary": "Tsubame City's cultural-properties list distinguishes Tamagawa-do's Tsuiki copperware, designated as a Niigata Prefecture craft technology in 1958, from the technique's separate 1980 national selection for documentation; the latter is not a formal national intangible-cultural-property designation. The city industrial museum documents reconstructed workshops and process displays and exhibits current metal artists' work. Gyokusendo's own current documentation describes its maker-specific hammered-copper process, including annealing, tin surface treatment and sulfur-based coloring. These sources establish heritage, museum and one maker's self-described practice, not every local workshop, any item's provenance, or food-contact performance.",
+      "process": "Gyokusendo's own process page describes hammer-forming and annealing, followed by tin surface treatment and sulfur-based coloring; these are maker-specific details, not evidence of a food-safe lining or a universal Tsubame process.",
       "products": [
         "Hammered copper vessels",
         "Practical copperware",
@@ -162,15 +156,31 @@
           "limitations": "Regional or heritage context only. Does not verify an individual supplier, commercial availability, product or food-contact suitability."
         },
         {
-          "url": "https://www.gyokusendo.com/",
-          "title": "Gyokusendo: Hand-Hammered Tsuiki-Doki Copperware Since 1816"
+          "url": "https://www.city.tsubame.niigata.jp/soshiki/kyoiku/3/10564/15/966.html",
+          "title": "Tsubame City: designated and registered cultural properties",
+          "checkedAt": "2026-12-23",
+          "accessStatus": "content-reviewed",
+          "supports": "The city list records Tamagawa-do's Tsuiki copperware as a Niigata Prefecture-designated craft technology dated 5 March 1958, and separately lists Tsubame's hammered-copperware manufacturing technique in a national documentation-selection category dated 14 March 1980.",
+          "limitations": "The national entry is a selection for documentation, not equivalent to a formal national intangible-cultural-property designation. The list documents status and history, not present production, maker authorization or any item's provenance or safety."
         },
         {
-          "url": "https://www.city.tsubame.niigata.jp/",
-          "title": "Tsubame City Regional Industry & Traditional Metalcraft Promotion"
+          "url": "https://www.city.tsubame.niigata.jp/soshiki/sangyo_shinko/1/72/758.html",
+          "title": "Tsubame City Museum of Industry",
+          "checkedAt": "2026-12-23",
+          "accessStatus": "content-reviewed",
+          "supports": "The city's museum page describes restored workshop and process displays for hammered copperware, exhibits works by currently active metal artists, and offers hands-on making experiences.",
+          "limitations": "Museum and visitor-program information does not establish production by every local workshop, current capacity, a supplier relationship or the origin, construction or safety of a specific product."
+        },
+        {
+          "url": "https://www.gyokusendo.com/tech/flow",
+          "title": "Gyokusendo: Tsuiki Copperware manufacturing process",
+          "checkedAt": "2026-12-23",
+          "accessStatus": "content-reviewed",
+          "supports": "Gyokusendo describes its own process of hammer-forming copper sheet, annealing, shaping over stakes, applying tin as a heated surface treatment and coloring copper with a sulfur solution; its site identifies its Tsubame store and product range.",
+          "limitations": "Manufacturer self-description for Gyokusendo, not a general standard for Tsubame makers or independent verification of current capacity. The described tin and color treatments do not establish food-contact lining or safety for any specific article."
         }
       ],
-      "reviewed": "2026-10-19"
+      "reviewed": "2026-12-23"
     },
     {
       "slug": "daegu",
@@ -183,8 +193,8 @@
         "dining"
       ],
       "focus": "Bangjja metalware reference",
-      "summary": "Designated under Republic of Korea National Intangible Cultural Heritage No. 77 (Bangjjajang). Artisans forge high-tin bronze alloy (Bangjja Yugi, strictly 78 parts copper to 22 parts tin) through repetitive high-temperature heating and hand-hammering to produce acoustic resonance and natural food sterilization properties. The tradition was codified by National Living Human Treasure Lee Bong-ju and is preserved at the Daegu Bangjja Yugi Museum in Dalseong-gun, Daegu Metropolitan City.",
-      "process": "Consult the museum record for craft history; confirm a maker's actual forming process directly.",
+      "summary": "Daegu Metropolitan City's tourism authority describes the Daegu Bangjjayugi Museum as a museum established to preserve Bangjja Yugi and pass on its manufacturing technology. The city museum profile says the method uses copper and tin in a 78:22 ratio and repeated hammering, and records Lee Bong-ju's 1983 designation by the central government as Important Intangible Cultural Asset No. 77. This is museum and heritage documentation, not verification of a current local producer, a particular object's alloy, or food-contact or sanitizing performance.",
+      "process": "The municipal museum profile describes a 78:22 copper-tin alloy repeatedly hammered into shape; verify any maker's actual process and an individual item's composition directly.",
       "products": [
         "Bangjja metalware collection"
       ],
@@ -194,19 +204,15 @@
       ],
       "sources": [
         {
-          "url": "https://english.cha.go.kr/",
-          "title": "Cultural Heritage Administration of Korea: National Intangible Cultural Heritage No. 77"
-        },
-        {
-          "url": "https://artcenter.daegu.go.kr/yugi/",
-          "title": "Daegu Bangjja Yugi Museum: Bangjja Bronzeware Archives"
-        },
-        {
-          "url": "https://www.daegu.go.kr/",
-          "title": "Daegu Metropolitan Government: Bangjja Heritage"
+          "url": "https://tour.daegu.go.kr/eng/index.do?menu_id=00003078&menu_link=/front/tour/tourMapsView.do?tourId=ENGATTR_56",
+          "title": "Daegu Metropolitan City: Daegu Bangjjayugi Museum",
+          "checkedAt": "2026-12-23",
+          "accessStatus": "content-reviewed",
+          "supports": "The municipal tourism page describes the museum's preservation purpose, the copper-tin 78:22 alloy and repeated hammering, and reports Lee Bong-ju's central-government designation in 1983 as Important Intangible Cultural Asset No. 77.",
+          "limitations": "Museum and heritage context only. It does not verify a current independent producer, the composition or origin of a specific item, food-contact suitability or the claimed sanitizing performance of any product."
         }
       ],
-      "reviewed": "2026-10-19"
+      "reviewed": "2026-12-23"
     },
     {
       "slug": "gaziantep",
@@ -221,8 +227,8 @@
         "sculpture"
       ],
       "focus": "Bakırcılar Çarşısı copperworking",
-      "summary": "Gaziantep’s historic Bakırcılar Çarşısı (Coppersmiths Bazaar) is the heart of Anatolian hand-hammered copper craft, certified under the Turkish Patent and Trademark Office Geographical Indication (Registration No. 136). Coppersmiths hand-hammer single sheets of heavy copper into pots, cauldrons, and coffee cezves, followed by chisel engraving and on-site virgin tin lining (kalaycılık).",
-      "process": "Copperworking in a workshop and market setting.",
+      "summary": "TÜRKPATENT lists Gaziantep Bakır El Işlemeciliği as a registered geographical indication, registration no. 159 dated 5 June 2012, with Gaziantep Bakırcılar Odası as registrant. Visit Antep describes Bakırcılar Çarşısı as a complex of bazaars; it says the exact construction date of the shops is unknown but believed to be in the 16th century, and reports that copperworking continues there. The GI applies to the named craft, not every stall or item, and the bazaar's reported activity does not verify an individual seller or product.",
+      "process": "TÜRKPATENT classifies the indication as a handicraft but does not specify a making process. The city guide reports copperworking in the bazaar; confirm a seller's actual process, material and lining directly.",
       "products": [
         "Copper craft objects",
         "Copperware"
@@ -233,19 +239,23 @@
       ],
       "sources": [
         {
-          "url": "https://ci.turkpatent.gov.tr/cografi-tescil-detay/136",
-          "title": "TürkPatent: Gaziantep Bakır El İşlemeciliği Coğrafi İşaret 136"
-        },
-        {
-          "url": "https://en.unesco.org/creative-cities/gaziantep",
-          "title": "UNESCO Creative Cities: Gaziantep Crafts & Gastronomy"
+          "url": "https://ci.turkpatent.gov.tr/cografi-isaretler/38030",
+          "title": "TÜRKPATENT: Gaziantep Bakır El Işlemeciliği",
+          "checkedAt": "2026-12-23",
+          "accessStatus": "content-reviewed",
+          "supports": "The official register lists the named geographical indication as registered no. 159 on 5 June 2012, with Gaziantep Bakırcılar Odası as registrant.",
+          "limitations": "The indication and registrant record do not certify every bazaar stall, seller, individual product origin, material specification or food-contact safety."
         },
         {
           "url": "https://visit-gaziantep.com/en/mekanlar/copper-bazaar",
-          "title": "Gaziantep Metropolitan Municipality: Historic Coppersmiths Bazaar"
+          "title": "Visit Antep: Copper Bazaar",
+          "checkedAt": "2026-12-23",
+          "accessStatus": "content-reviewed",
+          "supports": "The city guide describes a complex of bazaars, says the shops' exact construction date is unknown but believed to be in the 16th century, and reports that copperworking continues there.",
+          "limitations": "Tourism description and reported date estimate, not archaeological dating or a census of current makers. It does not verify an individual seller, product, GI authorization or item-specific material and safety claims."
         }
       ],
-      "reviewed": "2026-10-19"
+      "reviewed": "2026-12-23"
     },
     {
       "slug": "fez",
@@ -260,8 +270,8 @@
         "sculpture"
       ],
       "focus": "Copper and peetal dinanderie",
-      "summary": "Place Seffarine in the UNESCO World Heritage Medina of Fes el-Bali has operated as the primary coppersmiths square since the Marinid Sultanate (13th century). Master artisans in the Corporation des Dinandiers de Fès hammer heavy copper couscous steam cauldrons (kiskas), chiseled brass tea trays (sinia), and pierced brass lanterns (fanoos), with on-site virgin tin lining by hereditary tinsmiths (qalayeen).",
-      "process": "Decorative metalworking described as dinanderie.",
+      "summary": "Morocco's National Tourist Office describes dinanderie in Fez and says copperware is in common use there, including worked copper, silver or brass objects such as frames, pots, knockers and lamps. UNESCO's World Heritage description supplies historic context for the Medina of Fez, founded in the 9th century, and notes that traditional skills persist. Neither source identifies Place Seffarine, a specific guild or a current workshop or seller, so this is city-level craft and heritage evidence rather than verification of that square or any supplier.",
+      "process": "The tourism source describes worked copper, silver and brass objects but does not specify the techniques or tinning process.",
       "products": [
         "Metal frames",
         "Pots",
@@ -275,18 +285,20 @@
       "sources": [
         {
           "url": "https://whc.unesco.org/en/list/170",
-          "title": "UNESCO World Heritage: Medina of Fez & Place Seffarine"
+          "title": "UNESCO World Heritage Centre: Medina of Fez",
+          "accessStatus": "content-reviewed",
+          "supports": "UNESCO documents the medina's 9th-century foundation, Marinid-era urban fabric, and the persistence of traditional skills and cultural life in the historic property.",
+          "limitations": "This is heritage context for the medina; it does not mention Place Seffarine, coppersmiths specifically, current metalworking activity or any supplier."
         },
         {
-          "url": "https://www.visitmorocco.com/",
-          "title": "Moroccan National Tourist Office: Fez Dinanderie & Copper Craft"
-        },
-        {
-          "url": "https://moroccartisans.com/",
-          "title": "Maison de l’Artisan: Corporation des Dinandiers de Fès"
+          "url": "https://www.visitmorocco.com/en/discover-morocco/traditional-craftsmanship-revisited",
+          "title": "Moroccan National Tourist Office: Traditional craftsmanship revisited",
+          "accessStatus": "content-reviewed",
+          "supports": "The national tourism office describes dinanderie in Fez, says copperware is in common use there, and lists worked copper, silver or brass objects including frames, pots, knockers and lamps.",
+          "limitations": "General tourism context; it does not identify Place Seffarine, a guild, current workshop roster, individual seller, specific production process or item-level quality and safety."
         }
       ],
-      "reviewed": "2026-10-19"
+      "reviewed": "2026-11-22"
     },
     {
       "slug": "benin-city",
@@ -299,8 +311,8 @@
         "sculpture"
       ],
       "focus": "Igun Street brass casting",
-      "summary": "The Royal Bronze Casters Guild of Benin (Igun-Eronmwon), based on historic Igun Street in Benin City, Edo State, has practiced sacred cire perdue (lost-wax) brass and bronze casting under royal charter of the Oba of Benin since the 13th-century reign of Oba Oguola. Nominated to the UNESCO World Heritage Tentative List and overseen by the National Commission for Museums and Monuments (NCMM) and the National Museum Benin City.",
-      "process": "Lost-wax casting associated with the Igun Eronmwon tradition.",
+      "summary": "A Metropolitan Museum of Art video describes Igun Street as the mercantile centre of the Igun Eronmwon brass-casting guild and follows a specialist who continues lost-wax casting for royal and commercial clients. This museum-produced case study supports a contemporary practice but does not establish activity across every guild member, a formal UNESCO designation or any individual seller.",
+      "process": "Lost-wax casting documented in The Met's Igun Street video.",
       "products": [
         "Contemporary cast artworks"
       ],
@@ -310,19 +322,14 @@
       ],
       "sources": [
         {
-          "url": "https://whc.unesco.org/en/tentativelists/488/",
-          "title": "UNESCO Tentative List: Benin City Earthworks & Igun Street Royal Guild"
-        },
-        {
-          "url": "https://ncmm.gov.ng/",
-          "title": "National Commission for Museums and Monuments: Benin Bronze Casting Heritage"
-        },
-        {
-          "url": "https://www.metmuseum.org/toah/hd/beng_2/hd_beng_2.htm",
-          "title": "Metropolitan Museum of Art: Cast Bronze of the Benin Kingdom"
+          "url": "https://www.youtube.com/watch?v=s4IpqnBW0x0",
+          "title": "The Metropolitan Museum of Art: Bronze Casters of Igun Street, Benin City, Nigeria",
+          "accessStatus": "content-reviewed",
+          "supports": "The Met's video description identifies Igun Street as the mercantile centre for the Igun Eronmwon brass-casting guild and documents a specialist continuing lost-wax casting for royal and commercial clients.",
+          "limitations": "A museum-produced documentary case study, not a census of all guild members or workshops. It does not verify an individual seller, a particular product's origin or provenance, export eligibility or formal UNESCO status."
         }
       ],
-      "reviewed": "2026-10-19"
+      "reviewed": "2026-11-22"
     },
     {
       "slug": "villedieu-les-poeles",
@@ -330,17 +337,18 @@
       "country": "France",
       "region": "Europe",
       "locality": "Normandy",
-      "kind": "Craft production center",
+      "kind": "Heritage and working bellfoundry",
       "categories": [
         "cookware",
         "dining",
         "sculpture"
       ],
-      "focus": "Copper craft and workshop reference",
-      "summary": "Villedieu-les-Poêles in Normandy is the historical epicenter of European copper cookware and monumental church bell casting, active since the 12th-century Knights Hospitaller. Artisans in the Cornille Havard foundry cast bronze church bells using horse dung and clay loam molds, while master dinandiers hand-hammer heavy culinary copper pans lined with pure virgin tin. Protected under the French Entreprise du Patrimoine Vivant (EPV) label.",
-      "process": "Copper craft documented by the local tourism office.",
+      "focus": "Copperworking heritage and active bellfoundry",
+      "summary": "The Maison du Patrimoine Sourdin, described by Villedieu Intercom's tourist office, opened in 2024 and interprets the town's history, including its copperware and lace industries; the museum page notes local companies contribute work to a contemporary-heritage exhibit. Separately, Cornille-Havard reported making three new bells and restoring two historical bells for a 2025 project. This supports town-level coppercraft heritage and a contemporary bellfoundry example, not medieval copper-cookware claims, continuous town-wide production, an EPV label, or any individual supplier's capacity or product provenance.",
+      "process": "The museum documents copperware as part of local industrial history. Cornille-Havard's 2025 report documents new bell production and restoration; it does not establish a current cookware-making process.",
       "products": [
-        "Copper craft pieces"
+        "Historic copperware and cookware tradition",
+        "Cast and restored church bells"
       ],
       "questions": [
         "Ask whether the workshop offers the required piece, repair service or custom commission.",
@@ -348,19 +356,23 @@
       ],
       "sources": [
         {
-          "url": "https://www.cornille-havard.com/",
-          "title": "Fonderie Cornille Havard: Fondeur de Cloches depuis 1865"
+          "url": "https://en.villedieutourisme.com/discover/villedieu-les-poeles-and-surroundings/the-house-of-sourdin-heritage/",
+          "title": "Villedieu Intercom Tourist Office: Maison du Patrimoine Sourdin",
+          "checkedAt": "2026-12-23",
+          "accessStatus": "content-reviewed",
+          "supports": "The intercommunal tourist office describes the museum, inaugurated in April 2024, as interpreting local history including copper craftsmanship and the town's copperware and lace industries; it notes local companies contribute work to a contemporary-heritage exhibit.",
+          "limitations": "Museum visitor information and local heritage context, not an independent industrial study or proof of continuous or current town-wide cookware production, individual suppliers or product provenance."
         },
         {
-          "url": "https://www.patrimoine-vivant.com/",
-          "title": "Institut National des Métiers d’Art: Label Entreprise du Patrimoine Vivant"
-        },
-        {
-          "url": "https://villedieu-les-poeles.fr/",
-          "title": "Ville de Villedieu-les-Poêles: Cité du Cuivre et de la Dinanderie"
+          "url": "https://cornille-havard.com/des-cloches-pour-leglise-saint-sauveur-de-la-rochelle/",
+          "title": "Cornille-Havard: new and restored bells for Saint-Sauveur, La Rochelle",
+          "checkedAt": "2026-12-23",
+          "accessStatus": "content-reviewed",
+          "supports": "The foundry's 21 August 2025 project report says it made three new bells and restored two historical bells for Saint-Sauveur church in La Rochelle, with its campanists installing the new peal.",
+          "limitations": "Company self-report about one 2025 project, not independent inspection, a current capacity guarantee, a particular order or evidence of local copper cookware production."
         }
       ],
-      "reviewed": "2026-10-19"
+      "reviewed": "2026-12-23"
     },
     {
       "slug": "algarve",
@@ -707,8 +719,8 @@
         "sculpture"
       ],
       "focus": "Bellfounding and museum reference",
-      "summary": "Loughborough in Leicestershire is home to John Taylor & Co Bellfoundry (operating since 1859), Britain's sole remaining purpose-built working bell foundry and the caster of St Paul's Great Paul. Bells are cast in canonical 77:23 bell bronze using loam molds and profile sweeps. The historic complex is Grade II* listed and protected by the Loughborough Bellfoundry Trust and Historic England.",
-      "process": "Bell casting documented by the foundry trust.",
+      "summary": "Historic England lists the east and west parts of the bellfoundry site separately at Grade II*: the east listing describes the casting hall and handbell foundry, while the west listing records the original foundry buildings from 1859 and finishing and tuning shops. John Taylor & Co.'s current website advertises new bell casting and restoration, and the Loughborough Bellfoundry Trust describes the working site and operates its museum and tours. The heritage listings establish protected buildings and historical industrial use; current operation is supported by the operator and Trust, not an independent inspection.",
+      "process": "Bell casting and restoration are offered by John Taylor & Co.; Historic England records the site's foundry and tuning spaces.",
       "products": [
         "Cast bells"
       ],
@@ -718,19 +730,35 @@
       ],
       "sources": [
         {
-          "url": "https://historicengland.org.uk/",
-          "title": "Historic England: John Taylor & Co Bellfoundry Grade II* Protection"
+          "url": "https://historicengland.org.uk/listing/the-list/list-entry/1236293/",
+          "title": "Historic England: Taylor's Bell Foundry, east side of Cobden Street (1236293)",
+          "accessStatus": "content-reviewed",
+          "supports": "The official Grade II* entry describes the east-side casting hall, handbell foundry, furnaces and site museum, and records its historical role in bell manufacture.",
+          "limitations": "This entry covers the east-side portion only and documents designated building heritage, not present-day production, a specific commission or supplier capacity. The west-side portion has a separate listing."
         },
         {
-          "url": "https://loughboroughbellfoundry.org/",
-          "title": "Loughborough Bellfoundry Trust: Heritage Archive and Museum"
+          "url": "https://historicengland.org.uk/listing/the-list/list-entry/1264685/",
+          "title": "Historic England: Taylor's Bell Foundry, west side of Cobden Street (1264685)",
+          "accessStatus": "content-reviewed",
+          "supports": "The official Grade II* entry dates the west-side foundry buildings to 1859 and describes finishing, tuning and other bell-manufacturing spaces.",
+          "limitations": "This entry covers the west-side portion only and documents designated building heritage, not present-day production, a specific commission or supplier capacity. The east-side portion has a separate listing."
         },
         {
-          "url": "https://www.taylorbells.co.uk/",
-          "title": "John Taylor & Co: Canonical Bell Casting and Tuning"
+          "url": "https://taylorbells.co.uk/",
+          "title": "John Taylor & Co.: current bell casting and restoration services",
+          "accessStatus": "content-reviewed",
+          "supports": "The foundry operator's current website describes casting new bells, restoring bells and related bellfoundry services, and distinguishes the operating company from the Trust's heritage work.",
+          "limitations": "Commercial self-description, not independent verification of a specific order, current capacity, product specification or safety certification."
+        },
+        {
+          "url": "https://belltrust.co.uk/",
+          "title": "Loughborough Bellfoundry Trust: museum, tours and site heritage",
+          "accessStatus": "content-reviewed",
+          "supports": "The Trust describes the Grade II* site as a working bellfoundry and provides its museum, tour and visitor information.",
+          "limitations": "Trust and visitor-service information supports the site's heritage and public access, not a particular commercial supplier, order capacity or product specification."
         }
       ],
-      "reviewed": "2026-10-19"
+      "reviewed": "2026-11-22"
     },
     {
       "slug": "agnone",
@@ -1228,8 +1256,8 @@
         "temple"
       ],
       "focus": "Sand-cast brass ceremonial lamps",
-      "summary": "Nachiarkoil artisans in the Thanjavur district produce the GI-registered Nachiarkoil Kuthuvilakku brass lamps, registered under Geographical Indication Application No. 196 (Certificate No. 184, Class 6, registered 08-02-2010 by Tamil Nadu Handicrafts Development Corporation). The craft employs a distinct sand-casting technique using local wandoor loam sand from the Cauvery riverbed. Operating through Nachiyar Koil Brass & Bell Metal Workers Co-operative Cottage Industrial Society Ltd. (IND-582-TN-GI-196), Main Road, Nachiyar Koil, Tamil Nadu 612102.",
-      "process": "Sand-mold casting with threaded brass joints and hand-turned engraving.",
+      "summary": "IP India application 196 names the GI as \"Nachiarkoil Lamps\", popularly known as \"Nachiarkoil Kuthuvilakku\". The live record shows status Registered, Certificate 184, Class 6, valid through 07-02-2030; 08-02-2010 is the filing date, not the certificate date. This supports the named GI designation only, not a current supplier, workshop, authorized-user claim or product-specific specification.",
+      "process": "Craft-page process detail is unverified in this review: the cited Development Commissioner for Handicrafts page could not be read. Confirm the actual casting, assembly and finishing method with the maker.",
       "products": [
         "Kuthuvilakku standing lamps",
         "Branch deepams",
@@ -1242,25 +1270,19 @@
       "sources": [
         {
           "url": "https://search.ipindia.gov.in/GIRPublicSearch/Application/Details/196",
-          "title": "IP India: \"Nachiarkoil Lamps\" - popularly known as \"Nachiarkoil Kuthuvilakku\"; Registered at 2026-11-19",
-          "checkedAt": "2026-11-19",
+          "title": "IP India: \"Nachiarkoil Lamps\" - popularly known as \"Nachiarkoil Kuthuvilakku\"",
+          "checkedAt": "2026-11-24",
           "accessStatus": "content-reviewed",
-          "supports": "Application 196 names \"Nachiarkoil Lamps\" - popularly known as \"Nachiarkoil Kuthuvilakku\"; observed status Registered.",
-          "limitations": "GI record status applies to the named geographical indication, not an individual maker, authorised-user claim, product or safety certificate. Recheck the live record before relying on status."
+          "supports": "Application 196 names \"Nachiarkoil Lamps\" - popularly known as \"Nachiarkoil Kuthuvilakku\"; observed status Registered, Certificate 184, Class 6, valid through 07-02-2030.",
+          "limitations": "The live record reports validity through 07-02-2030; 08-02-2010 is the filing date, not the certificate date. GI status and authorized-user listings apply only to the named indication and listed users, not any unlisted seller, individual product specification or safety certificate. Recheck the live record before relying on status."
         },
         {
-          "url": "https://www.tnhandicrafts.tn.gov.in/",
-          "title": "Institution homepage: www.tnhandicrafts.tn.gov.in",
-          "accessStatus": "not-reviewed",
-          "supports": "Institutional starting point only; no location-specific craft evidence reviewed in this audit.",
-          "limitations": "A homepage does not establish the attached craft, provider, registration or product claim."
-        },
-        {
-          "url": "https://thanjavur.nic.in/",
-          "title": "Institution homepage: thanjavur.nic.in",
-          "accessStatus": "not-reviewed",
-          "supports": "Institutional starting point only; no location-specific craft evidence reviewed in this audit.",
-          "limitations": "A homepage does not establish the attached craft, provider, registration or product claim."
+          "url": "https://handicrafts.nic.in/crafts/All_Crafts/Craft_Categories/Metal/Other_Metal/Nachiarkoil_Kuthuvilakku%28_Nachiarkoil%20Lamp_%29/NachiarkoilWebPage.html",
+          "title": "Development Commissioner for Handicrafts: Nachiarkoil lamps",
+          "checkedAt": "2026-11-24",
+          "accessStatus": "partial",
+          "supports": "Existing official craft-page reference; its substantive content could not be read during this review.",
+          "limitations": "No technique, current maker, product, registration or safety claim was verified from this page."
         }
       ],
       "reviewed": "2026-10-19"

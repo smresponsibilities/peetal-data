@@ -2,6 +2,8 @@
 import csv
 import io
 import json
+import math
+from datetime import date, datetime
 from pathlib import Path
 import re
 from urllib.parse import urlsplit
@@ -36,6 +38,23 @@ def source_url(value, label):
             f"{label}: source URL must be public HTTPS")
 
 
+def validate_source_links(clusters, registry):
+    evidence = registry.get("sources") if isinstance(registry, dict) else None
+    require(isinstance(evidence, list), "sourcing-sources.json: expected a sources array")
+    by_id = {source.get("id"): source for source in evidence if isinstance(source, dict)}
+    for cluster in clusters.get("clusters", []):
+        for index, reference in enumerate(cluster.get("sources", [])):
+            source_id = reference.get("sourceId")
+            if source_id is None:
+                continue
+            label = f"peetal-clusters.json:{cluster.get('slug')}:{index}"
+            require(isinstance(source_id, str) and source_id.strip(), f"{label}: sourceId must be non-empty text")
+            canonical = by_id.get(source_id)
+            require(canonical is not None, f"{label}: sourceId {source_id!r} is not in sourcing-sources.json")
+            require(reference.get("url") == canonical.get("url"),
+                    f"{label}: sourceId URL differs from sourcing-sources.json:{source_id}")
+
+
 def validate_json(name, value):
     if name in ("peetal-clusters.json", "world-clusters.json"):
         require(isinstance(value, dict) and isinstance(value.get("clusters"), list), f"{name}: expected a clusters array")
@@ -48,11 +67,21 @@ def validate_json(name, value):
             for index, source in enumerate(sources):
                 require(isinstance(source, dict), f"{name}: source entry must be an object")
                 source_url(source.get("url"), f"{name}:{row['slug']}:{index}")
+        if name == "peetal-clusters.json":
+            validate_source_links(value, read_json(DATA / "sourcing-sources.json"))
     elif name == "sourcing-sources.json":
         require(isinstance(value, dict) and isinstance(value.get("sources"), list), f"{name}: expected a sources array")
         unique_ids(value["sources"], "id", name)
         for source in value["sources"]:
-            source_url(source.get("url"), f"{name}:{source.get('id')}")
+            label = f"{name}:{source.get('id')}"
+            source_url(source.get("url"), label)
+            for field in ("title", "publisher", "supports", "limitations"):
+                require(isinstance(source.get(field), str) and source[field].strip(),
+                        f"{label}: missing {field}")
+            try:
+                date.fromisoformat(source.get("checkedAt", ""))
+            except (TypeError, ValueError) as error:
+                raise ValueError(f"{label}: checkedAt must be an ISO date") from error
     elif name == "keyword-guides.json":
         require(isinstance(value, list), f"{name}: expected an array")
         unique_ids(value, "slug", name)
@@ -62,6 +91,76 @@ def validate_json(name, value):
                 f"{name}: every keyword record needs a keyword string")
     elif name == "mandi-rates.json":
         require(isinstance(value, dict) and isinstance(value.get("last_updated"), str), f"{name}: missing last_updated")
+    elif name == "metal-benchmarks.json":
+        validate_metal_benchmarks(value)
+
+
+def validate_metal_benchmarks(value):
+    label = "metal-benchmarks.json"
+    require(isinstance(value, dict) and value.get("schemaVersion") == 1, f"{label}: unsupported schema")
+    require(value.get("publisher") == "World Bank Group", f"{label}: unexpected publisher")
+    require(value.get("dataset") == "Commodity Price Data (The Pink Sheet)", f"{label}: unexpected dataset")
+    require(value.get("datasetPage") == "https://www.worldbank.org/en/research/commodity-markets",
+            f"{label}: unexpected source page")
+    source_url(value.get("datasetPage"), label)
+    require(isinstance(value.get("provenance"), str) and value["provenance"].strip(),
+            f"{label}: missing provenance")
+    limitations = value.get("limitations")
+    require(isinstance(limitations, list) and limitations and all(isinstance(item, str) and item.strip() for item in limitations),
+            f"{label}: limitations must be non-empty text entries")
+    require(isinstance(value.get("notice"), str) and "supplier quotations" in value["notice"].lower(),
+            f"{label}: notice must distinguish benchmarks from supplier quotations")
+    benchmarks = value.get("benchmarks")
+    require(isinstance(benchmarks, list), f"{label}: benchmarks must be an array")
+
+    if value.get("status") == "not_imported":
+        require(value.get("publicationDate") is None and value.get("importedAt") is None and
+                value.get("sourceWorkbookUrl") is None and not benchmarks,
+                f"{label}: unimported snapshot cannot contain dates, a workbook URL or benchmark rows")
+        return
+
+    require(value.get("status") == "imported", f"{label}: unsupported snapshot status")
+    try:
+        publication_date = date.fromisoformat(value.get("publicationDate", ""))
+        datetime.fromisoformat(value.get("importedAt", ""))
+    except (TypeError, ValueError) as error:
+        raise ValueError(f"{label}: publicationDate and importedAt must be ISO dates/timestamps") from error
+    workbook_url = value.get("sourceWorkbookUrl")
+    source_url(workbook_url, label)
+    workbook_host = (urlsplit(workbook_url).hostname or "").lower()
+    require(workbook_host == "worldbank.org" or workbook_host.endswith(".worldbank.org"),
+            f"{label}: workbook URL must be hosted by the World Bank")
+    require(isinstance(benchmarks, list) and len(benchmarks) == 3,
+            f"{label}: imported snapshot must contain copper, tin and zinc")
+    require(all(isinstance(row, dict) for row in benchmarks), f"{label}: benchmark rows must be objects")
+    unique_ids(benchmarks, "metal", label)
+    require({row["metal"] for row in benchmarks} == {"Copper", "Tin", "Zinc"},
+            f"{label}: unexpected metal series")
+    for row in benchmarks:
+        require(isinstance(row.get("series"), str) and row["series"].strip(),
+                f"{label}:{row['metal']}: missing source series")
+        require(row.get("currency") == "USD" and row.get("unit") == "metric tonne" and
+                row.get("quoteUnit") == "USD per metric tonne",
+                f"{label}:{row['metal']}: currency or unit was not normalized")
+        require(row.get("priceType") == "monthly_commodity_benchmark",
+                f"{label}:{row['metal']}: unexpected price type")
+        number = row.get("value")
+        valid_number = isinstance(number, (int, float)) and not isinstance(number, bool)
+        if valid_number:
+            try:
+                valid_number = math.isfinite(float(number)) and number > 0
+            except (OverflowError, ValueError):
+                valid_number = False
+        require(valid_number, f"{label}:{row['metal']}: value must be a positive finite number")
+        observation_month = row.get("observationMonth")
+        require(isinstance(observation_month, str) and re.fullmatch(r"\d{4}-(0[1-9]|1[0-2])", observation_month),
+                f"{label}:{row['metal']}: observationMonth must use YYYY-MM")
+        try:
+            observation_date = date.fromisoformat(f"{observation_month}-01")
+        except ValueError as error:
+            raise ValueError(f"{label}:{row['metal']}: invalid observation month") from error
+        require(observation_date <= publication_date,
+                f"{label}:{row['metal']}: observation month is after publication")
 
 
 def validate_csv(path):

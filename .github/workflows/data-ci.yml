@@ -21,3 +21,5 @@ jobs:
           python-version: '3.12'
       - name: Validate manifest, datasets and source references
         run: python scripts/validate_data.py
+      - name: Run data validation and importer tests
+        run: python -m unittest discover -s tests

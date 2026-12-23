@@ -5,7 +5,7 @@
       "name": "Moradabad",
       "state": "Uttar Pradesh",
       "headline": "Metal handicrafts. Source context and item-specific sourcing questions.",
-      "heritage_background": "Uttar Pradesh ODOP identifies Moradabad with metal craft. This establishes a regional craft association, not the origin or quality of an individual item.",
+      "heritage_background": "Uttar Pradesh ODOP identifies Moradabad with metal craft. A District Moradabad economy page also describes a brass industry and handicrafts/export sector, but is last updated 7 September 2018. IP India application 161 names Moradabad Metal Craft and displays Registered, valid through 8 February 2029. These regional and GI records do not establish the origin or quality of an individual item or an unlisted seller's authorization.",
       "craft_technique": "The government handicrafts compendium describes sand-based casting for Moradabad metal handicrafts. Ask the maker which forming and finishing methods are used for the item being quoted.",
       "food_safety_and_kalai": {
         "summary": "For any food-contact use, request documentation for the actual alloy, lining and intended food.",
@@ -38,7 +38,7 @@
       "faq_items": [
         {
           "question": "What evidence supports Moradabad's craft association?",
-          "answer": "Uttar Pradesh ODOP identifies Moradabad with metal craft. This establishes a regional craft association, not the origin or quality of an individual item."
+          "answer": "Uttar Pradesh ODOP identifies Moradabad with metal craft. A District Moradabad economy page also describes a brass industry and handicrafts/export sector, but is last updated 7 September 2018. IP India application 161 names Moradabad Metal Craft and displays Registered, valid through 8 February 2029. These regional and GI sources do not establish an individual item's origin, quality or a seller's authorization."
         },
         {
           "question": "Is this item made in Moradabad, and who performs the casting and finishing?",
@@ -75,9 +75,9 @@
           "craft_specialty": "Hand-hammered brassware (thapai), sand-cast brass hardware, architectural lighting, and art metalware",
           "kalai_availability": "Traditional kalai tinning available through master artisan mohallas across Nawabpura, Kisrol, and Asalatpura",
           "trade_status": "Direct wholesale foundry supply, bulk OEM manufacturing, and international export",
-          "affiliation": "Registered GI Proprietor Guild (GI Application No. 161 & 162 / Class 6; Registered 31-03-2014)",
-          "registration_type": "Statutory GI Proprietor Association",
-          "registration_number": "GI-REG-161-162-UP"
+          "affiliation": "IP India application 161 names Moradabad Handicrafts Exporters Association as applicant; application 161 is Registered in Class 6, Certificate 205, valid through 08-02-2029. Application 162 was not reviewed.",
+          "registration_type": "GI indication applicant; current seller authorization must be checked separately",
+          "registration_number": "Application 161; Certificate 205"
         },
         {
           "name": "Brass Artware Manufacturers (Exporters) Association",
@@ -112,15 +112,33 @@
         "hardware",
         "decor"
       ],
-      "gi_status": "Check official GI and authorized-user records; current status not confirmed.",
+      "gi_status": "IP India application 161 names Moradabad Metal Craft; observed status Registered, valid through 8 February 2029. Check seller authorization separately.",
       "sources": [
         {
+          "sourceId": "india-odop-moradabad",
           "url": "https://www.odopup.in/en/districts/moradabad",
           "title": "Uttar Pradesh ODOP: Moradabad metal craft",
           "checkedAt": "2026-11-19",
           "accessStatus": "content-reviewed",
           "supports": "Regional metalcraft association; not an item-level origin or quality certificate.",
           "limitations": "Regional evidence only. Confirm current maker identity, item specification, capacity, quotation and intended-use documentation separately."
+        },
+        {
+          "url": "https://moradabad.nic.in/economy/",
+          "title": "District Moradabad: Economy",
+          "checkedAt": "2026-12-23",
+          "accessStatus": "content-reviewed",
+          "supports": "The district administration describes Moradabad as a major industrial and export hub and mentions its brass industry and handicrafts sector; page last updated 7 September 2018.",
+          "limitations": "Historical regional account only. Its dated workforce and export figures are not current verification; it does not verify an individual maker, present capacity, item origin, specification or safety."
+        },
+        {
+          "sourceId": "india-gi-161",
+          "url": "https://search.ipindia.gov.in/GIRPublicSearch/Application/Details/161",
+          "title": "IP India: Moradabad Metal Craft",
+          "checkedAt": "2026-11-24",
+          "accessStatus": "content-reviewed",
+          "supports": "Application 161 names Moradabad Metal Craft; observed status Registered, Class 6, Certificate 205, valid through 08-02-2029.",
+          "limitations": "GI status and authorized-user listings apply only to the named indication and listed users, not any unlisted seller, individual product specification or safety certificate. Recheck the live record before relying on status."
         },
         {
           "url": "https://www.metalfinishanddesign.in/contact_us.html",
@@ -145,8 +163,8 @@
       "name": "Swamimalai",
       "state": "Tamil Nadu",
       "headline": "Deity icons. Source context and item-specific sourcing questions.",
-      "heritage_background": "Swamimalai is documented as a bronze icon-making center by the Development Commissioner for Handicrafts. IP India has a Swamimalai Bronze Icons record, application 64. The previously checked record displayed validity ending 25 July 2026; renewal and a seller's authorized-user status need separate checks.",
-      "craft_technique": "The government craft page describes lost-wax casting with a wax deity model and a clay mould. Heating removes the wax before casting. Confirm the actual alloy and finishing method for a commission.",
+      "heritage_background": "The Development Commissioner for Handicrafts page is listed as an official reference but could not be read in this audit. Tamil Nadu Tourism describes Swamimalai bronze icons as a generational Sthapathi craft made using the lost-wax method; this tourism account does not verify a particular workshop or commission. IP India application 64 currently displays Swamimalai Bronze Icons as Registered, Certificate 67, valid through 25 July 2036. The same page lists a renewal item dated 30 November 2026, later than this 24 November 2026 review; verify live status before relying on it and check any seller's authorized-user status separately.",
+      "craft_technique": "Tamil Nadu Tourism describes Swamimalai bronze icon-making as using the lost-wax method. Confirm the process, actual alloy and finishing method for the specific commission with its maker; the tourism account does not verify an individual workshop.",
       "food_safety_and_kalai": {
         "summary": "For any food-contact use, request documentation for the actual alloy, lining and intended food.",
         "unlined_decorative_note": "Craft context does not establish the lining or intended use of an individual product. Obtain those details from its maker.",
@@ -181,7 +199,7 @@
       "faq_items": [
         {
           "question": "What evidence supports Swamimalai's craft association?",
-          "answer": "Swamimalai is documented as a bronze icon-making center by the Development Commissioner for Handicrafts. IP India has a Swamimalai Bronze Icons record, application 64. The previously checked record displayed validity ending 25 July 2026; renewal and a seller's authorized-user status need separate checks."
+          "answer": "Tamil Nadu Tourism describes Swamimalai bronze icons as made by Sthapathis using a lost-wax method, but does not verify a particular workshop or commission. IP India application 64 names Swamimalai Bronze Icons and displays Registered, Certificate 67, valid through 25 July 2036. Its page also lists a renewal item dated 30 November 2026, later than this 24 November 2026 review, so verify live status and any seller's authorization separately."
         },
         {
           "question": "Can the maker document the wax model and casting process for this commission?",
@@ -254,23 +272,34 @@
         "temple",
         "decor"
       ],
-      "gi_status": "Check official GI and authorized-user records; current status not confirmed.",
+      "gi_status": "IP India application 64 currently displays Swamimalai Bronze Icons as Registered, Certificate 67, valid through 25 July 2036. The page lists a future-dated renewal item relative to the 24 November 2026 review; recheck the live record and seller authorization separately.",
       "sources": [
         {
+          "sourceId": "india-gi-64",
           "url": "https://search.ipindia.gov.in/GIRPublicSearch/Application/Details/64",
-          "title": "IP India: Swamimalai Bronze Icons; Registered at 2026-11-19",
-          "checkedAt": "2026-11-19",
+          "title": "IP India: Swamimalai Bronze Icons",
+          "checkedAt": "2026-11-24",
           "accessStatus": "content-reviewed",
-          "supports": "Application 64 names Swamimalai Bronze Icons; observed status Registered.",
-          "limitations": "GI record status applies to the named geographical indication, not an individual maker, authorised-user claim, product or safety certificate. Recheck the live record before relying on status."
+          "supports": "Application 64 names Swamimalai Bronze Icons; observed status Registered, Certificate 67, valid through 25-07-2036.",
+          "limitations": "The live page's document list includes a renewal item dated 30-11-2026, later than this review date; that future-dated listing was not relied on. GI status and authorized-user listings apply only to the named indication and listed users, not any unlisted seller, individual product specification or safety certificate. Recheck the live record before relying on status."
         },
         {
+          "sourceId": "india-handicrafts-swamimalai",
           "url": "https://handicrafts.nic.in/crafts/All_Crafts/Craft_Categories/Metal/Bronze_Metal/Swamimalai_Bronze_Icons/SwamimalaiBronzeWebPage.html",
           "title": "Development Commissioner for Handicrafts: Swamimalai Bronze Icons",
+          "checkedAt": "2026-11-24",
           "accessStatus": "partial",
-          "supports": "Existing official-source pointer; substantive content could not be read during this audit.",
-          "limitations": "Reader returned an access error. No current maker or product claim was verified from this page.",
-          "checkedAt": "2026-11-19"
+          "supports": "Existing official craft-page reference; its substantive content could not be read during this audit.",
+          "limitations": "No craft technique, current maker, product, registration or safety claim was verified from this page."
+        },
+        {
+          "sourceId": "india-tn-tourism-swamimalai-bronze",
+          "url": "https://www.tamilnadutourism.tn.gov.in/experiences/bronze-idols-statues",
+          "title": "Tamil Nadu Tourism: Bronze Idols and Statues",
+          "checkedAt": "2026-12-23",
+          "accessStatus": "content-reviewed",
+          "supports": "The state tourism page locates Swamimalai bronze-icon making in Thanjavur district, identifies Sthapathis, describes generational practice and temple idols and statues, and names the lost-wax method.",
+          "limitations": "Government tourism account, not an independent or comprehensive workforce census. It does not verify a named workshop or seller, the process or alloy of a particular commission, GI-user authorization, product origin or safety."
         }
       ],
       "reviewed": "2026-10-13",
@@ -281,8 +310,8 @@
       "name": "Sarthebari",
       "state": "Assam",
       "headline": "Bell-metal vessels. Source context and item-specific sourcing questions.",
-      "heritage_background": "Assam Tourism documents Sarthebari as a place to see bell-metal craft made for use and display. This regional reference does not establish an individual maker's GI authorization or product suitability. IP India lists Sarthebari Metal Craft application 1013 as registered with validity to 8 November 2032. The earlier Sarthebari Bell Metal Crafts application 440 is refused; the two records must not be confused.",
-      "craft_technique": "Bell-metal craft is documented here. Obtain the maker's description of forming, joining and finishing for the specific item; no fixed alloy percentage is established by this guide.",
+      "heritage_background": "Barpeta District Administration's Traditional Crafts page, last updated 1 April 2022, identifies Sarthebari with household bell- and brass-metal work and names xorai and bota among popular utensils. A 19 February 2014 Press Information Bureau release records historical government assistance for Sarthebari artisan groups, a common facility centre and a raw-material bank; it does not establish current programme or facility status. IP India application 1013 names Sarthebari Metal Craft and displays Registered, valid through 8 November 2032; the separate Sarthebari Bell Metal Crafts application 440 is refused. These regional, historical and GI records do not verify an individual maker's authorization or product suitability.",
+      "craft_technique": "The Assam Tourism PDF could not be read in this review, so no forming, joining or finishing technique was verified from it. Obtain the maker's description and material specification for the specific item.",
       "food_safety_and_kalai": {
         "summary": "For any food-contact use, request documentation for the actual alloy, lining and intended food.",
         "unlined_decorative_note": "Craft context does not establish the lining or intended use of an individual product. Obtain those details from its maker.",
@@ -314,7 +343,7 @@
       "faq_items": [
         {
           "question": "What evidence supports Sarthebari's craft association?",
-          "answer": "Assam Tourism documents Sarthebari as a place to see bell-metal craft made for use and display. This regional reference does not establish an individual maker's GI authorization or product suitability. IP India lists Sarthebari Metal Craft application 1013 as registered with validity to 8 November 2032. The earlier Sarthebari Bell Metal Crafts application 440 is refused; the two records must not be confused."
+          "answer": "Barpeta District Administration's Traditional Crafts page identifies Sarthebari with household bell- and brass-metal work and names xorai and bota among popular utensils. A 2014 PIB release records historical assistance for local artisan groups and facilities. IP India application 1013 names Sarthebari Metal Craft and displays Registered, valid through 8 November 2032; application 440 for Sarthebari Bell Metal Crafts is refused. These regional, historical and GI records do not verify current production, an individual maker's authorization or an item's suitability."
         },
         {
           "question": "Which material and forming method are used for this vessel?",
@@ -381,25 +410,42 @@
         {
           "url": "https://publications.assamtourism.gov.in/publications/files/Aporup_Assam.pdf",
           "title": "Assam Tourism: Sarthebari bell-metal craft",
-          "accessStatus": "not-reviewed",
-          "supports": "This source was not re-read in the current Indian audit.",
-          "limitations": "Do not treat this reference as current supplier, product, registration or safety verification."
+          "checkedAt": "2026-11-24",
+          "accessStatus": "partial",
+          "supports": "The official tourism PDF was opened, but rendered without readable text in this review.",
+          "limitations": "No local craft activity, technique, current supplier, product, registration or safety claim was verified from this PDF."
+        },
+        {
+          "url": "https://barpeta.assam.gov.in/about-us-level-two/traditional-crafts/culture",
+          "title": "Barpeta District Administration: Traditional Crafts",
+          "checkedAt": "2026-12-23",
+          "accessStatus": "content-reviewed",
+          "supports": "Identifies Sarthebari with household bell- and brass-metal work and names xorai and bota among popular utensils; page content is dated 1 April 2022.",
+          "limitations": "District-level craft context only. It does not verify current production, a particular workshop, item alloy or construction, seller authorization or product safety."
+        },
+        {
+          "url": "https://www.pib.gov.in/newsite/PrintRelease.aspx?relid=103907&reg=48&lang=2",
+          "title": "Press Information Bureau: Aid to Bell-Metal Industry",
+          "checkedAt": "2026-12-23",
+          "accessStatus": "content-reviewed",
+          "supports": "A 19 February 2014 release reports historical assistance for Sarthebari: Rs 49.15 lakh for 15 SHGs covering 315 artisans, a common facility centre, a raw-material bank and further state/raw-material assistance.",
+          "limitations": "Historical government-reported assistance only, as of 19 February 2014. It does not verify current funding, facility operation, artisan counts, supplier identity, production capacity, item specifications or safety."
         },
         {
           "url": "https://search.ipindia.gov.in/GIRPublicSearch/Application/Details/1013",
-          "title": "IP India: Sarthebari Metal Craft; Registered at 2026-11-19",
-          "checkedAt": "2026-11-19",
+          "title": "IP India: Sarthebari Metal Craft",
+          "checkedAt": "2026-11-24",
           "accessStatus": "content-reviewed",
-          "supports": "Application 1013 names Sarthebari Metal Craft; observed status Registered.",
-          "limitations": "GI record status applies to the named geographical indication, not an individual maker, authorised-user claim, product or safety certificate. Recheck the live record before relying on status."
+          "supports": "Application 1013 names Sarthebari Metal Craft; observed status Registered, Certificate 626, valid through 08-11-2032.",
+          "limitations": "GI status and authorized-user listings apply only to the named indication and listed users, not any unlisted seller, individual product specification or safety certificate. Recheck the live record before relying on status."
         },
         {
           "url": "https://search.ipindia.gov.in/GIRPublicSearch/Application/Details/440",
-          "title": "IP India: Sarthebari Bell Metal Crafts; Refused at 2026-11-19",
-          "checkedAt": "2026-11-19",
+          "title": "IP India: Sarthebari Bell Metal Crafts",
+          "checkedAt": "2026-11-24",
           "accessStatus": "content-reviewed",
           "supports": "Application 440 names Sarthebari Bell Metal Crafts; observed status Refused.",
-          "limitations": "GI record status applies to the named geographical indication, not an individual maker, authorised-user claim, product or safety certificate. Recheck the live record before relying on status."
+          "limitations": "The refused application is distinct from registered Sarthebari Metal Craft application 1013. Neither record verifies an unlisted seller, individual product specification or safety certificate. Recheck the live record before relying on status."
         }
       ],
       "reviewed": "2026-10-13",
@@ -410,7 +456,7 @@
       "name": "Aligarh",
       "state": "Uttar Pradesh",
       "headline": "Locks. Source context and item-specific sourcing questions.",
-      "heritage_background": "Uttar Pradesh ODOP identifies Aligarh with locks, hardware and metal craft. Its record describes both traditional skills and industrial processes and lists brass, aluminium and iron among the metals used.",
+      "heritage_background": "Uttar Pradesh ODOP identifies Aligarh with locks, hardware and metal craft; its record describes both traditional skills and industrial processes and lists brass, aluminium and iron among the metals used. IP India application 664 names Aligarh Tala and displays Registered, Class 6, Certificate 448, valid through 8 October 2029. The GI record concerns the named indication and listed authorized users; neither record verifies an individual item's origin, seller authorization, product specification or safety.",
       "craft_technique": "The ODOP record describes a combination of traditional and modern industrial processes. Ask whether the quoted fitting is solid metal, plated or assembled from several materials.",
       "food_safety_and_kalai": {
         "summary": "For any food-contact use, request documentation for the actual alloy, lining and intended food.",
@@ -444,7 +490,7 @@
       "faq_items": [
         {
           "question": "What evidence supports Aligarh's craft association?",
-          "answer": "Uttar Pradesh ODOP identifies Aligarh with locks, hardware and metal craft. Its record describes both traditional skills and industrial processes and lists brass, aluminium and iron among the metals used."
+          "answer": "Uttar Pradesh ODOP identifies Aligarh with locks, hardware and metal craft, and describes both traditional skills and industrial processes using brass, aluminium and iron. IP India application 664 names Aligarh Tala and displays Registered, Class 6, Certificate 448, valid through 8 October 2029. The GI record applies to its named indication and listed authorized users, not any unlisted seller, individual product specification or safety claim."
         },
         {
           "question": "Is the fitting solid brass, plated metal or a multi-material assembly?",
@@ -496,15 +542,25 @@
         "hardware",
         "decor"
       ],
-      "gi_status": "Check official GI and authorized-user records; current status not confirmed.",
+      "gi_status": "IP India application 664 names Aligarh Tala; observed status Registered, Class 6, Certificate 448, valid through 8 October 2029. Check seller authorization separately.",
       "sources": [
         {
+          "sourceId": "india-odop-aligarh",
           "url": "https://www.odopup.in/en/districts/aligarh",
           "title": "Uttar Pradesh ODOP: Aligarh locks and hardware",
           "checkedAt": "2026-11-19",
           "accessStatus": "content-reviewed",
           "supports": "Regional locks and hardware association; does not establish cookware production or suitability.",
           "limitations": "Regional evidence only. Confirm current maker identity, item specification, capacity, quotation and intended-use documentation separately."
+        },
+        {
+          "sourceId": "india-gi-664",
+          "url": "https://search.ipindia.gov.in/GIRPublicSearch/Application/Details/664",
+          "title": "IP India: Aligarh Tala",
+          "checkedAt": "2026-12-23",
+          "accessStatus": "content-reviewed",
+          "supports": "Application 664 names Aligarh Tala; the page displays Registered, Class 6, Certificate 448, valid through 08-10-2029, and lists applicant associations.",
+          "limitations": "GI status and authorized-user listings apply only to the named indication and listed users, not an unlisted seller, individual product origin or specification, or safety. Recheck the live record before relying on status."
         }
       ],
       "reviewed": "2026-10-13",
@@ -515,8 +571,8 @@
       "name": "Kumbakonam & Nachiarkoil",
       "state": "Tamil Nadu",
       "headline": "Nachiarkoil Kuthuvilakku oil lamps. Source context and item-specific sourcing questions.",
-      "heritage_background": "The Development Commissioner for Handicrafts documents Nachiarkoil Kuthuvilakku, a brass oil-lamp craft near Kumbakonam. The source concerns Nachiarkoil lamps, not every metal product sold in the wider Kumbakonam area.",
-      "craft_technique": "The government craft page describes sand casting, followed by shaping, grinding, engraving and polishing. Lamp components can be detachable. Confirm assembly, dimensions and finish for the actual lamp.",
+      "heritage_background": "IP India application 196 names \"Nachiarkoil Lamps\" - popularly known as \"Nachiarkoil Kuthuvilakku\" - and currently displays Registered, valid through 7 February 2030. The separate Development Commissioner for Handicrafts craft-page reference could not be substantively read in this review. Tamil Nadu Tourism's crafts gallery also labels a pictured item \"Nachiarkoil lamp\"; this catalog entry does not establish a particular maker or current production. The GI record concerns the named lamps, not every metal product sold in the wider Kumbakonam area.",
+      "craft_technique": "The referenced Development Commissioner for Handicrafts page could not be read in this review, so its sand-casting and finishing details remain unverified here. Confirm casting, assembly, dimensions and finish with the maker of the actual lamp.",
       "food_safety_and_kalai": {
         "summary": "For any food-contact use, request documentation for the actual alloy, lining and intended food.",
         "unlined_decorative_note": "Craft context does not establish the lining or intended use of an individual product. Obtain those details from its maker.",
@@ -547,7 +603,7 @@
       "faq_items": [
         {
           "question": "What evidence supports Kumbakonam & Nachiarkoil's craft association?",
-          "answer": "The Development Commissioner for Handicrafts documents Nachiarkoil Kuthuvilakku, a brass oil-lamp craft near Kumbakonam. The source concerns Nachiarkoil lamps, not every metal product sold in the wider Kumbakonam area."
+          "answer": "IP India application 196 names \"Nachiarkoil Lamps\" - popularly known as \"Nachiarkoil Kuthuvilakku\" - and displays Registered, valid through 7 February 2030. Tamil Nadu Tourism's gallery labels a pictured item \"Nachiarkoil lamp\", but this is a catalog entry rather than evidence of current production or a specific maker. The separate Development Commissioner for Handicrafts page is listed but could not be substantively read in this review. The GI record concerns the named lamps, not every metal product sold in the wider Kumbakonam area, and does not verify a particular maker's process."
         },
         {
           "question": "Which lamp components are detachable, and how are they secured?",
@@ -574,9 +630,9 @@
           "craft_specialty": "Lost-core hollow sand casting of ornamental brass Kuthuvilakku standing lamps using local brown Cauvery alluvial loam, CNC precision turning, and threaded assembly",
           "kalai_availability": "Not applicable (devotional and ceremonial brass standing lamps; non-culinary decorative metalware)",
           "trade_status": "Artisan workshop retail, temple endowment procurement, and wholesale export",
-          "affiliation": "Registered GI Proprietor Guild (GI Application No. 196 / Certificate No. 184 / Class 6; Registered 08-02-2010)",
-          "registration_type": "Statutory GI Industrial Co-operative Society",
-          "registration_number": "IND-582-TN-GI-196"
+          "affiliation": "IP India application 196 names Tamil Nadu Handicrafts Development Corporation as applicant; this co-operative is not identified as an authorized user in the cited record.",
+          "registration_type": "GI authorization for this co-operative not verified",
+          "registration_number": "Not verified from IP India application 196"
         },
         {
           "name": "Kumbakonam Metal Workers Industrial Co-operative Society Ltd.",
@@ -610,14 +666,34 @@
         "dining",
         "decor"
       ],
-      "gi_status": "Check official GI and authorized-user records; current status not confirmed.",
+      "gi_status": "IP India application 196 names Nachiarkoil Lamps, popularly known as Nachiarkoil Kuthuvilakku; observed status Registered, valid through 7 February 2030. Check seller authorization separately.",
       "sources": [
         {
+          "sourceId": "india-handicrafts-nachiarkoil",
           "url": "https://handicrafts.nic.in/crafts/All_Crafts/Craft_Categories/Metal/Other_Metal/Nachiarkoil_Kuthuvilakku%28_Nachiarkoil%20Lamp_%29/NachiarkoilWebPage.html",
           "title": "Development Commissioner for Handicrafts: Nachiarkoil lamps",
-          "accessStatus": "not-reviewed",
-          "supports": "This source was not re-read in the current Indian audit.",
-          "limitations": "Do not treat this reference as current supplier, product, registration or safety verification."
+          "accessStatus": "partial",
+          "supports": "Existing official craft-page reference; its substantive content could not be read during this audit.",
+          "limitations": "No craft technique, current maker, product, registration or safety claim was verified from this page.",
+          "checkedAt": "2026-11-24"
+        },
+        {
+          "sourceId": "india-gi-196",
+          "url": "https://search.ipindia.gov.in/GIRPublicSearch/Application/Details/196",
+          "title": "IP India: \"Nachiarkoil Lamps\" - popularly known as \"Nachiarkoil Kuthuvilakku\"",
+          "checkedAt": "2026-11-24",
+          "accessStatus": "content-reviewed",
+          "supports": "Application 196 names \"Nachiarkoil Lamps\" - popularly known as \"Nachiarkoil Kuthuvilakku\"; observed status Registered, Certificate 184, Class 6, valid through 07-02-2030.",
+          "limitations": "The live record reports validity through 07-02-2030; 08-02-2010 is the filing date, not the certificate date. GI status and authorized-user listings apply only to the named indication and listed users, not any unlisted seller, individual product specification or safety certificate. Recheck the live record before relying on status."
+        },
+        {
+          "sourceId": "india-tn-tourism-nachiarkoil-lamp",
+          "url": "https://www.tamilnadutourism.tn.gov.in/photos/crafts",
+          "title": "Tamil Nadu Tourism: Crafts gallery",
+          "checkedAt": "2026-12-23",
+          "accessStatus": "content-reviewed",
+          "supports": "The department's crafts gallery labels a displayed item \"Nachiarkoil lamp.\"",
+          "limitations": "Catalog label and image only; it does not document a production method, current production, GI authorization, seller identity, an individual item's origin or safety."
         }
       ],
       "reviewed": "2026-10-13",
@@ -628,8 +704,8 @@
       "name": "Patna (Pareo Cluster)",
       "state": "Bihar",
       "headline": "Brass utensils. Source context and item-specific sourcing questions.",
-      "heritage_background": "A Development Commissioner for MSME cluster list dated 2011 names a brass and bronze utensil cluster at Pareb and a Pareo association in Patna. The Ministry of Rural Development also documents brass utensil making in Parev, Bihta block. These records support a local craft association; spelling varies between sources.",
-      "craft_technique": "The Rural Development profile describes peeling, hammering and polishing in a Parev brass-utensil enterprise. It does not establish that every workshop uses the same process or excludes machinery.",
+      "heritage_background": "Search-indexed text for a 2011 Development Commissioner for MSME document identifies a Brass Utensils Cluster at Pareo and CFC-related material. A Ministry of Rural Development profile previously cited for Parev brass-utensil making now returns 404, so that claim could not be rechecked. These historical references indicate local cluster context only; spellings vary, and current production is not verified.",
+      "craft_technique": "A previously cited Rural Development profile described peeling, hammering and polishing, but its URL now returns 404. Treat that process detail as unverified; the 2011 MSME cluster material could not be read directly. Ask the maker which forming and finishing steps are used for the quoted item.",
       "food_safety_and_kalai": {
         "summary": "For any food-contact use, request documentation for the actual alloy, lining and intended food.",
         "unlined_decorative_note": "Craft context does not establish the lining or intended use of an individual product. Obtain those details from its maker.",
@@ -661,7 +737,7 @@
       "faq_items": [
         {
           "question": "What evidence supports Patna (Pareo Cluster)'s craft association?",
-          "answer": "A Development Commissioner for MSME cluster list dated 2011 names a brass and bronze utensil cluster at Pareb and a Pareo association in Patna. The Ministry of Rural Development also documents brass utensil making in Parev, Bihta block. These records support a local craft association; spelling varies between sources."
+          "answer": "Search-indexed text for a 2011 Development Commissioner for MSME document identifies a Brass Utensils Cluster at Pareo and CFC-related material. A Ministry of Rural Development profile previously cited for Parev brass-utensil making now returns 404, so that claim could not be rechecked. These historical references indicate local cluster context only; spellings vary, and current production is not verified."
         },
         {
           "question": "Can the maker confirm the production address and its spelling before a visit?",
@@ -719,16 +795,18 @@
           "url": "https://lakhpatididi.gov.in/lakhpati-didis/rinki-devi/",
           "title": "Ministry of Rural Development: Parev brass utensil making",
           "accessStatus": "partial",
-          "supports": "Existing official-source pointer; substantive content could not be read during this audit.",
-          "limitations": "Reader returned an access error. No current maker or product claim was verified from this page.",
+          "supports": "The Ministry profile URL was reported returning 404 during the 2026-11-19 audit and was not rechecked on 2026-11-24; it does not provide reviewable support for this record.",
+          "limitations": "Do not use this unavailable page to substantiate current craft, process, supplier or product claims.",
           "checkedAt": "2026-11-19"
         },
         {
+          "sourceId": "india-dcmsme-pareo-2011",
           "url": "https://www.dcmsme.gov.in/schemes/innovationclusters4.5.2011.pdf",
           "title": "Development Commissioner for MSME: innovation clusters, 2011",
-          "accessStatus": "not-reviewed",
-          "supports": "This source was not re-read in the current Indian audit.",
-          "limitations": "Do not treat this reference as current supplier, product, registration or safety verification."
+          "accessStatus": "partial",
+          "supports": "Search-indexed excerpts of the official report identify a brass and bronze metal utensils cluster at Pareo (Patna), list Pareo Bartan Kutir Udyog Samiti, and refer to MSME cluster support and a common facility centre.",
+          "limitations": "The PDF itself was not readable in this review, so this remains partial, historical search-index evidence. It does not establish current production, facility operation, project status, any individual supplier, product specification or safety.",
+          "checkedAt": "2026-12-23"
         }
       ],
       "reviewed": "2026-10-13",
@@ -743,7 +821,7 @@
         "dining"
       ],
       "headline": "Cooking pots and pans. Source context and item-specific sourcing questions.",
-      "heritage_background": "The district administration documents Mirzapur's brassware industry. Incredible India describes Pital Bartan craft and names Basnai Bazar and Badli Katra as workshop areas. Confirm a specific workshop and visiting arrangements before travelling.",
+      "heritage_background": "The Mirzapur district page describes brassware industries as part of the city's regional identity. Incredible India's Pital Bartan profile names Basnai Bazar and Badli Katra as workshop areas. IP India application 622 names Mirzapur Pital Bartan and currently displays Registered, valid through 9 September 2028. These regional and GI references do not verify a particular seller, item or seller authorization.",
       "craft_technique": "Incredible India describes hammering, embossing, engraving and polishing of brass utensils. The regional description does not establish the construction or thickness of a quoted vessel.",
       "food_safety_and_kalai": {
         "summary": "For any food-contact use, request documentation for the actual alloy, lining and intended food.",
@@ -779,7 +857,7 @@
       "faq_items": [
         {
           "question": "What evidence supports Mirzapur's craft association?",
-          "answer": "The district administration documents Mirzapur's brassware industry. Incredible India describes Pital Bartan craft and names Basnai Bazar and Badli Katra as workshop areas. Confirm a specific workshop and visiting arrangements before travelling."
+          "answer": "The district page describes brassware industries as part of Mirzapur's regional identity. Incredible India's Pital Bartan profile names Basnai Bazar and Badli Katra as workshop areas. IP India application 622 names Mirzapur Pital Bartan and displays Registered, valid through 9 September 2028. These references do not verify a particular seller, item or seller authorization; confirm a specific workshop and visiting arrangements before travelling."
         },
         {
           "question": "For a large vessel, what are the usable capacity and lifting arrangements?",
@@ -827,22 +905,31 @@
         "finished_craft_benchmark_inr_per_kg": "Not source-verified. Request a dated quotation.",
         "gauge_benchmark": "Not source-verified. Request measurements."
       },
-      "gi_status": "Check official GI and authorized-user records; current status not confirmed.",
+      "gi_status": "IP India application 622 names Mirzapur Pital Bartan; observed status Registered, Class 21, Certificate 396, valid through 9 September 2028. Check seller authorization separately.",
       "sources": [
         {
           "url": "https://mirzapur.nic.in/culture-heritage/",
-          "title": "Mirzapur district administration: brassware industry",
-          "checkedAt": "2026-11-19",
+          "title": "Mirzapur district administration: culture and heritage",
+          "checkedAt": "2026-11-24",
           "accessStatus": "content-reviewed",
-          "supports": "District page describes a brassware industry association; no individual supplier or service verification.",
-          "limitations": "Regional evidence only. Confirm current maker identity, item specification, capacity, quotation and intended-use documentation separately."
+          "supports": "District page describes brassware industries as part of Mirzapur's regional identity; it does not describe or verify an association.",
+          "limitations": "Regional context only. It does not verify a particular maker, current production, product or service. Confirm those directly."
         },
         {
           "url": "https://www.incredibleindia.gov.in/en/uttar-pradesh/mirzapur-pital-bartan",
           "title": "Incredible India: Mirzapur Pital Bartan",
-          "accessStatus": "not-reviewed",
-          "supports": "This source was not re-read in the current Indian audit.",
-          "limitations": "Do not treat this reference as current supplier, product, registration or safety verification."
+          "checkedAt": "2026-11-24",
+          "accessStatus": "content-reviewed",
+          "supports": "Tourism craft profile describes Mirzapur's Pital Bartan industry, traditional making techniques, product types and names Basnai Bazar and Badli Katra as workshop areas.",
+          "limitations": "Regional craft and tourism context only. Product durability, heat-transfer, corrosion and safety claims on the page are not item-specific verification; no workshop or supplier was checked."
+        },
+        {
+          "url": "https://search.ipindia.gov.in/GIRPublicSearch/Application/Details/622",
+          "title": "IP India: Mirzapur Pital Bartan",
+          "checkedAt": "2026-11-24",
+          "accessStatus": "content-reviewed",
+          "supports": "Application 622 names Mirzapur Pital Bartan; observed status Registered, Class 21, Certificate 396, valid through 09-09-2028.",
+          "limitations": "GI status and authorized-user listings apply only to the named indication and listed users, not any unlisted seller, individual product specification or safety certificate. Recheck the live record before relying on status."
         }
       ],
       "reviewed": "2026-10-13",
@@ -942,11 +1029,12 @@
       "gi_status": "Check official GI and authorized-user records; current status not confirmed.",
       "sources": [
         {
-          "url": "https://bhandara.gov.in/",
-          "title": "Institution homepage: bhandara.gov.in",
-          "accessStatus": "not-reviewed",
-          "supports": "Institutional starting point only; no location-specific craft evidence reviewed in this audit.",
-          "limitations": "A homepage does not establish the attached craft, provider, registration or product claim."
+          "url": "https://archive.org/details/dli.ministry.08461",
+          "title": "Maharashtra State Gazetteers: Bhandara District",
+          "checkedAt": "2026-11-24",
+          "accessStatus": "partial",
+          "supports": "Archive catalog identifies the Bhandara District Gazetteer; its historical brass-utensil passages were previously reviewed through digitized text.",
+          "limitations": "Historical evidence only, not current workshop counts, production or market conditions. Direct text retrieval failed during this review."
         }
       ],
       "reviewed": "2026-10-13",
@@ -961,7 +1049,7 @@
         "hardware"
       ],
       "headline": "Brassware and utensils in the district history. Source context and item-specific sourcing questions.",
-      "heritage_background": "Yamunanagar district administration documents Jagadhri's historical association with brassware and utensils. It also says brasswork is less practiced because of high cost. This source supports historical context, not a claim of a thriving current cookware district.",
+      "heritage_background": "Yamunanagar district administration's town history documents Jagadhri's historical association with brassware and says brasswork is less practiced because of cost. A separate district economy page, last updated 7 June 2018, describes a conglomerate of brass and stainless-steel utensil industries. These historical snapshots do not establish current production or capacity.",
       "craft_technique": "The district source establishes a brassware association, not an item-specific manufacturing method. Confirm whether a current supplier makes, finishes or resells the quoted utensils.",
       "food_safety_and_kalai": {
         "summary": "For any food-contact use, request documentation for the actual alloy, lining and intended food.",
@@ -993,7 +1081,7 @@
       "faq_items": [
         {
           "question": "What evidence supports Jagadhri's craft association?",
-          "answer": "Yamunanagar district administration documents Jagadhri's historical association with brassware and utensils. It also says brasswork is less practiced because of high cost. This source supports historical context, not a claim of a thriving current cookware district."
+          "answer": "Yamunanagar district administration's town history documents Jagadhri's historical association with brassware and says brasswork is less practiced because of cost. A separate district economy page, last updated 7 June 2018, describes a conglomerate of brass and stainless-steel utensil industries. Both are historical regional accounts, not evidence of current production, capacity or a specific supplier."
         },
         {
           "question": "Does the supplier still manufacture brassware at the stated location?",
@@ -1046,10 +1134,18 @@
         {
           "url": "https://yamunanagar.nic.in/town-jagadhri/",
           "title": "Yamunanagar district administration: Jagadhri brassware history",
-          "checkedAt": "2026-11-19",
+          "checkedAt": "2026-11-24",
           "accessStatus": "content-reviewed",
-          "supports": "District history describes historical brassware and a shift toward stainless-steel work. Current peetal supply must be confirmed.",
-          "limitations": "Regional evidence only. Confirm current maker identity, item specification, capacity, quotation and intended-use documentation separately."
+          "supports": "District history states Jagadhri became a centre of metals industry and was earlier known for brassware and utensils, with brasswork now less practiced because of cost and stainless-steel production more prominent.",
+          "limitations": "Historical regional evidence only. It does not verify current peetal capacity, any maker or product. Confirm current production, item specification, capacity, quotation and intended-use documentation separately."
+        },
+        {
+          "url": "https://yamunanagar.nic.in/economy/",
+          "title": "District Yamunanagar: Economy",
+          "checkedAt": "2026-12-23",
+          "accessStatus": "content-reviewed",
+          "supports": "The district administration's economy page describes Jagadhri as having a conglomerate of brass and stainless-steel utensil industries; page last updated 7 June 2018.",
+          "limitations": "Historical regional account only. It does not establish current production or capacity, identify a maker or verify a product specification or safety."
         }
       ],
       "reviewed": "2026-10-13",
@@ -1065,8 +1161,8 @@
         "dining"
       ],
       "headline": "Thanjavur Art Plate. Source context and item-specific sourcing questions.",
-      "heritage_background": "The Development Commissioner for Handicrafts documents the Thanjavur Art Plate as a Tamil Nadu metal craft associated with the period of Rajah Serfoji II. The craft uses a brass base with copper and silver decoration.",
-      "craft_technique": "The government craft record describes brass, copper and silver work with embossing tools. Request details of the actual base metal, decorative metals and joining method rather than infer them from appearance.",
+      "heritage_background": "IP India application 63 names Thanjavur Art Plate and currently displays status Registered, Class 14, Certificate 42, valid through 25 July 2036. The existing Development Commissioner for Handicrafts craft-page reference could not be read in this audit, so the historical and technique details attributed to that page remain unverified here. Tamil Nadu Tourism's art and culture gallery labels a displayed image \"Thanjavur Art Plate\"; this catalog entry does not verify technique, maker, current production or an individual item's origin.",
+      "craft_technique": "The existing Development Commissioner for Handicrafts craft-page reference could not be read in this audit, so its described metals and technique remain unverified here. Request the actual base metal, decorative metals and joining method for the quoted item rather than infer them from appearance.",
       "food_safety_and_kalai": {
         "summary": "For any food-contact use, request documentation for the actual alloy, lining and intended food.",
         "unlined_decorative_note": "Craft context does not establish the lining or intended use of an individual product. Obtain those details from its maker.",
@@ -1097,7 +1193,7 @@
       "faq_items": [
         {
           "question": "What evidence supports Thanjavur's craft association?",
-          "answer": "The Development Commissioner for Handicrafts documents the Thanjavur Art Plate as a Tamil Nadu metal craft associated with the period of Rajah Serfoji II. The craft uses a brass base with copper and silver decoration."
+          "answer": "IP India application 63 names Thanjavur Art Plate and currently displays Registered, Class 14, Certificate 42, valid through 25 July 2036. Tamil Nadu Tourism's art and culture gallery labels a displayed image \"Thanjavur Art Plate\", but this catalog entry does not establish process, current production or a specific maker. The Development Commissioner for Handicrafts craft-page reference could not be read in this audit, so its historical and technique details remain unverified here."
         },
         {
           "question": "Which decorative parts are copper or silver, and which are plated?",
@@ -1124,9 +1220,9 @@
           "craft_specialty": "Tri-metallic repoussé and relief engraving: heavy brass base plates encrusted with hand-hammered pure copper and silver relief motifs without synthetic adhesives",
           "kalai_availability": "Not applicable (ornamental relief art metal plates and ceremonial giftware; non-culinary decorative metalcraft)",
           "trade_status": "Direct cooperative showroom retail, bespoke ceremonial commissions, and heritage export",
-          "affiliation": "Registered GI Proprietor Guild (GI Application No. 63 / Certificate Date: 24-09-2007 / Class 6 & 21)",
-          "registration_type": "Statutory GI Industrial Co-operative Society",
-          "registration_number": "IND-1412-TN-GI-63"
+          "affiliation": "IP India lists the Thanjavur Art Plate Workers Co-operative Cottage Industrial Society Ltd. as authorized user AU/530/GI/63/1 (Application 63, Class 14; status Registered).",
+          "registration_type": "GI authorized user as shown in IP India",
+          "registration_number": "AU/530/GI/63/1"
         },
         {
           "name": "Poompuhar Art Metal Production Centre",
@@ -1145,14 +1241,34 @@
         "finished_craft_benchmark_inr_per_kg": "Not source-verified. Request a dated quotation.",
         "gauge_benchmark": "Not source-verified. Request measurements."
       },
-      "gi_status": "Check official GI and authorized-user records; current status not confirmed.",
+      "gi_status": "IP India application 63 names Thanjavur Art Plate; observed status Registered, Class 14, Certificate 42, valid through 25 July 2036. Check seller authorization separately.",
       "sources": [
         {
+          "sourceId": "india-handicrafts-thanjavur-art-plate",
           "url": "https://handicrafts.nic.in/crafts/All_Crafts/Craft_Categories/Metal/Other_Metal/Thanjavur_Art_Plate/ThanjavurArtPlateWebPage.html",
           "title": "Development Commissioner for Handicrafts: Thanjavur art plate",
-          "accessStatus": "not-reviewed",
-          "supports": "This source was not re-read in the current Indian audit.",
-          "limitations": "Do not treat this reference as current supplier, product, registration or safety verification."
+          "checkedAt": "2026-11-24",
+          "accessStatus": "partial",
+          "supports": "Existing official craft-page reference; its substantive content could not be read during this audit.",
+          "limitations": "No historical, technique, current maker, product, registration or safety claim was verified from this page."
+        },
+        {
+          "sourceId": "india-gi-63",
+          "url": "https://search.ipindia.gov.in/GIRPublicSearch/Application/Details/63",
+          "title": "IP India: Thanjavur Art Plate",
+          "checkedAt": "2026-11-24",
+          "accessStatus": "content-reviewed",
+          "supports": "Application 63 names Thanjavur Art Plate; observed status Registered, Class 14, Certificate 42, valid through 25-07-2036.",
+          "limitations": "The live page's document list includes a renewal item dated 30-11-2026, later than this 24-11-2026 review; that future-dated listing was not relied on. GI status and authorized-user listings apply only to the named indication and listed users, not any unlisted seller, individual product specification or safety certificate. Recheck the live record before relying on status."
+        },
+        {
+          "sourceId": "india-tn-tourism-thanjavur-art-plate",
+          "url": "https://www.tamilnadutourism.tn.gov.in/photos/art-and-culture",
+          "title": "Tamil Nadu Tourism: Photo Gallery on Art & Culture",
+          "checkedAt": "2026-12-23",
+          "accessStatus": "content-reviewed",
+          "supports": "The state's official tourism gallery labels a displayed image \"Thanjavur Art Plate.\"",
+          "limitations": "Gallery label and image only; it does not establish craft technique, current production, GI-user authorization, maker identity, an individual item's origin or safety."
         }
       ],
       "reviewed": "2026-10-13",
@@ -1180,7 +1296,7 @@
       "kalai_available": true,
       "food_contact_safe": true,
       "business_type": "wholesale",
-      "verification_source": "GI Application No. 161 & 162 (Registered 31-03-2014, Class 6 & 21)"
+      "verification_source": "IP India application 161: Registered, Class 6, Certificate 205, valid through 08-02-2029; application 162 was not reviewed."
     },
     {
       "id": "moradabad-mhsc-central-foundry-lab",
@@ -1213,7 +1329,7 @@
       "kalai_available": false,
       "food_contact_safe": false,
       "business_type": "cooperative",
-      "verification_source": "GI Registry Application No. 23 / 64 (Registered Class 6 & 21, Certificate No. 67); Ind. No. 285, Department of Industries and Commerce, Government of Tamil Nadu"
+      "verification_source": "IP India application 64 lists The Swamimalai Icon Manufacturers Co-operative Cottage Industrial Society Ltd. as authorized user AU/529/GI/64/1 (Registered); application Class 6, Certificate 67, valid through 25-07-2036."
     },
     {
       "id": "swamimalai-sri-jayam-devasenapathy-sthapathy",

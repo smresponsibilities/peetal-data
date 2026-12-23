@@ -1,13 +1,14 @@
 {
   "schemaVersion": 1,
   "version": "1.0.0",
-  "updatedAt": "2026-11-24",
+  "updatedAt": "2026-12-23",
   "description": "Canonical input datasets consumed by Buypeetal builds.",
   "files": [
     { "name": "keyword-guides.json", "format": "json" },
     { "name": "keywords-discovered.json", "format": "json" },
     { "name": "mandi-rates.csv", "format": "csv" },
     { "name": "mandi-rates.json", "format": "json" },
+    { "name": "metal-benchmarks.json", "format": "json" },
     { "name": "peetal-clusters.json", "format": "json" },
     { "name": "sourcing-sources.json", "format": "json" },
     { "name": "world-clusters.json", "format": "json" }
