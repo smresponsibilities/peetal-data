@@ -832,10 +832,10 @@
         "supplier-checks"
       ],
       "sourceType": "government",
-      "checkedAt": "2026-11-24",
+      "checkedAt": "2026-12-23",
       "accessStatus": "content-reviewed",
-      "supports": "Application 64 names Swamimalai Bronze Icons; observed status Registered, Certificate 67, valid through 25-07-2036.",
-      "limitations": "The live page's document list includes a renewal item dated 30-11-2026, later than this 24-11-2026 review; that future-dated listing was not relied on. GI status and authorized-user listings apply only to the named indication and listed users, not any unlisted seller, individual product specification or safety certificate. Recheck the live record before relying on status."
+      "supports": "Application 64 names Swamimalai Bronze Icons; the current page displays Registered, Certificate 67, valid through 25-07-2036, and lists The Swamimalai Icon Manufacturers Co-operative Cottage Industrial Society Ltd. at No. 1, South North Raja Veethi, Swamimalai, as authorized user AU/529/GI/64/1 (Registered).",
+      "limitations": "The page lists a renewal-details document dated 30-11-2026, but its contents were not reviewed. The authorized-user listing does not establish current trading status, production method or capacity. GI status and user listings do not verify an unlisted seller, individual product specification or safety. Recheck the live record before relying on status."
     },
     {
       "id": "india-gi-747",

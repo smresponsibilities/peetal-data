@@ -76,6 +76,7 @@
         {
           "url": "https://ich.unesco.org/en/RL/copper-craftsmanship-of-lahij-00675",
           "title": "UNESCO Intangible Cultural Heritage: Copper craftsmanship of Lahij",
+          "checkedAt": "2026-11-22",
           "accessStatus": "content-reviewed",
           "supports": "UNESCO's 2015 inscription describes copper-smelting, hammering, polishing and engraving, apprenticeship, and workshop sales as elements of Lahij's living copperware tradition.",
           "limitations": "The heritage record documents the inscribed tradition; it does not verify a current workshop census, named supplier, individual product origin, material specification or food-contact certification."
@@ -286,6 +287,7 @@
         {
           "url": "https://whc.unesco.org/en/list/170",
           "title": "UNESCO World Heritage Centre: Medina of Fez",
+          "checkedAt": "2026-11-22",
           "accessStatus": "content-reviewed",
           "supports": "UNESCO documents the medina's 9th-century foundation, Marinid-era urban fabric, and the persistence of traditional skills and cultural life in the historic property.",
           "limitations": "This is heritage context for the medina; it does not mention Place Seffarine, coppersmiths specifically, current metalworking activity or any supplier."
@@ -293,6 +295,7 @@
         {
           "url": "https://www.visitmorocco.com/en/discover-morocco/traditional-craftsmanship-revisited",
           "title": "Moroccan National Tourist Office: Traditional craftsmanship revisited",
+          "checkedAt": "2026-11-22",
           "accessStatus": "content-reviewed",
           "supports": "The national tourism office describes dinanderie in Fez, says copperware is in common use there, and lists worked copper, silver or brass objects including frames, pots, knockers and lamps.",
           "limitations": "General tourism context; it does not identify Place Seffarine, a guild, current workshop roster, individual seller, specific production process or item-level quality and safety."
@@ -324,6 +327,7 @@
         {
           "url": "https://www.youtube.com/watch?v=s4IpqnBW0x0",
           "title": "The Metropolitan Museum of Art: Bronze Casters of Igun Street, Benin City, Nigeria",
+          "checkedAt": "2026-11-22",
           "accessStatus": "content-reviewed",
           "supports": "The Met's video description identifies Igun Street as the mercantile centre for the Igun Eronmwon brass-casting guild and documents a specialist continuing lost-wax casting for royal and commercial clients.",
           "limitations": "A museum-produced documentary case study, not a census of all guild members or workshops. It does not verify an individual seller, a particular product's origin or provenance, export eligibility or formal UNESCO status."
@@ -732,6 +736,7 @@
         {
           "url": "https://historicengland.org.uk/listing/the-list/list-entry/1236293/",
           "title": "Historic England: Taylor's Bell Foundry, east side of Cobden Street (1236293)",
+          "checkedAt": "2026-11-22",
           "accessStatus": "content-reviewed",
           "supports": "The official Grade II* entry describes the east-side casting hall, handbell foundry, furnaces and site museum, and records its historical role in bell manufacture.",
           "limitations": "This entry covers the east-side portion only and documents designated building heritage, not present-day production, a specific commission or supplier capacity. The west-side portion has a separate listing."
@@ -739,6 +744,7 @@
         {
           "url": "https://historicengland.org.uk/listing/the-list/list-entry/1264685/",
           "title": "Historic England: Taylor's Bell Foundry, west side of Cobden Street (1264685)",
+          "checkedAt": "2026-11-22",
           "accessStatus": "content-reviewed",
           "supports": "The official Grade II* entry dates the west-side foundry buildings to 1859 and describes finishing, tuning and other bell-manufacturing spaces.",
           "limitations": "This entry covers the west-side portion only and documents designated building heritage, not present-day production, a specific commission or supplier capacity. The east-side portion has a separate listing."
@@ -746,6 +752,7 @@
         {
           "url": "https://taylorbells.co.uk/",
           "title": "John Taylor & Co.: current bell casting and restoration services",
+          "checkedAt": "2026-11-22",
           "accessStatus": "content-reviewed",
           "supports": "The foundry operator's current website describes casting new bells, restoring bells and related bellfoundry services, and distinguishes the operating company from the Trust's heritage work.",
           "limitations": "Commercial self-description, not independent verification of a specific order, current capacity, product specification or safety certification."
@@ -753,6 +760,7 @@
         {
           "url": "https://belltrust.co.uk/",
           "title": "Loughborough Bellfoundry Trust: museum, tours and site heritage",
+          "checkedAt": "2026-11-22",
           "accessStatus": "content-reviewed",
           "supports": "The Trust describes the Grade II* site as a working bellfoundry and provides its museum, tour and visitor information.",
           "limitations": "Trust and visitor-service information supports the site's heritage and public access, not a particular commercial supplier, order capacity or product specification."

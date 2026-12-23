@@ -1,5 +1,6 @@
 import sys
 import unittest
+from datetime import date, timedelta
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -50,6 +51,62 @@ class SourceLinkTests(unittest.TestCase):
         }
 
         self.assertTrue(required.issubset(set(audit_sources.source_urls())))
+
+    def test_rejects_future_or_non_iso_source_review_dates(self):
+        source = {
+            "id": "test-source",
+            "title": "Test source",
+            "publisher": "Test publisher",
+            "url": "https://example.gov/source",
+            "accessStatus": "content-reviewed",
+            "supports": "A limited, explicit claim.",
+            "limitations": "No supplier or product verification.",
+            "checkedAt": (date.today() + timedelta(days=1)).isoformat(),
+        }
+        with self.assertRaisesRegex(ValueError, "must not be in the future"):
+            validate_data.validate_json("sourcing-sources.json", {"sources": [source]})
+
+        source["checkedAt"] = "2026-2-3"
+        with self.assertRaisesRegex(ValueError, "must be an ISO date"):
+            validate_data.validate_json("sourcing-sources.json", {"sources": [source]})
+
+    def test_reviewed_cluster_citations_require_context_limitations_and_check_date(self):
+        citation = {
+            "url": "https://example.gov/source",
+            "title": "Example authority: reviewed page",
+            "accessStatus": "content-reviewed",
+            "supports": "A limited, explicit claim.",
+            "limitations": "No supplier or product verification.",
+        }
+        clusters = {"clusters": [{"slug": "example", "name": "Example", "sources": [citation]}]}
+        with self.assertRaisesRegex(ValueError, "checkedAt must be an ISO date"):
+            validate_data.validate_json("world-clusters.json", clusters)
+
+        citation["checkedAt"] = date.today().isoformat()
+        validate_data.validate_json("world-clusters.json", clusters)
+
+    def test_unreviewed_citations_remain_explicitly_limited_without_invented_dates(self):
+        citation = {
+            "url": "https://example.gov/source",
+            "title": "Example authority: unreviewed page",
+            "accessStatus": "not-reviewed",
+            "supports": "This source was not re-read in the current audit.",
+            "limitations": "Do not rely on it for supplier or product verification.",
+        }
+        validate_data.validate_json("world-clusters.json", {
+            "clusters": [{"slug": "example", "name": "Example", "sources": [citation]}]
+        })
+        validate_data.validate_json("sourcing-sources.json", {
+            "sources": [{
+                "id": "example-source",
+                "title": citation["title"],
+                "publisher": "Example authority",
+                "url": citation["url"],
+                "accessStatus": citation["accessStatus"],
+                "supports": citation["supports"],
+                "limitations": citation["limitations"],
+            }]
+        })
 
 
 if __name__ == "__main__":

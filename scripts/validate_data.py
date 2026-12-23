@@ -3,7 +3,7 @@ import csv
 import io
 import json
 import math
-from datetime import date, datetime
+from datetime import date, datetime, timezone
 from pathlib import Path
 import re
 from urllib.parse import urlsplit
@@ -38,6 +38,45 @@ def source_url(value, label):
             f"{label}: source URL must be public HTTPS")
 
 
+def checked_at(value, label):
+    require(isinstance(value, str) and re.fullmatch(r"\d{4}-\d{2}-\d{2}", value),
+            f"{label}: checkedAt must be an ISO date")
+    try:
+        checked_date = date.fromisoformat(value)
+    except ValueError as error:
+        raise ValueError(f"{label}: checkedAt must be an ISO date") from error
+    require(checked_date <= datetime.now(timezone.utc).date(),
+            f"{label}: checkedAt must not be in the future")
+
+
+def validate_citation(source, label, require_registry_fields=False):
+    require(isinstance(source, dict), f"{label}: source entry must be an object")
+    source_url(source.get("url"), label)
+    require(isinstance(source.get("title"), str) and source["title"].strip(),
+            f"{label}: missing title")
+
+    status = source.get("accessStatus")
+    if require_registry_fields:
+        for field in ("publisher", "supports", "limitations"):
+            require(isinstance(source.get(field), str) and source[field].strip(),
+                    f"{label}: missing {field}")
+        status = source.get("accessStatus")
+        require(status in ("content-reviewed", "partial", "not-reviewed"),
+                f"{label}: invalid accessStatus")
+        if status == "content-reviewed" or "checkedAt" in source:
+            checked_at(source.get("checkedAt"), label)
+    elif status is not None:
+        require(status in ("content-reviewed", "partial", "not-reviewed"),
+                f"{label}: invalid accessStatus")
+        for field in ("supports", "limitations"):
+            require(isinstance(source.get(field), str) and source[field].strip(),
+                    f"{label}: {status} citation is missing {field}")
+        if status == "content-reviewed" or "checkedAt" in source:
+            checked_at(source.get("checkedAt"), label)
+    elif "checkedAt" in source:
+        checked_at(source.get("checkedAt"), label)
+
+
 def validate_source_links(clusters, registry):
     evidence = registry.get("sources") if isinstance(registry, dict) else None
     require(isinstance(evidence, list), "sourcing-sources.json: expected a sources array")
@@ -65,8 +104,8 @@ def validate_json(name, value):
             sources = row.get("sources", [])
             require(isinstance(sources, list), f"{name}: sources must be an array")
             for index, source in enumerate(sources):
-                require(isinstance(source, dict), f"{name}: source entry must be an object")
-                source_url(source.get("url"), f"{name}:{row['slug']}:{index}")
+                label = f"{name}:{row['slug']}:{index}"
+                validate_citation(source, label)
         if name == "peetal-clusters.json":
             validate_source_links(value, read_json(DATA / "sourcing-sources.json"))
     elif name == "sourcing-sources.json":
@@ -74,14 +113,7 @@ def validate_json(name, value):
         unique_ids(value["sources"], "id", name)
         for source in value["sources"]:
             label = f"{name}:{source.get('id')}"
-            source_url(source.get("url"), label)
-            for field in ("title", "publisher", "supports", "limitations"):
-                require(isinstance(source.get(field), str) and source[field].strip(),
-                        f"{label}: missing {field}")
-            try:
-                date.fromisoformat(source.get("checkedAt", ""))
-            except (TypeError, ValueError) as error:
-                raise ValueError(f"{label}: checkedAt must be an ISO date") from error
+            validate_citation(source, label, require_registry_fields=True)
     elif name == "keyword-guides.json":
         require(isinstance(value, list), f"{name}: expected an array")
         unique_ids(value, "slug", name)
