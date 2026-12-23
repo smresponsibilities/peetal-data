@@ -320,7 +320,7 @@ def parse_workbook(payload, workbook_url, today=None, imported_at=None):
             "The workbook is revised periodically. Re-import only after the source passes publication-date and observation-freshness checks.",
             "Check World Bank terms of use before redistributing data in commercial products.",
         ],
-        "notice": "Do not present these exchange-related commodity benchmarks as supplier quotations.",
+        "notice": "These exchange-related commodity benchmarks are not supplier quotations. Do not present them as such.",
     }
 
 
