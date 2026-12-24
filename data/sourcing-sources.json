@@ -1,5 +1,5 @@
 {
-  "reviewDate": "2026-12-23",
+  "reviewDate": "2026-12-24",
   "notice": "Source discovery and documentation support only. Reading a source does not verify a supplier, product, tax treatment or laboratory scope. Recheck current official guidance before acting.",
   "sources": [
     {
@@ -382,10 +382,10 @@
         "provenance"
       ],
       "sourceType": "intergovernmental",
-      "checkedAt": "2026-11-18",
+      "checkedAt": "2026-12-24",
       "accessStatus": "content-reviewed",
-      "supports": "Primary reference for the inscribed utensil-making tradition.",
-      "limitations": "Heritage inscription does not certify a particular maker, product, origin claim or commercial offer."
+      "supports": "UNESCO's 2014 inscription describes the traditional brass and copper utensil-making of the Thatheras of Jandiala Guru: cooled metal cakes are flattened into plates, heated over earth-embedded wood-fired stoves and hammered into bowls, plates and larger vessels, with designs made by hammering tiny dents and knowledge transmitted orally within families.",
+      "limitations": "Heritage inscription does not certify a particular maker, product, origin claim, current workshop capacity or commercial offer."
     },
     {
       "id": "uk-imports",
@@ -1108,10 +1108,10 @@
       "countries": ["India"],
       "topics": ["craft-history", "provenance"],
       "sourceType": "archive",
-      "checkedAt": "2026-11-24",
-      "accessStatus": "partial",
-      "supports": "Archive catalog identifies the Bhandara District Gazetteer; its historical brass-utensil passages were previously reviewed through digitized text.",
-      "limitations": "Historical evidence only, not current workshop counts, production or market conditions. Direct text retrieval failed during this review."
+      "checkedAt": "2026-12-24",
+      "accessStatus": "content-reviewed",
+      "supports": "The gazetteer's 'Brass Utensils Industry' section describes Bhandara's historical brassware cottage and small-scale units, products such as cups, plates, gunds, jhakni, parat and ganj, hand-operated and mechanised equipment including power presses, fly presses, spinning lathes and rolling machines, and competition from stainless steel, glass, chinaware and plasticware. It reports 350-plus cottage units in the 1951 Census and six registered factories in 1961.",
+      "limitations": "Historical government gazetteer (published 1979) using mid-twentieth-century statistics; it does not establish current workshops, production, market conditions, any supplier, alloy specification or food-contact safety."
     },
     {
       "id": "india-dcmsme-pareo-2011",
@@ -1121,10 +1121,10 @@
       "countries": ["India"],
       "topics": ["craft-history", "provenance"],
       "sourceType": "government",
-      "checkedAt": "2026-12-23",
-      "accessStatus": "partial",
-      "supports": "Search-indexed excerpts of the official report identify a brass and bronze metal utensils cluster at Pareo (Patna), list Pareo Bartan Kutir Udyog Samiti, and refer to MSME cluster support and a common facility centre.",
-      "limitations": "The PDF itself was not readable in this review, so this remains partial, historical search-index evidence. It does not establish current production, facility operation, project status, any individual supplier, product specification or safety."
+      "checkedAt": "2026-12-24",
+      "accessStatus": "content-reviewed",
+      "supports": "The 2011 MSME innovation-cluster list includes a Brass and Bronze Metal Utensils Cluster at Pareo (Patna), Bihar, naming Pareo Bartan Kutir Udyog Samiti as the association, and a Brass and Bell Metal Industry Cluster at Hajo, Assam, naming Brihattar Hajo Pragatishil Karikar Sangstha; both entries list proposed MSE-CDP common facility centre and infrastructure interventions.",
+      "limitations": "Historical 2011 list of proposed or ongoing interventions; it does not establish current production, facility operation, project status, any individual supplier, product specification or safety."
     },
     {
       "id": "india-assam-tourism-sarthebari",
@@ -1502,6 +1502,240 @@
       "accessStatus": "content-reviewed",
       "supports": "The state's official tourism gallery labels a displayed image “Thanjavur Art Plate.”",
       "limitations": "Gallery label and image only; it does not establish craft technique, current production, GI-user authorization, maker identity, an individual item's origin or safety."
+    },
+    {
+      "id": "india-gi-194",
+      "title": "IP India: Pembarthi Metal Craft",
+      "publisher": "Intellectual Property India",
+      "url": "https://search.ipindia.gov.in/GIRPublicSearch/Application/Details/194",
+      "countries": ["India"],
+      "topics": ["provenance", "supplier-checks"],
+      "sourceType": "government",
+      "checkedAt": "2026-12-24",
+      "accessStatus": "content-reviewed",
+      "supports": "Application 194 names Pembarthi Metal Craft; the page displays Registered, Class 6 & 21, Certificate 143 dated 06-10-2010, valid through 21-12-2028, with The Vishwakarma Brass, Copper & Silver Industrial Co-operative Society Limited as applicant.",
+      "limitations": "GI record status applies to the named indication and listed users; it does not verify an unlisted seller, individual item origin or quality, current production, alloy specification or food-contact safety. Recheck the live record before relying on status."
+    },
+    {
+      "id": "india-jangaon-handicraft",
+      "title": "Jangaon District: Handicraft",
+      "publisher": "Jangaon District Administration, Government of Telangana",
+      "url": "https://jangaon.telangana.gov.in/en-handicraft/",
+      "countries": ["India"],
+      "topics": ["craft-history", "provenance"],
+      "sourceType": "government",
+      "checkedAt": "2026-12-24",
+      "accessStatus": "content-reviewed",
+      "supports": "The district administration page states that Pembarthi is famous for metal handicrafts and brass works and that many local people are skilled in making statues, awards and presentations.",
+      "limitations": "Brief district page only; it does not name a workshop or seller, verify current production, alloy composition, GI authorization or safety."
+    },
+    {
+      "id": "india-incredible-pembarthi",
+      "title": "Incredible India: Pembarthi",
+      "publisher": "Ministry of Tourism, Government of India",
+      "url": "https://www.incredibleindia.gov.in/en/rural-tourism/pembarthi",
+      "countries": ["India"],
+      "topics": ["craft-history", "provenance"],
+      "sourceType": "tourism-body",
+      "checkedAt": "2026-12-24",
+      "accessStatus": "content-reviewed",
+      "supports": "The national tourism page describes Pembarthi's brassware legacy and artisans making brass idols, figurines, utensils and decorative items, and says the village's metal crafts received a Geographical Indication tag in 2010.",
+      "limitations": "Tourism promotion page only; it verifies no named workshop, current production, alloy, lining or food-contact suitability. The GI claim was checked separately against the IP India record."
+    },
+    {
+      "id": "india-kerala-tourism-mannar",
+      "title": "Mannar: the bell metal town near Alappuzha Town",
+      "publisher": "Department of Tourism, Government of Kerala",
+      "url": "https://www.keralatourism.org/destination/mannar-metal-products/299/",
+      "countries": ["India"],
+      "topics": ["craft-history", "provenance"],
+      "sourceType": "government",
+      "checkedAt": "2026-12-24",
+      "accessStatus": "content-reviewed",
+      "supports": "The state tourism page describes Mannar as the 'Bell Metal Town' known for brass, bronze and silver work, with bell-metal shops and forges producing traditional lamps, large bells and brass cooking vessels.",
+      "limitations": "Tourism description only; not a workshop census or supplier verification. It does not establish an individual item's alloy, lining, origin or food-contact safety."
+    },
+    {
+      "id": "india-kerala-tourism-mannar-article",
+      "title": "Kerala Tourism: Bell metal of Mannar (Enchanting Kerala, December 2010)",
+      "publisher": "Department of Tourism, Government of Kerala",
+      "url": "https://www.keralatourism.org/kerala-article/2010/bell-metal-mannar/86",
+      "countries": ["India"],
+      "topics": ["craft-history", "provenance"],
+      "sourceType": "government",
+      "checkedAt": "2026-12-24",
+      "accessStatus": "content-reviewed",
+      "supports": "The department's 2010 article describes Mannar's traditional alas (forges) and bell-metal production of uruli, nilavilakku, kindi and idols, and records large commissioned pieces and an export history.",
+      "limitations": "Dated 2010 tourism article; superlative claims about the largest pieces were not independently checked. It does not verify a current supplier, workshop capacity, item specification or safety."
+    },
+    {
+      "id": "india-dsource-jaipur-thathera",
+      "title": "D'source: Thathera - Jaipur, the craft of making metal vessels",
+      "publisher": "D'source, IDC School of Design, IIT Bombay (documented by NID Bengaluru)",
+      "url": "https://www.dsource.in/gallery/thathera-jaipur",
+      "countries": ["India"],
+      "topics": ["craft-history", "provenance"],
+      "sourceType": "institution",
+      "checkedAt": "2026-12-24",
+      "accessStatus": "content-reviewed",
+      "supports": "The design-documentation gallery describes Thathera as a hereditary community in Jaipur and Jodhpur making copper and brass utensils, and illustrates sheet marking, cutting, beating, joining, grinding and buffing steps.",
+      "limitations": "Educational craft-process documentation; it does not verify the Thatheron ka Rasta lane, a named workshop or seller, current production, alloy specification or food-contact safety."
+    },
+    {
+      "id": "india-haryana-gazetteer-rewari-industries",
+      "title": "Mahendragarh District Gazetteer: Chapter V Industries (Rewari brassware)",
+      "publisher": "Government of Haryana, Gazetteers Department",
+      "url": "https://cdnbbsr.s3waas.gov.in/s3d79c6256b9bdac53a55801a066b70da3/uploads/2020/10/2020101462.pdf",
+      "countries": ["India"],
+      "topics": ["craft-history", "provenance"],
+      "sourceType": "government",
+      "checkedAt": "2026-12-24",
+      "accessStatus": "content-reviewed",
+      "supports": "The gazetteer chapter reproduces a historical note identifying Rewari brassware as the district's important hand industry, covering cooking utensils and fancy articles with chasing, engraving and parcel tinning, cast lamps, bells, hookahs and water vessels, and the roles of Kaseras and thatheras.",
+      "limitations": "Historical government gazetteer; the extracted note dates to the early 1880s and the statistics to the 1970s. It does not establish current production, workshops, capacity, alloy specifications or safety."
+    },
+    {
+      "id": "india-uttarakhand-tourism-almora-bazaars",
+      "title": "Uttarakhand Tourism: A walk through the bazaars of Almora",
+      "publisher": "Uttarakhand Tourism Development Board",
+      "url": "https://www.uttarakhandtourism.gov.in/package-details/A%20WALK%20THROUGH%20THE%20BAZAARS%20OF%20ALMORA",
+      "countries": ["India"],
+      "topics": ["craft-history", "provenance"],
+      "sourceType": "tourism-body",
+      "checkedAt": "2026-12-24",
+      "accessStatus": "content-reviewed",
+      "supports": "The state tourism walk guide says Almora is known for its copperware, identifies traditional coppersmiths called tamtas as former royal coin-makers who diversified into copper utensils and decorative items, and locates Tamta Mohalla near Kutchery Bazaar.",
+      "limitations": "Tourism walk guide only; it does not verify a named workshop or seller, current production, alloy composition, GI registration or food-contact safety."
+    },
+    {
+      "id": "india-gi-419",
+      "title": "IP India: Tamta Copperware Craft",
+      "publisher": "Intellectual Property India",
+      "url": "https://search.ipindia.gov.in/GIRPublicSearch/Application/Details/419",
+      "countries": ["India"],
+      "topics": ["provenance", "supplier-checks"],
+      "sourceType": "government",
+      "checkedAt": "2026-12-24",
+      "accessStatus": "content-reviewed",
+      "supports": "Application 419 names Tamta Copperware Craft, filed 16-05-2013 for Uttarakhand in Class 6, and displays status Abandoned with an order dated 14-08-2017.",
+      "limitations": "The record shows an abandoned application, not a current GI registration. It does not verify any maker, product, location or safety; recheck the live record before relying on status."
+    },
+    {
+      "id": "india-sahapedia-tambat-ali",
+      "title": "The Coppersmiths of Tambat Ali, Pune",
+      "publisher": "Sahapedia",
+      "url": "https://www.sahapedia.org/the-coppersmiths-of-tambat-ali-pune",
+      "countries": ["India"],
+      "topics": ["craft-history", "provenance"],
+      "sourceType": "institution",
+      "checkedAt": "2026-12-24",
+      "accessStatus": "content-reviewed",
+      "supports": "Sahapedia describes Tambat Ali in Kasba Peth as a 300-year-old community of coppersmiths, their migration from the Konkan to make cannons and weaponry for the Peshwai military, and mathaarkaam rhythmic hammering used on copper vessels.",
+      "limitations": "Cultural-heritage editorial article, not a government registry, census or supplier verification; it does not establish current workshop capacity, alloy, lining or food-contact safety."
+    },
+    {
+      "id": "india-pmc-heritage-tambat-ali",
+      "title": "Pune Municipal Corporation Heritage Cell: About the Heritage Walk",
+      "publisher": "Pune Municipal Corporation Heritage Cell",
+      "url": "https://heritagewalk.pmc.gov.in/about-us/",
+      "countries": ["India"],
+      "topics": ["craft-history", "provenance"],
+      "sourceType": "government",
+      "checkedAt": "2026-12-24",
+      "accessStatus": "content-reviewed",
+      "supports": "The municipal Heritage Cell page lists 'Kumbhar ali, Burd ali Tambat ali' among Pune's artisan areas and describes its heritage-walk programme.",
+      "limitations": "Brief municipal web page; it does not describe Tambat Ali's metalworking process, workshops, current production or product safety."
+    },
+    {
+      "id": "india-gi-102",
+      "title": "IP India: Bell Metal Ware of Datia and Tikamgarh",
+      "publisher": "Intellectual Property India",
+      "url": "https://search.ipindia.gov.in/GIRPublicSearch/Application/Details/102",
+      "countries": ["India"],
+      "topics": ["provenance", "supplier-checks"],
+      "sourceType": "government",
+      "checkedAt": "2026-12-24",
+      "accessStatus": "content-reviewed",
+      "supports": "Application 102 names Bell Metal Ware of Datia and Tikamgarh; the page displays Registered, Class 6, Certificate 81, valid through 04-07-2027, lists the Development Commissioner (Handicrafts) as applicant and shows numerous registered authorized users, many on Raj Mahal Road, Tikamgarh.",
+      "limitations": "GI record status and authorized-user listings apply only to the named indication and listed users, not any unlisted seller, individual product origin, specification or safety certificate. Recheck the live record before relying on status."
+    },
+    {
+      "id": "india-mptourism-tikamgarh",
+      "title": "MP Tourism: Tikamgarh - The Quintessential Bell Metal Craft",
+      "publisher": "Madhya Pradesh Tourism Board",
+      "url": "https://www.mptourism.com/bell-metal-art-and-craft-of-tikamgarh.html",
+      "countries": ["India"],
+      "topics": ["craft-history", "provenance"],
+      "sourceType": "tourism-body",
+      "checkedAt": "2026-12-24",
+      "accessStatus": "content-reviewed",
+      "supports": "The state tourism article describes Tikamgarh's multi-century bell-metal casting, lost-wax wax-and-resin modelling over clay bases, clay moulds fired in a furnace, acid treatment for an antique finish, and products including toys, animal figures, deities and lamps.",
+      "limitations": "Dated 2020 tourism blog (published 11 May 2020); it does not verify a current workshop or seller, current production, alloy composition or food-contact safety."
+    },
+    {
+      "id": "india-gi-1497",
+      "title": "IP India: Brass Metal Crafts of Hajo",
+      "publisher": "Intellectual Property India",
+      "url": "https://search.ipindia.gov.in/GIRPublicSearch/Application/Details/1497",
+      "countries": ["India"],
+      "topics": ["provenance", "supplier-checks"],
+      "sourceType": "government",
+      "checkedAt": "2026-12-24",
+      "accessStatus": "content-reviewed",
+      "supports": "Application 1497 names Brass Metal Crafts of Hajo, filed 04-04-2025 in Class 21 by Hajo Pital Uddyug Samabai Samity Limited, Hajo, Kamrup, Assam; the page displays status Examination.",
+      "limitations": "Examination is not registration. The GI record does not verify any maker, seller, product, location, current production or safety; recheck the live record before relying on status."
+    },
+    {
+      "id": "india-assam-culture",
+      "title": "Assam State Portal: Culture of Assam",
+      "publisher": "Government of Assam",
+      "url": "https://assam.gov.in/about-us/391",
+      "countries": ["India"],
+      "topics": ["craft-history", "provenance"],
+      "sourceType": "government",
+      "checkedAt": "2026-12-24",
+      "accessStatus": "content-reviewed",
+      "supports": "The state portal states that Hajo and Sarthebari are the most important centres of traditional bell-metal and brass crafts in Assam and describes the Xorai as a traditional bell-metal product used in Assamese ceremonies.",
+      "limitations": "General state culture page; it does not name a workshop or seller in Hajo, verify current production, alloy composition or food-contact safety."
+    },
+    {
+      "id": "india-dcmsme-hajo-cfc-2021",
+      "title": "Development Commissioner (MSME): 55th NLSC supplementary agenda, Hajo CFC",
+      "publisher": "Office of the Development Commissioner (MSME), Ministry of Micro, Small and Medium Enterprises",
+      "url": "https://www.dcmsme.gov.in/schemes/Supplymentary%2055th.pdf",
+      "countries": ["India"],
+      "topics": ["craft-history", "provenance"],
+      "sourceType": "government",
+      "checkedAt": "2026-12-24",
+      "accessStatus": "content-reviewed",
+      "supports": "The 9 June 2021 agenda records a Common Facility Centre in the Brass & Bell Metal Cluster, Hajo, completed in 2012 under MSE-CDP with a special purpose vehicle of about 300 artisans; it says the centre had not operated and proposed changing the SPV committee.",
+      "limitations": "A 2021 government meeting agenda describing the centre's status at that time; it does not verify current operation, any individual brass unit or seller, product quality or safety."
+    },
+    {
+      "id": "india-kerala-tourism-kunhimangalam",
+      "title": "Kerala Tourism: Kunhimangalam Heritage Village",
+      "publisher": "Department of Tourism, Government of Kerala",
+      "url": "https://www.keralatourism.org/destination/kunhimangalam-heritage-village-kannur-unique/706/",
+      "countries": ["India"],
+      "topics": ["craft-history", "provenance"],
+      "sourceType": "government",
+      "checkedAt": "2026-12-24",
+      "accessStatus": "content-reviewed",
+      "supports": "The state tourism page describes Kunhimangalam's roughly 900-year-old bronze and bell-metal sculpting tradition practiced by moosaris, its single-use mould technique, lamps and idols, and the Kerala government's 2018 declaration of Kunhimangalam as a heritage village.",
+      "limitations": "Tourism description only; it does not verify a named workshop or seller, current production, exact alloy, GI status or food-contact safety."
+    },
+    {
+      "id": "india-kerala-calling-kunhimangalam",
+      "title": "Kerala Calling: Kunhimangalam - Time-Honoured Craftsmanship",
+      "publisher": "Kerala Calling, Government of Kerala",
+      "url": "https://keralacalling.kerala.gov.in/kunhimangalam-time-honoured-craftsmanship/",
+      "countries": ["India"],
+      "topics": ["craft-history", "provenance"],
+      "sourceType": "government",
+      "checkedAt": "2026-12-24",
+      "accessStatus": "content-reviewed",
+      "supports": "The government magazine article locates Kunhimangalam near Payyanur in Kannur district, identifies moosari artisans making bronze and bell-metal idols and lamps with traditional techniques avoiding modern machinery or moulds, and says each piece is unique.",
+      "limitations": "Short magazine feature; it does not name a workshop or seller, verify current production, alloy composition or product safety."
     }
   ]
 }

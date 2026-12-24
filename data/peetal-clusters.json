@@ -674,8 +674,8 @@
       "name": "Patna (Pareo Cluster)",
       "state": "Bihar",
       "headline": "Brass utensils. Source context and item-specific sourcing questions.",
-      "heritage_background": "Search-indexed text for a 2011 Development Commissioner for MSME document identifies a Brass Utensils Cluster at Pareo and CFC-related material. A Ministry of Rural Development profile previously cited for Parev brass-utensil making now returns 404, so that claim could not be rechecked. These historical references indicate local cluster context only; spellings vary, and current production is not verified.",
-      "craft_technique": "A previously cited Rural Development profile described peeling, hammering and polishing, but its URL now returns 404. Treat that process detail as unverified; the 2011 MSME cluster material could not be read directly. Ask the maker which forming and finishing steps are used for the quoted item.",
+      "heritage_background": "A 2011 Development Commissioner for MSME innovation-cluster list names a brass and bronze metal utensils cluster at Pareo (Patna), with secretary Pareo Bartan Kutir Udyog Samiti and proposed MSE-CDP common facility centre and infrastructure interventions. A Ministry of Rural Development profile previously cited for Parev brass-utensil making returned 404 when rechecked on 24 December 2026. These historical references indicate local cluster context only; spellings vary, and current production is not verified.",
+      "craft_technique": "A previously cited Rural Development profile described peeling, hammering and polishing, but its URL now returns 404 and the detail remains unverified. The 2011 MSME cluster list does not describe production steps. Ask the maker which forming and finishing steps are used for the quoted item.",
       "food_safety_and_kalai": {
         "summary": "For any food-contact use, request documentation for the actual alloy, lining and intended food.",
         "unlined_decorative_note": "Craft context does not establish the lining or intended use of an individual product. Obtain those details from its maker.",
@@ -765,22 +765,22 @@
           "url": "https://lakhpatididi.gov.in/lakhpati-didis/rinki-devi/",
           "title": "Ministry of Rural Development: Parev brass utensil making",
           "accessStatus": "partial",
-          "supports": "The Ministry profile URL was reported returning 404 during the 2026-11-19 audit and was not rechecked on 2026-11-24; it does not provide reviewable support for this record.",
+          "supports": "The Ministry profile URL returned 404 when rechecked on 2026-12-24 and provides no reviewable support for this record.",
           "limitations": "Do not use this unavailable page to substantiate current craft, process, supplier or product claims.",
-          "checkedAt": "2026-11-19"
+          "checkedAt": "2026-12-24"
         },
         {
           "sourceId": "india-dcmsme-pareo-2011",
           "url": "https://www.dcmsme.gov.in/schemes/innovationclusters4.5.2011.pdf",
           "title": "Development Commissioner for MSME: innovation clusters, 2011",
-          "accessStatus": "partial",
-          "supports": "Search-indexed excerpts of the official report identify a brass and bronze metal utensils cluster at Pareo (Patna), list Pareo Bartan Kutir Udyog Samiti, and refer to MSME cluster support and a common facility centre.",
-          "limitations": "The PDF itself was not readable in this review, so this remains partial, historical search-index evidence. It does not establish current production, facility operation, project status, any individual supplier, product specification or safety.",
-          "checkedAt": "2026-12-23"
+          "accessStatus": "content-reviewed",
+          "supports": "The 2011 MSME innovation-cluster list includes a Brass and Bronze Metal Utensils Cluster at Pareo (Patna), Bihar, naming Pareo Bartan Kutir Udyog Samiti as the association and listing proposed MSE-CDP common facility centre and infrastructure interventions.",
+          "limitations": "Historical 2011 list of proposed or ongoing interventions; it does not establish current production, facility operation, project status, any individual supplier, product specification or safety.",
+          "checkedAt": "2026-12-24"
         }
       ],
-      "reviewed": "2026-10-13",
-      "evidence_note": "Primary sources support only the craft context described here. Some government craft pages were reviewed through indexed text because direct retrieval timed out. No individual supplier, current price, MOQ or food-contact suitability confirmed."
+      "reviewed": "2026-12-24",
+      "evidence_note": "Primary sources support only the craft context described here. The 2011 MSME list was read directly on 2026-12-24; the older Ministry profile returns 404. No individual supplier, current price, MOQ or food-contact suitability confirmed."
     },
     {
       "slug": "mirzapur",
@@ -914,8 +914,8 @@
         "dining"
       ],
       "headline": "Cups and plates in the historical account. Source context and item-specific sourcing questions.",
-      "heritage_background": "The Maharashtra State Gazetteers document Bhandara's historical brass-utensil industry, including cottage and mechanised units. The account uses mid-twentieth-century statistics. It supports historical context, not current workshop counts, output or trading conditions.",
-      "craft_technique": "The historical gazetteer lists presses, scraping equipment, spinning lathes and rolling machines alongside hand-operated cottage units. Confirm present-day methods with an identified maker.",
+      "heritage_background": "The Maharashtra State Gazetteers' brass utensils industry section documents Bhandara's historical brass-ware cottage and small-scale units, including cups, plates, gunds, jhakni, parat and ganj, and notes competition from stainless steel, glass and plastic wares. Its statistics date to the 1951 and 1961 censuses, so it supports historical context only, not current workshop counts, output or trading conditions.",
+      "craft_technique": "The gazetteer describes hand-operated cottage units and mechanised small units using power presses, fly presses, scraping machines, spinning lathes and rolling machines; confirm present-day methods with an identified maker.",
       "food_safety_and_kalai": {
         "summary": "For any food-contact use, request documentation for the actual alloy, lining and intended food.",
         "unlined_decorative_note": "Craft context does not establish the lining or intended use of an individual product. Obtain those details from its maker.",
@@ -948,7 +948,7 @@
       "faq_items": [
         {
           "question": "What evidence supports Bhandara's craft association?",
-          "answer": "The Maharashtra State Gazetteers document Bhandara's historical brass-utensil industry, including cottage and mechanised units. The account uses mid-twentieth-century statistics. It supports historical context, not current workshop counts, output or trading conditions."
+          "answer": "The Maharashtra State Gazetteers' brass utensils industry section documents Bhandara's historical brass-ware cottage and small-scale units and notes competition from stainless steel, glass and plastic wares. Its statistics date to the 1951 and 1961 censuses, so it supports historical context only, not current workshop counts, output or trading conditions."
         },
         {
           "question": "Is this workshop currently manufacturing brass utensils or reselling them?",
@@ -999,16 +999,17 @@
       "gi_status": "Check official GI and authorized-user records; current status not confirmed.",
       "sources": [
         {
+          "sourceId": "india-bhandara-gazetteer",
           "url": "https://archive.org/details/dli.ministry.08461",
           "title": "Maharashtra State Gazetteers: Bhandara District",
-          "checkedAt": "2026-11-24",
-          "accessStatus": "partial",
-          "supports": "Archive catalog identifies the Bhandara District Gazetteer; its historical brass-utensil passages were previously reviewed through digitized text.",
-          "limitations": "Historical evidence only, not current workshop counts, production or market conditions. Direct text retrieval failed during this review."
+          "checkedAt": "2026-12-24",
+          "accessStatus": "content-reviewed",
+          "supports": "The gazetteer's 'Brass Utensils Industry' section describes Bhandara's historical brassware cottage and small-scale units, products such as cups, plates, gunds, jhakni, parat and ganj, hand-operated and mechanised equipment including power presses, fly presses, spinning lathes and rolling machines, and competition from stainless steel, glass, chinaware and plasticware. It reports 350-plus cottage units in the 1951 Census and six registered factories in 1961.",
+          "limitations": "Historical government gazetteer (published 1979) using mid-twentieth-century statistics; it does not establish current workshops, production, market conditions, any supplier, alloy specification or food-contact safety."
         }
       ],
-      "reviewed": "2026-10-13",
-      "evidence_note": "Historical primary source reviewed through its indexed text; direct retrieval returned an error. No current supplier, workshop count, market address, price, MOQ or food-contact suitability confirmed."
+      "reviewed": "2026-12-24",
+      "evidence_note": "Historical primary source passage reviewed directly on 2026-12-24 through the Internet Archive full text. No current supplier, workshop count, market address, price, MOQ or food-contact suitability confirmed."
     },
     {
       "slug": "jagadhri",

@@ -77,7 +77,7 @@ def validate_citation(source, label, require_registry_fields=False):
         checked_at(source.get("checkedAt"), label)
 
 
-def validate_source_links(clusters, registry):
+def validate_source_links(clusters, registry, dataset="peetal-clusters.json"):
     evidence = registry.get("sources") if isinstance(registry, dict) else None
     require(isinstance(evidence, list), "sourcing-sources.json: expected a sources array")
     by_id = {source.get("id"): source for source in evidence if isinstance(source, dict)}
@@ -86,7 +86,7 @@ def validate_source_links(clusters, registry):
             source_id = reference.get("sourceId")
             if source_id is None:
                 continue
-            label = f"peetal-clusters.json:{cluster.get('slug')}:{index}"
+            label = f"{dataset}:{cluster.get('slug')}:{index}"
             require(isinstance(source_id, str) and source_id.strip(), f"{label}: sourceId must be non-empty text")
             canonical = by_id.get(source_id)
             require(canonical is not None, f"{label}: sourceId {source_id!r} is not in sourcing-sources.json")
@@ -106,8 +106,8 @@ def validate_json(name, value):
             for index, source in enumerate(sources):
                 label = f"{name}:{row['slug']}:{index}"
                 validate_citation(source, label)
-        if name == "peetal-clusters.json":
-            validate_source_links(value, read_json(DATA / "sourcing-sources.json"))
+        if name in ("peetal-clusters.json", "world-clusters.json"):
+            validate_source_links(value, read_json(DATA / "sourcing-sources.json"), name)
     elif name == "sourcing-sources.json":
         require(isinstance(value, dict) and isinstance(value.get("sources"), list), f"{name}: expected a sources array")
         unique_ids(value["sources"], "id", name)

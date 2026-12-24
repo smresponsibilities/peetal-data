@@ -17,13 +17,30 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - name: Restore audit history
+        uses: actions/cache@v4
+        with:
+          path: reports/source-audit-history.json
+          key: peetal-source-audit-history-${{ github.run_id }}
+          restore-keys: |
+            peetal-source-audit-history-
       - name: Validate the current data first
         run: python scripts/validate_data.py
       - name: Check cited pages without rewriting data
-        run: python scripts/audit_sources.py --output reports/source-audit.json
+        run: python scripts/audit_sources.py --output reports/source-audit.json --digest reports/source-review-digest.md --history reports/source-audit-history.json
+      - name: Publish concise source-review digest
+        uses: actions/upload-artifact@v4
+        with:
+          name: peetal-data-source-review-digest-${{ github.run_id }}
+          path: reports/source-review-digest.md
+          if-no-files-found: error
+          retention-days: 30
       - uses: actions/upload-artifact@v4
         with:
           name: peetal-data-source-audit-${{ github.run_id }}
-          path: reports/source-audit.json
+          path: |
+            reports/source-audit.json
+            reports/source-review-digest.md
+            reports/source-audit-history.json
           if-no-files-found: error
           retention-days: 30

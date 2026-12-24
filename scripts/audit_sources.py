@@ -1,9 +1,10 @@
 """Check source-page availability; never infer or rewrite source facts."""
 import argparse
 from concurrent.futures import ThreadPoolExecutor
-from datetime import datetime, timezone
+from datetime import date, datetime, timezone
 import ipaddress
 import json
+import os
 from pathlib import Path
 import socket
 import urllib.error
@@ -12,6 +13,9 @@ import urllib.request
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data"
+CLUSTER_DATASETS = ("peetal-clusters.json", "world-clusters.json")
+STALE_REVIEW_DAYS = 90
+HISTORY_LIMIT = 30
 
 
 def public_url(url):
@@ -31,7 +35,7 @@ class PublicRedirect(urllib.request.HTTPRedirectHandler):
 
 def source_urls():
     urls = set()
-    for filename in ("peetal-clusters.json", "world-clusters.json"):
+    for filename in CLUSTER_DATASETS:
         dataset = json.loads((DATA / filename).read_text(encoding="utf-8-sig"))
         for row in dataset["clusters"]:
             urls.update(source["url"] for source in row.get("sources", []))
@@ -62,9 +66,264 @@ def check(url):
         return {"url": url, "status": None, "availability": "unavailable-or-blocked", "contentVerified": False}
 
 
+def affected_records():
+    affected = {}
+    for filename in CLUSTER_DATASETS:
+        dataset = json.loads((DATA / filename).read_text(encoding="utf-8-sig"))
+        for row in dataset["clusters"]:
+            for index, source in enumerate(row.get("sources", [])):
+                url = source.get("url")
+                if not url:
+                    continue
+                affected.setdefault(url, []).append({
+                    "dataset": filename,
+                    "record": row.get("slug"),
+                    "field": f"sources[{index}]",
+                    "accessStatus": source.get("accessStatus"),
+                    "checkedAt": source.get("checkedAt"),
+                })
+    library = json.loads((DATA / "sourcing-sources.json").read_text(encoding="utf-8-sig"))
+    for source in library.get("sources", []):
+        url = source.get("url")
+        if not url:
+            continue
+        affected.setdefault(url, []).append({
+            "dataset": "sourcing-sources.json",
+            "record": source.get("id"),
+            "field": "sources",
+            "accessStatus": source.get("accessStatus"),
+            "checkedAt": source.get("checkedAt"),
+        })
+    return affected
+
+
+def review_records():
+    reviews = []
+    for filename in CLUSTER_DATASETS:
+        dataset = json.loads((DATA / filename).read_text(encoding="utf-8-sig"))
+        for row in dataset["clusters"]:
+            if row.get("reviewed"):
+                reviews.append({
+                    "dataset": filename,
+                    "record": row.get("slug"),
+                    "field": "reviewed",
+                    "date": row["reviewed"],
+                })
+            for index, source in enumerate(row.get("sources", [])):
+                if source.get("checkedAt"):
+                    reviews.append({
+                        "dataset": filename,
+                        "record": row.get("slug"),
+                        "field": f"sources[{index}].checkedAt",
+                        "date": source["checkedAt"],
+                    })
+    library = json.loads((DATA / "sourcing-sources.json").read_text(encoding="utf-8-sig"))
+    for source in library.get("sources", []):
+        if source.get("checkedAt"):
+            reviews.append({
+                "dataset": "sourcing-sources.json",
+                "record": source.get("id"),
+                "field": "checkedAt",
+                "date": source["checkedAt"],
+            })
+    return reviews
+
+
+def record_key(item):
+    return f"{item['dataset']}#{item['record']}"
+
+
+def record_link(dataset, record):
+    target = f"data/{dataset}#{record}"
+    repository = os.environ.get("GITHUB_REPOSITORY")
+    revision = os.environ.get("GITHUB_SHA")
+    if repository and revision:
+        return f"https://github.com/{repository}/blob/{revision}/{target}"
+    return target
+
+
+def stale_reviews(reviews, checked_on, days=STALE_REVIEW_DAYS):
+    stale = []
+    for item in reviews:
+        try:
+            reviewed_on = date.fromisoformat(item["date"])
+        except (KeyError, TypeError, ValueError):
+            continue
+        age = (checked_on - reviewed_on).days
+        if age > days:
+            stale.append({**item, "ageDays": age})
+    return stale
+
+
+def previous_checks(history_path):
+    try:
+        history = json.loads(history_path.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError):
+        return {}
+    checks = history.get("checks") if isinstance(history, dict) else None
+    if not isinstance(checks, dict):
+        return {}
+    previous = {}
+    for url, entries in checks.items():
+        if isinstance(entries, list) and entries:
+            previous[url] = entries[-1]
+    return previous
+
+
+def record_history(history_path, report):
+    try:
+        history = json.loads(history_path.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError):
+        history = {}
+    checks = history.get("checks") if isinstance(history, dict) else None
+    if not isinstance(checks, dict):
+        checks = {}
+    for result in report["results"]:
+        entries = checks.setdefault(result["url"], [])
+        if not isinstance(entries, list):
+            entries = []
+            checks[result["url"]] = entries
+        entries.append({
+            "checkedAt": report["checkedAt"],
+            "availability": result.get("availability"),
+            "status": result.get("status"),
+        })
+        del entries[:-HISTORY_LIMIT]
+    history_path.parent.mkdir(parents=True, exist_ok=True)
+    history_path.write_text(json.dumps({
+        "updatedAt": report["checkedAt"],
+        "checks": checks,
+    }, indent=2, sort_keys=True) + "\n", encoding="utf-8")
+
+
+def build_digest(report, affected, reviews, previous=None, checked_on=None):
+    checked_on = checked_on or date.fromisoformat(report["checkedAt"][:10])
+    previous = previous or {}
+    source_records = {}
+    http_errors = []
+    challenge_pages = []
+    for result in report["results"]:
+        url = result["url"]
+        availability = result.get("availability")
+        if availability == "responded":
+            continue
+        records = affected.get(url, [])
+        finding = {
+            "url": url,
+            "status": result.get("status"),
+            "availability": availability,
+            "previousCheck": previous.get(url),
+            "records": records,
+        }
+        if availability == "challenge-or-restricted":
+            challenge_pages.append(finding)
+        else:
+            http_errors.append(finding)
+        for record in records:
+            entry = source_records.setdefault(record_key(record), {
+                "dataset": record["dataset"],
+                "record": record["record"],
+                "link": record_link(record["dataset"], record["record"]),
+                "issues": [],
+            })
+            entry["issues"].append({
+                "url": url,
+                "status": result.get("status"),
+                "availability": availability,
+                "previousCheck": previous.get(url),
+            })
+    stale = stale_reviews(reviews, checked_on)
+    for item in stale:
+        entry = source_records.setdefault(record_key(item), {
+            "dataset": item["dataset"],
+            "record": item["record"],
+            "link": record_link(item["dataset"], item["record"]),
+            "issues": [],
+        })
+        entry["issues"].append({
+            "staleReview": item["date"],
+            "ageDays": item["ageDays"],
+            "field": item["field"],
+        })
+    return {
+        "checkedAt": report["checkedAt"],
+        "checkedOn": checked_on.isoformat(),
+        "uniqueUrls": report["uniqueUrls"],
+        "availabilityCounts": report["availabilityCounts"],
+        "staleReviewDays": STALE_REVIEW_DAYS,
+        "notice": report["notice"],
+        "sourceRecords": sorted(source_records.values(), key=lambda item: (item["dataset"], item["record"])),
+        "staleReviews": sorted(stale, key=lambda item: (item["dataset"], item["record"], item["field"])),
+        "httpErrors": http_errors,
+        "challengePages": challenge_pages,
+        "factsChanged": False,
+    }
+
+
+def render_digest(digest):
+    lines = [
+        f"# Source review digest - {digest['checkedOn']}",
+        "",
+        f"Checked {digest['uniqueUrls']} unique URLs. No curated claims, review dates or rates were changed.",
+        "",
+        "## Summary",
+        "",
+    ]
+    if digest["availabilityCounts"]:
+        for key in sorted(digest["availabilityCounts"]):
+            lines.append(f"- {key}: {digest['availabilityCounts'][key]}")
+    else:
+        lines.append("- No URLs checked")
+    lines += ["", "## By source record", ""]
+    if digest["sourceRecords"]:
+        for entry in digest["sourceRecords"]:
+            lines.append(f"### {entry['dataset']} · {entry['record']}")
+            lines.append("")
+            lines.append(f"Record: [{entry['dataset']}#{entry['record']}]({entry['link']})")
+            for issue in entry["issues"]:
+                if "staleReview" in issue:
+                    lines.append(f"- Stale review date: {issue['staleReview']} ({issue['ageDays']} days, {issue['field']})")
+                else:
+                    status = f"HTTP {issue['status']}" if issue["status"] is not None else "no HTTP status"
+                    previous = issue.get("previousCheck")
+                    previous_text = ""
+                    if previous:
+                        previous_text = f"; previous check {previous.get('checkedAt')}: {previous.get('availability')}"
+                    lines.append(f"- {issue['availability']} ({status}) — {issue['url']}{previous_text}")
+            lines.append("")
+    else:
+        lines += ["None.", ""]
+    lines += ["## Stale review dates", ""]
+    if digest["staleReviews"]:
+        for item in digest["staleReviews"]:
+            lines.append(f"- {item['dataset']}#{item['record']} · {item['field']} · {item['date']} ({item['ageDays']} days)")
+    else:
+        lines.append("None.")
+    lines += ["", "## HTTP errors", ""]
+    if digest["httpErrors"]:
+        for finding in digest["httpErrors"]:
+            status = f"HTTP {finding['status']}" if finding["status"] is not None else "no HTTP status"
+            records = ", ".join(sorted({f"{r['dataset']}#{r['record']}" for r in finding["records"]})) or "no affected record linked"
+            lines.append(f"- {finding['url']} — {finding['availability']} ({status}) · affected: {records}")
+    else:
+        lines.append("None.")
+    lines += ["", "## Challenge pages", ""]
+    if digest["challengePages"]:
+        for finding in digest["challengePages"]:
+            status = f"HTTP {finding['status']}" if finding["status"] is not None else "no HTTP status"
+            records = ", ".join(sorted({f"{r['dataset']}#{r['record']}" for r in finding["records"]})) or "no affected record linked"
+            lines.append(f"- {finding['url']} — {finding['availability']} ({status}) · affected: {records}")
+    else:
+        lines.append("None.")
+    lines += ["", "## Notice", "", digest["notice"], ""]
+    return "\n".join(lines)
+
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--output", type=Path, default=ROOT / "reports/source-audit.json")
+    parser.add_argument("--digest", type=Path, default=ROOT / "reports/source-review-digest.md")
+    parser.add_argument("--history", type=Path, default=ROOT / "reports/source-audit-history.json")
     args = parser.parse_args()
 
     urls = source_urls()
@@ -83,7 +342,12 @@ def main():
     }
     args.output.parent.mkdir(parents=True, exist_ok=True)
     args.output.write_text(json.dumps(report, indent=2) + "\n", encoding="utf-8")
-    print(f"Checked {len(urls)} unique URLs; availability counts: {counts}. No source facts were changed.")
+    previous = previous_checks(args.history)
+    digest = build_digest(report, affected_records(), review_records(), previous)
+    args.digest.parent.mkdir(parents=True, exist_ok=True)
+    args.digest.write_text(render_digest(digest), encoding="utf-8")
+    record_history(args.history, report)
+    print(f"Checked {len(urls)} unique URLs; availability counts: {counts}. Digest: {args.digest}. No source facts were changed.")
 
 
 if __name__ == "__main__":

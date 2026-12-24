@@ -37,10 +37,20 @@ class SourceLinkTests(unittest.TestCase):
             validate_data.validate_source_links(clusters, registry)
 
     def test_data_citation_ids_match_canonical_registry(self):
-        clusters = validate_data.read_json(ROOT / "data/peetal-clusters.json")
         registry = validate_data.read_json(ROOT / "data/sourcing-sources.json")
+        for filename in ("peetal-clusters.json", "world-clusters.json"):
+            clusters = validate_data.read_json(ROOT / "data" / filename)
 
-        validate_data.validate_source_links(clusters, registry)
+            validate_data.validate_source_links(clusters, registry, filename)
+
+    def test_world_cluster_citation_links_are_checked(self):
+        clusters = {"clusters": [{"slug": "pembarthi", "sources": [
+            {"sourceId": "india-gi-194", "url": "https://example.gov.in/other"}
+        ]}]}
+        registry = {"sources": [{"id": "india-gi-194", "url": "https://example.gov.in/craft"}]}
+
+        with self.assertRaisesRegex(ValueError, "sourceId URL differs"):
+            validate_data.validate_source_links(clusters, registry, "world-clusters.json")
 
     def test_curated_indian_references_are_in_daily_audit_input(self):
         required = {
@@ -48,6 +58,12 @@ class SourceLinkTests(unittest.TestCase):
             "https://www.tamilnadutourism.tn.gov.in/photos/crafts",
             "https://www.tamilnadutourism.tn.gov.in/photos/art-and-culture",
             "https://www.dcmsme.gov.in/schemes/innovationclusters4.5.2011.pdf",
+            "https://search.ipindia.gov.in/GIRPublicSearch/Application/Details/194",
+            "https://www.dsource.in/gallery/thathera-jaipur",
+            "https://www.keralatourism.org/destination/kunhimangalam-heritage-village-kannur-unique/706/",
+            "https://www.uttarakhandtourism.gov.in/package-details/A%20WALK%20THROUGH%20THE%20BAZAARS%20OF%20ALMORA",
+            "https://assam.gov.in/about-us/391",
+            "https://www.dcmsme.gov.in/schemes/Supplymentary%2055th.pdf",
         }
 
         self.assertTrue(required.issubset(set(audit_sources.source_urls())))

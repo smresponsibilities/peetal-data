@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "version": "1.0.0",
-  "updatedAt": "2026-12-23",
+  "updatedAt": "2026-12-24",
   "description": "Canonical input datasets consumed by Buypeetal builds.",
   "files": [
     { "name": "keyword-guides.json", "format": "json" },
