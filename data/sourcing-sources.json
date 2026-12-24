@@ -1572,14 +1572,14 @@
       "id": "india-dsource-jaipur-thathera",
       "title": "D'source: Thathera - Jaipur, the craft of making metal vessels",
       "publisher": "D'source, IDC School of Design, IIT Bombay (documented by NID Bengaluru)",
-      "url": "https://www.dsource.in/gallery/thathera-jaipur",
+      "url": "https://www.dsource.in/print/gallery/thathera-jaipur",
       "countries": ["India"],
       "topics": ["craft-history", "provenance"],
       "sourceType": "institution",
       "checkedAt": "2026-12-24",
       "accessStatus": "content-reviewed",
-      "supports": "The design-documentation gallery describes Thathera as a hereditary community in Jaipur and Jodhpur making copper and brass utensils, and illustrates sheet marking, cutting, beating, joining, grinding and buffing steps.",
-      "limitations": "Educational craft-process documentation; it does not verify the Thatheron ka Rasta lane, a named workshop or seller, current production, alloy specification or food-contact safety."
+      "supports": "The D'source print view describes Thathera as a hereditary community in Jaipur and Jodhpur making copper and brass utensils, and documents sheet marking, cutting, beating, joining, grinding and buffing steps.",
+      "limitations": "The regular gallery response contained an extensive unrelated spam-link block; the print view was used for review. Educational process documentation only: it does not verify a named workshop or seller, current production, alloy specification or food-contact safety."
     },
     {
       "id": "india-haryana-gazetteer-rewari-industries",

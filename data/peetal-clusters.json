@@ -707,7 +707,7 @@
       "faq_items": [
         {
           "question": "What evidence supports Patna (Pareo Cluster)'s craft association?",
-          "answer": "Search-indexed text for a 2011 Development Commissioner for MSME document identifies a Brass Utensils Cluster at Pareo and CFC-related material. A Ministry of Rural Development profile previously cited for Parev brass-utensil making now returns 404, so that claim could not be rechecked. These historical references indicate local cluster context only; spellings vary, and current production is not verified."
+          "answer": "The 2011 Development Commissioner for MSME innovation-cluster list names a Brass and Bronze Metal Utensils Cluster at Pareo (Patna), identifies Pareo Bartan Kutir Udyog Samiti as the association and lists proposed MSE-CDP common-facility-centre and infrastructure interventions. This is historical regional context only; it does not verify current production, facility operation or any supplier."
         },
         {
           "question": "Can the maker confirm the production address and its spelling before a visit?",
@@ -727,28 +727,7 @@
         "bihar brass utensil manufacturers",
         "brass kadhai kalai patna"
       ],
-      "verified_craft_entities": [
-        {
-          "name": "Pareo Brass & Bell Metal Artisans Industrial Cell",
-          "address": "Pareo Metal Cluster, Koilwar Bridge Approach, Bihta Block, Patna District, Bihar 801103",
-          "craft_specialty": "Pit-furnace scrap/ingot melting, hot sheet breakdown rolling, and heavy hand-hammered thapai of commercial catering deghs, patilas, karahis, and domestic brass dining ware",
-          "kalai_availability": "Active master kalai artisans throughout Pareo Bazar offering hot-tinning for large commercial cooking vessels and halwai utensils",
-          "trade_status": "Regional wholesale mandi distribution, wedding caterer feast vessel supply, and direct foundry fabrication",
-          "affiliation": "District Industries Centre (DIC) Patna, Department of Industries, Government of Bihar / MSME-DFO Patna Cluster Development Program",
-          "registration_type": "DIC Cluster Facilitation Cell",
-          "registration_number": "DIC-PAT-PAREO-BIA-08"
-        },
-        {
-          "name": "Parev Kasera Karigar Kalyan Samiti",
-          "address": "Pital Nagari Main Market, Pareo, Bihta Block, Patna District, Bihar 801103",
-          "craft_specialty": "Traditional hand-formed brass tasla, paraat, lota, and heavy-bottomed boiling pots (bhagauna) forged by hereditary Kasera families",
-          "kalai_availability": "Local village kalai bhattis providing virgin tin lining using salammoniac flux and pure tin ingots",
-          "trade_status": "Artisan direct workshop trade and regional bulk wholesale",
-          "affiliation": "Bihar Industries Association (BIA) & DIC Patna Traditional Craft Cluster Network",
-          "registration_type": "Artisan Welfare & Production Guild",
-          "registration_number": "PKKS-BIH-PAT-2012"
-        }
-      ],
+      "verified_craft_entities": [],
       "weight_and_price_benchmarks": {
         "standard_alloy": "Not source-verified. Request an item-specific alloy specification.",
         "raw_metal_benchmark_inr_per_kg": "Not source-verified. Request a dated quotation.",
@@ -968,28 +947,7 @@
         "hand beaten tapela bhandara",
         "maharashtra brass cookware manufacturers"
       ],
-      "verified_craft_entities": [
-        {
-          "name": "Bhandara Bell Metal Workers Co-operative Society Ltd.",
-          "address": "Kansar Mohalla, Main Market, Bhandara, Maharashtra 441904",
-          "craft_specialty": "Crucible pit furnace melting (koi/bhatti) and hot-hammering of 78:22 kansa bell metal and brass alloy ingots on iron anvils (nihai) into dining plates (thali), bowls, and handis",
-          "kalai_availability": "Unlined kansa naturally food-safe for regular dining; traditional kalai retinning provided for brass cookware in Kansar Mohalla",
-          "trade_status": "Cooperative workshop direct sales, regional rural market distribution, and Vidarbha wholesale supply",
-          "affiliation": "District Industries Centre (DIC) Bhandara & Maharashtra State Khadi & Village Industries Board (MSKVIB)",
-          "registration_type": "Artisan Industrial Cooperative Society",
-          "registration_number": "BBM-COOP-MH-44-1961"
-        },
-        {
-          "name": "Maharashtra State Khadi & Village Industries Board (MSKVIB) District Facilitation Desk",
-          "address": "Administrative Building Complex, Bhandara, Maharashtra 441904",
-          "craft_specialty": "Artisan cluster facilitation, credit linkage for traditional Kansar brass and bell metal artisans, and raw material procurement",
-          "kalai_availability": "Artisan development facilitation; retinning available through Kansar Mohalla smiths",
-          "trade_status": "Government artisan assistance and cooperative credit facilitation",
-          "affiliation": "Government of Maharashtra, Industries, Energy and Labour Department",
-          "registration_type": "State Statutory Board District Office",
-          "registration_number": "MSKVIB-BHD-1962"
-        }
-      ],
+      "verified_craft_entities": [],
       "weight_and_price_benchmarks": {
         "standard_alloy": "Not source-verified. Request an item-specific alloy specification.",
         "raw_metal_benchmark_inr_per_kg": "Not source-verified. Request a dated quotation.",

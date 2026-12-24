@@ -59,7 +59,7 @@ class SourceLinkTests(unittest.TestCase):
             "https://www.tamilnadutourism.tn.gov.in/photos/art-and-culture",
             "https://www.dcmsme.gov.in/schemes/innovationclusters4.5.2011.pdf",
             "https://search.ipindia.gov.in/GIRPublicSearch/Application/Details/194",
-            "https://www.dsource.in/gallery/thathera-jaipur",
+            "https://www.dsource.in/print/gallery/thathera-jaipur",
             "https://www.keralatourism.org/destination/kunhimangalam-heritage-village-kannur-unique/706/",
             "https://www.uttarakhandtourism.gov.in/package-details/A%20WALK%20THROUGH%20THE%20BAZAARS%20OF%20ALMORA",
             "https://assam.gov.in/about-us/391",
