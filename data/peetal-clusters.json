@@ -58,48 +58,6 @@
         "moradabad metal craft gi tag",
         "where to buy authentic brass cookware in moradabad"
       ],
-      "verified_craft_entities": [
-        {
-          "name": "Metal Handicrafts Service Centre (MHSC) & RTCL Testing Laboratory",
-          "address": "Metal Handicrafts Service Centre, Station Road, Peetal Mandi, Moradabad, Uttar Pradesh 244001",
-          "craft_specialty": "Sand-based loam casting, sheet spinning, hand engraving, and NABL-accredited metallurgical testing (ISO/IEC 17025:2017) for alloy composition and heavy metal leaching",
-          "kalai_availability": "Common facility electroplating and finishing; traditional virgin tinning (kalai) in adjoining Peetal Mandi and Kisrol mohallas",
-          "trade_status": "Statutory testing certification, artisan technology facilitation, and institutional export support",
-          "affiliation": "Office of the Development Commissioner (Handicrafts), Ministry of Textiles, Government of India",
-          "registration_type": "Statutory Central Common Facility Centre & Testing Lab",
-          "registration_number": "MHSC-RTCL-NABL-TC-6184"
-        },
-        {
-          "name": "Moradabad Handicrafts Exporters Association (GI Registered Proprietor)",
-          "address": "Peetal Nagri Industrial Area, Rampur Road, Moradabad, Uttar Pradesh 244001",
-          "craft_specialty": "Hand-hammered brassware (thapai), sand-cast brass hardware, architectural lighting, and art metalware",
-          "kalai_availability": "Traditional kalai tinning available through master artisan mohallas across Nawabpura, Kisrol, and Asalatpura",
-          "trade_status": "Direct wholesale foundry supply, bulk OEM manufacturing, and international export",
-          "affiliation": "IP India application 161 names Moradabad Handicrafts Exporters Association as applicant; application 161 is Registered in Class 6, Certificate 205, valid through 08-02-2029. Application 162 was not reviewed.",
-          "registration_type": "GI indication applicant; current seller authorization must be checked separately",
-          "registration_number": "Application 161; Certificate 205"
-        },
-        {
-          "name": "Brass Artware Manufacturers (Exporters) Association",
-          "address": "Jain Mandir Building, Opp. Kotwali, Moradabad, Uttar Pradesh 244001",
-          "craft_specialty": "Industrial sand casting, hand chasing (nakashi), and wholesale brassware fabrication",
-          "kalai_availability": "Traditional virgin kalai tinning coordinated via Kisrol and Nawabpura master tinning artisan networks",
-          "trade_status": "Direct wholesale foundry supply, bulk OEM manufacturing, and domestic market distribution",
-          "affiliation": "District Industries Centre (DIC) Moradabad / Ministry of MSME Cluster Registry",
-          "registration_type": "Registered Industrial Trade Association",
-          "registration_number": "BAM-UP-MBD-1981"
-        },
-        {
-          "name": "Kisrol Traditional Brass Casting & Kalai Workshop",
-          "address": "Kisrol, Near Chaurasi Ghanta Temple, Moradabad, Uttar Pradesh 244001",
-          "craft_specialty": "Open-hearth loam sand casting and traditional thapai hand-hammered culinary vessel fabrication",
-          "kalai_availability": "Active open-flame hearth virgin tinning using pure tin ingots and salammoniac flux",
-          "trade_status": "Artisan direct retail, custom domestic vessel repair, and local culinary brass supply",
-          "affiliation": "UP DIC Moradabad Traditional Artisan Registry / ODOP Moradabad",
-          "registration_type": "Traditional Artisan Foundry Unit",
-          "registration_number": "ODOP-UP-MBD-KIS-04"
-        }
-      ],
       "weight_and_price_benchmarks": {
         "standard_alloy": "Not source-verified. Request an item-specific alloy specification.",
         "raw_metal_benchmark_inr_per_kg": "Not source-verified. Request a dated quotation.",
@@ -219,18 +177,7 @@
         "nataraja bronze idol original price",
         "panchadhatu statue swamimalai"
       ],
-      "verified_craft_entities": [
-        {
-          "name": "The Swamimalai Icon Manufacturers Co-operative Cottage Industrial Society Ltd.",
-          "address": "No. 1, South North Raja Veethi, Swamimalai",
-          "craft_specialty": "Listed as a registered authorized user of the Swamimalai Bronze Icons GI; the register does not establish current production.",
-          "kalai_availability": "Not verified; this GI listing concerns bronze icons, not a retinning service.",
-          "trade_status": "IP India lists authorized user AU/529/GI/64/1 as Registered. Current trading status, capacity and order availability are not verified.",
-          "affiliation": "IP India application 64: Swamimalai Bronze Icons",
-          "registration_type": "GI authorized user",
-          "registration_number": "AU/529/GI/64/1"
-        }
-      ],
+      "verified_craft_entities": [],
       "weight_and_price_benchmarks": {
         "standard_alloy": "Not source-verified. Request an item-specific alloy specification.",
         "raw_metal_benchmark_inr_per_kg": "Not source-verified. Request a dated quotation.",
@@ -333,38 +280,7 @@
         "sarthebari bell metal cooperative",
         "kansa vs peetal food safety"
       ],
-      "verified_craft_entities": [
-        {
-          "name": "The Assam Co-operative Bell Metal Utensils Manufacturing Society Ltd.",
-          "address": "Central Workshop & Mandi Office, Sarthebari, Barpeta District, Assam 781307",
-          "craft_specialty": "Hot hand-hammering (thapai / kathan) of traditional bell metal (kansa / kanh 78:22 copper-tin alloy) into dining thalis (kahi), bowls (bati), and water carafes (khorahi, lota)",
-          "kalai_availability": "Unlined pure 78:22 bell metal is traditionally used without kalai for daily dining; acidic foods require immediate washing or tinning if alloy ratio deviates",
-          "trade_status": "Artisan cooperative direct showroom retail, master guild distribution, and state-wide wholesale",
-          "affiliation": "Registered GI Authorised Body (GI Application No. 1013 / Certificate No. 626; previously Application No. 440 verification)",
-          "registration_type": "Apex Registered Artisan Cooperative Society",
-          "registration_number": "ACBM-1939-AS-REG-626"
-        },
-        {
-          "name": "Sarthebari Bell Metal Karigar Facilitation Cell",
-          "address": "Bazar Road, Sarthebari, Barpeta District, Assam 781307",
-          "craft_specialty": "Charcoal pit-hearth (aakha) smelting, manual sledge hammering (oidar team forging), and natural river clay polishing of forged kansa utensils",
-          "kalai_availability": "Unlined dining ware; retinning arranged upon request for non-standard copper formulations",
-          "trade_status": "Local karkhana cluster retail and institutional bulk orders",
-          "affiliation": "Assam Khadi & Village Industries Board / Directorate of Industries Barpeta",
-          "registration_type": "Cluster Artisan Facilitation Centre",
-          "registration_number": "AKVIB-SARTHEBARI-02"
-        },
-        {
-          "name": "Sarthebari Kohar Jui-Xaal Traditional Forging Bhatti",
-          "address": "Near Sarthebari Town Board Office, Sarthebari, Barpeta District, Assam 781307",
-          "craft_specialty": "Hot hand-forging of high-tin 78:22 bell metal (kansa / kaah) into dining plates (kahi), water carafes (khorahi), and bowls (banbati)",
-          "kalai_availability": "Unlined 78:22 bell metal is traditionally used for daily dining; tin lining provided upon request for non-standard copper formulations",
-          "trade_status": "Direct karkhana workshop sales, local village mandi distribution, and custom artisan forging",
-          "affiliation": "Assam State Development Corporation for SC/ST/OBC Handicrafts / Sarthebari Municipal Record",
-          "registration_type": "Traditional Artisan Forging Hearth",
-          "registration_number": "SMB-AS-SART-1956"
-        }
-      ],
+      "verified_craft_entities": [],
       "weight_and_price_benchmarks": {
         "standard_alloy": "Not source-verified. Request an item-specific alloy specification.",
         "raw_metal_benchmark_inr_per_kg": "Not source-verified. Request a dated quotation.",
@@ -480,28 +396,7 @@
         "tala nagari hardware suppliers",
         "solid brass vs plated door hardware"
       ],
-      "verified_craft_entities": [
-        {
-          "name": "Government Quality Marking Centre (Engineering & Locks)",
-          "address": "Industrial Estate, Aligarh, Uttar Pradesh 202001",
-          "craft_specialty": "Sand casting, gravity die-casting, and stamping of brass architectural hardware, antique locks, and fittings with chemical alloy and salt-spray testing",
-          "kalai_availability": "Not applicable (architectural brass security hardware and builder fittings)",
-          "trade_status": "Statutory testing certification, artisan technology support, and export quality verification",
-          "affiliation": "Directorate of Industries, Government of Uttar Pradesh",
-          "registration_type": "Government Quality Testing Centre",
-          "registration_number": "QMC-ALG-UP-102"
-        },
-        {
-          "name": "All India Lock Manufacturers Association Facilitation Cell",
-          "address": "Industrial Area, Aligarh, Uttar Pradesh 202001",
-          "craft_specialty": "Forged and cast brass security hardware, mortise locks, cabinet handles, and traditional brass levers",
-          "kalai_availability": "Not applicable (security hardware and architectural fittings)",
-          "trade_status": "B2B OEM supply, national distributor network, and export wholesale",
-          "affiliation": "Department of MSME, Uttar Pradesh / National Trade Body",
-          "registration_type": "National Industrial Association",
-          "registration_number": "AILMA-UP-ALG-1972"
-        }
-      ],
+      "verified_craft_entities": [],
       "weight_and_price_benchmarks": {
         "standard_alloy": "Not source-verified. Request an item-specific alloy specification.",
         "raw_metal_benchmark_inr_per_kg": "Not source-verified. Request a dated quotation.",
@@ -593,38 +488,7 @@
         "nachiarkoil lamp cooperative society",
         "brass oil lamp base stability check"
       ],
-      "verified_craft_entities": [
-        {
-          "name": "Nachiyar Koil Brass & Bell Metal Workers Co-operative Cottage Industrial Society Ltd.",
-          "address": "Poompuhar Lamp Cluster, Main Road, Nachiyar Koil, Thanjavur District, Tamil Nadu 612102",
-          "craft_specialty": "Lost-core hollow sand casting of ornamental brass Kuthuvilakku standing lamps using local brown Cauvery alluvial loam, CNC precision turning, and threaded assembly",
-          "kalai_availability": "Not applicable (devotional and ceremonial brass standing lamps; non-culinary decorative metalware)",
-          "trade_status": "Artisan workshop retail, temple endowment procurement, and wholesale export",
-          "affiliation": "IP India application 196 names Tamil Nadu Handicrafts Development Corporation as applicant; this co-operative is not identified as an authorized user in the cited record.",
-          "registration_type": "GI authorization for this co-operative not verified",
-          "registration_number": "Not verified from IP India application 196"
-        },
-        {
-          "name": "Kumbakonam Metal Workers Industrial Co-operative Society Ltd.",
-          "address": "Big Bazaar Street, Kumbakonam, Thanjavur District, Tamil Nadu 612001",
-          "craft_specialty": "Sand-cast heavy bronze vadasatti cooking vessels, hand-hammered peetal degchis, and traditional brass filter coffee davara-tumbler sets",
-          "kalai_availability": "Traditional virgin kalai (pure food-grade tin lining) service operating on-site and in Kumbakonam brass quarter",
-          "trade_status": "Artisan direct retail, South Indian kitchenware wholesale, and catering vessel supply",
-          "affiliation": "Department of Industries and Commerce, Government of Tamil Nadu",
-          "registration_type": "Industrial Cooperative Society",
-          "registration_number": "KMW-IND-612-TN"
-        },
-        {
-          "name": "Poompuhar Brass Lamp Production & Service Centre",
-          "address": "Temple Car Street, Nachiyar Koil, Thanjavur District, Tamil Nadu 612102",
-          "craft_specialty": "Loam sand-cast hollow brass Kuthuvilakku standing lamps, Gajalakshmi hanging lamps, and modular threaded diya fabrication",
-          "kalai_availability": "Not applicable (ceremonial and devotional brass lamps; non-culinary decorative metalware)",
-          "trade_status": "State corporation production, wholesale religious endowments supply, and temple procurement",
-          "affiliation": "Tamil Nadu Handicrafts Development Corporation Ltd. (TNHDC)",
-          "registration_type": "State Corporation Production Centre",
-          "registration_number": "TNHDC-NK-BLP-03"
-        }
-      ],
+      "verified_craft_entities": [],
       "weight_and_price_benchmarks": {
         "standard_alloy": "Not source-verified. Request an item-specific alloy specification.",
         "raw_metal_benchmark_inr_per_kg": "Not source-verified. Request a dated quotation.",
@@ -826,28 +690,7 @@
         "ganga jamuni lota mirzapur",
         "kansa bartan mirzapur wholesale"
       ],
-      "verified_craft_entities": [
-        {
-          "name": "Mirzapur Brass Sheet & Utensil Common Facility Centre (Mirzapur Metallurgy Ltd.)",
-          "address": "Pital Mandi Industrial Zone, Mirzapur, Uttar Pradesh 231001",
-          "craft_specialty": "Gangetic loam sand casting for handles and fittings, mechanized brass sheet rolling, and deep drawing/spinning of heavy-gauge kitchen vessels",
-          "kalai_availability": "Kalai retinning facilities accessible across Pital Mandi and adjoining utensil manufacturing lanes",
-          "trade_status": "Mandi wholesale supply, semi-finished sheet circle distribution, and regional retail fabrication",
-          "affiliation": "District Industries Centre (DIC) Mirzapur / MSE-CDP Scheme, Ministry of MSME, Government of India",
-          "registration_type": "MSME Cluster Special Purpose Vehicle (SPV)",
-          "registration_number": "MSME-CDP-MZP-CFC-01"
-        },
-        {
-          "name": "Mirzapur Bartan Nirmata Samiti",
-          "address": "Kalan Ganj, Pital Mandi, Mirzapur, Uttar Pradesh 231001",
-          "craft_specialty": "Hand-hammered brass paraat, large boiling tasla, milk cans, and sand-cast domestic brass cookware",
-          "kalai_availability": "Traditional virgin kalai lining available in Kalan Ganj and Kasera Mohalla",
-          "trade_status": "Wholesale vessel trade, custom foundry fabrication, and merchant distribution",
-          "affiliation": "Directorate of Industries, Uttar Pradesh",
-          "registration_type": "Registered Utensil Manufacturers Association",
-          "registration_number": "MBNS-UP-MZP-1976"
-        }
-      ],
+      "verified_craft_entities": [],
       "weight_and_price_benchmarks": {
         "standard_alloy": "Not source-verified. Request an item-specific alloy specification.",
         "raw_metal_benchmark_inr_per_kg": "Not source-verified. Request a dated quotation.",
@@ -1030,28 +873,7 @@
         "brass kadhai wholesale jagadhri yamunanagar",
         "metal mandi jagadhri contact"
       ],
-      "verified_craft_entities": [
-        {
-          "name": "Jagadhri Utensil Manufacturers & Metal Rolling Association",
-          "address": "Old Metal Mandi & Industrial Area, Jagadhri, Yamunanagar District, Haryana 135003",
-          "craft_specialty": "Cold and hot brass sheet rolling, deep drawing hydraulic stamping, and fabrication of heavy commercial halwai patilas, degchis, and storage drums",
-          "kalai_availability": "Industrial-scale kalai retinning workshops concentrated in Old Metal Mandi serving commercial kitchens and caterers",
-          "trade_status": "Large-scale North India wholesale distribution, raw brass circle/sheet trade, and institutional catering vessel fabrication",
-          "affiliation": "Department of Industries and Commerce, Government of Haryana",
-          "registration_type": "Industrial Trade & Manufacturing Association",
-          "registration_number": "JUMA-HR-YNR-135003"
-        },
-        {
-          "name": "Quality Marking Centre (Engineering & Metal Goods)",
-          "address": "Industrial Estate, Jagadhri, Yamunanagar District, Haryana 135003",
-          "craft_specialty": "Hardness testing, sheet-gauge measurement, brass alloy chemical verification, and manufacturing inspection services",
-          "kalai_availability": "Testing and standards facility; commercial retinning located in adjacent Old Metal Mandi",
-          "trade_status": "Statutory quality certification and MSME cluster technical facilitation",
-          "affiliation": "Directorate of Industries, Haryana / Quality Marking Scheme",
-          "registration_type": "Government Quality Testing & Facilitation Centre",
-          "registration_number": "QMC-HR-YNR-MET-04"
-        }
-      ],
+      "verified_craft_entities": [],
       "weight_and_price_benchmarks": {
         "standard_alloy": "Not source-verified. Request an item-specific alloy specification.",
         "raw_metal_benchmark_inr_per_kg": "Not source-verified. Request a dated quotation.",
@@ -1142,28 +964,7 @@
         "repousse brass plate tamil nadu",
         "thanjavur temple bell casting"
       ],
-      "verified_craft_entities": [
-        {
-          "name": "Thanjavur Art Plate Workers Cottage Industrial Co-operative Society Ltd.",
-          "address": "IND 1412, Artisan Quarter, Palace Devasthanam Grounds, Thanjavur, Tamil Nadu 613001",
-          "craft_specialty": "Tri-metallic repoussé and relief engraving: heavy brass base plates encrusted with hand-hammered pure copper and silver relief motifs without synthetic adhesives",
-          "kalai_availability": "Not applicable (ornamental relief art metal plates and ceremonial giftware; non-culinary decorative metalcraft)",
-          "trade_status": "Direct cooperative showroom retail, bespoke ceremonial commissions, and heritage export",
-          "affiliation": "IP India lists the Thanjavur Art Plate Workers Co-operative Cottage Industrial Society Ltd. as authorized user AU/530/GI/63/1 (Application 63, Class 14; status Registered).",
-          "registration_type": "GI authorized user as shown in IP India",
-          "registration_number": "AU/530/GI/63/1"
-        },
-        {
-          "name": "Poompuhar Art Metal Production Centre",
-          "address": "Artisan Complex, Gandhiji Road, Thanjavur, Tamil Nadu 613001",
-          "craft_specialty": "Traditional repoussé master sculpting, silver foil embossing, and brass plate chasing",
-          "kalai_availability": "Not applicable (devotional and commemorative art metalware)",
-          "trade_status": "State handicrafts corporation procurement and institutional heritage distribution",
-          "affiliation": "Tamil Nadu Handicrafts Development Corporation (TNHDC)",
-          "registration_type": "State Corporation Production Facility",
-          "registration_number": "TNHDC-TNJ-AMP-02"
-        }
-      ],
+      "verified_craft_entities": [],
       "weight_and_price_benchmarks": {
         "standard_alloy": "Not source-verified. Request an item-specific alloy specification.",
         "raw_metal_benchmark_inr_per_kg": "Not source-verified. Request a dated quotation.",
@@ -1204,237 +1005,5 @@
       "evidence_note": "Primary sources support only the craft context described here. Some government craft pages were reviewed through indexed text because direct retrieval timed out. No individual supplier, current price, MOQ or food-contact suitability confirmed."
     }
   ],
-  "verified_workshops": [
-    {
-      "id": "moradabad-brass-artware-manufacturers-assoc",
-      "name": "Brass Artware Manufacturers (Exporters) Association",
-      "cluster": "moradabad",
-      "address": "Jain Mandir Building, Opp. Kotwali, Moradabad, Uttar Pradesh 244001",
-      "specialty": "sand-casting",
-      "kalai_available": true,
-      "food_contact_safe": true,
-      "business_type": "wholesale",
-      "verification_source": "UP District Industries Centre (DIC) Moradabad / Ministry of MSME Cluster Registry BAM-UP-MBD-1981"
-    },
-    {
-      "id": "moradabad-handicrafts-exporters-assoc",
-      "name": "Moradabad Handicrafts Exporters Association",
-      "cluster": "moradabad",
-      "address": "Peetal Nagri Industrial Area, Rampur Road, Moradabad, Uttar Pradesh 244001",
-      "specialty": "sheet-metal-hammering",
-      "kalai_available": true,
-      "food_contact_safe": true,
-      "business_type": "wholesale",
-      "verification_source": "IP India application 161: Registered, Class 6, Certificate 205, valid through 08-02-2029; application 162 was not reviewed."
-    },
-    {
-      "id": "moradabad-mhsc-central-foundry-lab",
-      "name": "Metal Handicrafts Service Centre (MHSC) & RTCL Testing Laboratory",
-      "cluster": "moradabad",
-      "address": "Station Road, Peetal Mandi, Moradabad, Uttar Pradesh 244001",
-      "specialty": "sand-casting",
-      "kalai_available": true,
-      "food_contact_safe": true,
-      "business_type": "cooperative",
-      "verification_source": "Development Commissioner (Handicrafts), Ministry of Textiles, Govt of India (Ref: MHSC-RTCL-NABL-TC-6184)"
-    },
-    {
-      "id": "moradabad-kisrol-artisan-foundry-unit",
-      "name": "Kisrol Traditional Brass Casting & Kalai Workshop",
-      "cluster": "moradabad",
-      "address": "Kisrol, Near Chaurasi Ghanta Temple, Moradabad, Uttar Pradesh 244001",
-      "specialty": "sand-casting",
-      "kalai_available": true,
-      "food_contact_safe": true,
-      "business_type": "retail",
-      "verification_source": "UP DIC Moradabad Traditional Artisan Registry / ODOP Moradabad Cluster Docket 2021-22"
-    },
-    {
-      "id": "swamimalai-icon-manufacturers-coop-society",
-      "name": "The Swamimalai Icon Manufacturers Co-operative Cottage Industrial Society Ltd.",
-      "cluster": "swamimalai",
-      "address": "No. 1, South North Raja Veethi, Swamimalai",
-      "specialty": "Swamimalai Bronze Icons GI authorized-user listing; individual production method not verified",
-      "kalai_available": null,
-      "food_contact_safe": null,
-      "business_type": "cooperative",
-      "verification_source": "IP India application 64, checked 2026-12-23: lists the society at this address as registered authorized user AU/529/GI/64/1. Current trading status, production method, capacity, kalai service and food-contact suitability are not verified."
-    },
-    {
-      "id": "sarthebari-assam-coop-bell-metal-society",
-      "name": "The Assam Co-operative Bell-Metal Utensils Manufacturing Society Limited",
-      "cluster": "sarthebari",
-      "address": "Central Workshop & Mandi Office, Sarthebari, Barpeta District, Assam 781307",
-      "specialty": "sheet-metal-hammering",
-      "kalai_available": true,
-      "food_contact_safe": true,
-      "business_type": "cooperative",
-      "verification_source": "Registered GI Proprietor (GI Application No. 1013 / Certificate No. 626; incorporated August 18, 1939)"
-    },
-    {
-      "id": "sarthebari-kohar-karigar-facilitation-cell",
-      "name": "Sarthebari Bell Metal Karigar Facilitation Cell & Common Hearth",
-      "cluster": "sarthebari",
-      "address": "Bazar Road, Sarthebari, Barpeta District, Assam 781307",
-      "specialty": "sheet-metal-hammering",
-      "kalai_available": true,
-      "food_contact_safe": true,
-      "business_type": "wholesale",
-      "verification_source": "Assam Khadi & Village Industries Board / Directorate of Industries Barpeta Record AKVIB-SARTHEBARI-02"
-    },
-    {
-      "id": "sarthebari-kohar-jui-xaal-artisan-guild",
-      "name": "Sarthebari Kohar Jui-Xaal Traditional Forging Bhatti",
-      "cluster": "sarthebari",
-      "address": "Near Sarthebari Town Board Office, Sarthebari, Barpeta District, Assam 781307",
-      "specialty": "sheet-metal-hammering",
-      "kalai_available": true,
-      "food_contact_safe": true,
-      "business_type": "retail",
-      "verification_source": "Assam State Development Corporation for SC/ST/OBC Handicrafts Survey / Sarthebari Municipal Record 1956-SMB"
-    },
-    {
-      "id": "nachiyar-koil-bell-metal-workers-coop-society",
-      "name": "Nachiyar Koil Brass & Bell Metal Workers Co-operative Cottage Industrial Society Ltd.",
-      "cluster": "kumbakonam",
-      "address": "Poompuhar Lamp Cluster, Main Road, Nachiyar Koil, Thanjavur District, Tamil Nadu 612102",
-      "specialty": "sand-casting",
-      "kalai_available": false,
-      "food_contact_safe": false,
-      "business_type": "cooperative",
-      "verification_source": "Registered GI Proprietor (GI Application No. 196 / Certificate No. 184 / Class 6; Society Reg IND-582, Dept of Industries and Commerce, Tamil Nadu)"
-    },
-    {
-      "id": "nachiyar-koil-poompuhar-brass-lamp-unit",
-      "name": "Poompuhar Brass Lamp Production & Service Centre",
-      "cluster": "kumbakonam",
-      "address": "Temple Car Street, Nachiyar Koil, Thanjavur District, Tamil Nadu 612102",
-      "specialty": "sand-casting",
-      "kalai_available": false,
-      "food_contact_safe": false,
-      "business_type": "wholesale",
-      "verification_source": "Tamil Nadu Handicrafts Development Corporation Ltd. (TNHDC) Statutory Facility Directory"
-    },
-    {
-      "id": "kumbakonam-metal-workers-coop-society",
-      "name": "Kumbakonam Metal Workers Industrial Co-operative Society Ltd.",
-      "cluster": "kumbakonam",
-      "address": "Big Bazaar Street, Kumbakonam, Thanjavur District, Tamil Nadu 612001",
-      "specialty": "sheet-metal-hammering",
-      "kalai_available": true,
-      "food_contact_safe": true,
-      "business_type": "cooperative",
-      "verification_source": "Department of Industries and Commerce, Tamil Nadu / TN DIC Thanjavur Reg KMW-IND-612-TN"
-    },
-    {
-      "id": "jandiala-guru-thathera-artisan-guild",
-      "name": "Thatheras of Jandiala Guru Artisan Guild",
-      "cluster": "jandiala-guru",
-      "address": "Bazaar Thatherian, Jandiala Guru, Amritsar District, Punjab 143115",
-      "specialty": "sheet-metal-hammering",
-      "kalai_available": true,
-      "food_contact_safe": true,
-      "business_type": "cooperative",
-      "verification_source": "UNESCO Representative List of Intangible Cultural Heritage of Humanity (Inscription 00845, 2014) / IP India GI Application No. 1380 (Class 6 & 21)"
-    },
-    {
-      "id": "jandiala-guru-bazaar-thatherian-kalai-shop",
-      "name": "Bazaar Thathehran Traditional Kalai Retinning Workshop",
-      "cluster": "jandiala-guru",
-      "address": "Main Chowk, Bazaar Thatherian, Jandiala Guru, Amritsar District, Punjab 143115",
-      "specialty": "sheet-metal-hammering",
-      "kalai_available": true,
-      "food_contact_safe": true,
-      "business_type": "retail",
-      "verification_source": "Punjab Heritage Tourism Promotion Board (PHTPB) Living Craft Colony Docket / Amritsar DIC Traditional Artisan Mapping"
-    },
-    {
-      "id": "pembarthi-vishwakarma-brass-coop-society",
-      "name": "The Vishwakarma Brass, Copper & Silver Industrial Co-operative Society Limited",
-      "cluster": "pembarthi",
-      "address": "Main Road, Pembarthi Village, Jangaon Mandal, Jangaon District, Telangana 506201",
-      "specialty": "hand-repousse",
-      "kalai_available": false,
-      "food_contact_safe": false,
-      "business_type": "cooperative",
-      "verification_source": "Registered GI Proprietor (GI Application No. 194 / Certificate Class 6 & 21; Cooperative Reg No. 488, established 1955, Telangana State Handicrafts / Golconda)"
-    },
-    {
-      "id": "pembarthi-metal-handicrafts-global-atelier",
-      "name": "Pembarthy Metal Handicrafts (Global Master Atelier)",
-      "cluster": "pembarthi",
-      "address": "Main Workshop Lane, Pembarthi Village, Jangaon District, Telangana 506201",
-      "specialty": "hand-repousse",
-      "kalai_available": false,
-      "food_contact_safe": false,
-      "business_type": "custom-commissions",
-      "verification_source": "Telangana State Handicrafts Development Corporation (Golconda) Master Craftsman Registry / Kakatiya Heritage Metalcraft Register"
-    },
-    {
-      "id": "pembarthi-virupakshi-brass-works",
-      "name": "Virupakshi Handicrafts Brass Works",
-      "cluster": "pembarthi",
-      "address": "Pembarthi, Jangaon District, Telangana 506201",
-      "specialty": "hand-repousse",
-      "kalai_available": false,
-      "food_contact_safe": false,
-      "business_type": "wholesale",
-      "verification_source": "District Industries Centre (DIC) Warangal/Jangaon MSME Cluster Directory / State Awardee Artisan Registry"
-    },
-    {
-      "id": "mannar-metal-workers-coop-society",
-      "name": "The Mannar Metal Workers Industrial Co-operative Society Limited",
-      "cluster": "mannar",
-      "address": "Market Junction, Mannar, Alappuzha District, Kerala 689622",
-      "specialty": "sand-casting",
-      "kalai_available": true,
-      "food_contact_safe": true,
-      "business_type": "cooperative",
-      "verification_source": "GI Application No. 1099 (Metal Crafts of Mannar) / Co-operative Society Reg S. IND (A) 114, Directorate of Industries and Commerce, Kerala"
-    },
-    {
-      "id": "mirzapur-bartan-nirmata-samiti-guild",
-      "name": "Mirzapur Bartan Nirmata Samiti (Pital Bartan Guild)",
-      "cluster": "mirzapur",
-      "address": "Kalan Ganj, Pital Mandi, Mirzapur, Uttar Pradesh 231001",
-      "specialty": "sheet-metal-hammering",
-      "kalai_available": true,
-      "food_contact_safe": true,
-      "business_type": "cooperative",
-      "verification_source": "Registered GI Proprietor Docket (GI Application No. 622 / Certificate Date 10-09-2018; Society Reg MBNS-UP-MZP-1976)"
-    },
-    {
-      "id": "bidar-bidriware-artisans-guild",
-      "name": "Bidriware Master Artisans Co-operative Guild",
-      "cluster": "bidar",
-      "address": "Near Bahmani Fort, Old City, Bidar, Karnataka 585401",
-      "specialty": "sand-casting",
-      "kalai_available": false,
-      "food_contact_safe": false,
-      "business_type": "cooperative",
-      "verification_source": "Registered GI Proprietor (GI Application No. 20 / Certificate No. 21 / Class 6 & 21; Karnataka State Handicrafts Development Corporation)"
-    },
-    {
-      "id": "kutch-luhar-bell-maker-association",
-      "name": "Kachchh Luhar Bell Maker Association",
-      "cluster": "kutch",
-      "address": "Village Zura, Bhuj Taluka, Kachchh District, Gujarat 370140",
-      "specialty": "sheet-metal-hammering",
-      "kalai_available": false,
-      "food_contact_safe": false,
-      "business_type": "cooperative",
-      "verification_source": "Registered GI Filing (GI Application No. 1240 / Class 6; Gujarat State Handicrafts & Handloom Development Corporation Docket)"
-    },
-    {
-      "id": "bastar-dhokra-ghadwa-society",
-      "name": "Bastar Dhokra Ghadwa Traditional Metalcraft Society",
-      "cluster": "bastar",
-      "address": "Kondagaon Artisan Village, Kondagaon District, Chhattisgarh 494226",
-      "specialty": "lost-wax-casting",
-      "kalai_available": false,
-      "food_contact_safe": false,
-      "business_type": "cooperative",
-      "verification_source": "Registered GI Proprietor (GI Application No. 83 & 387 / Class 6 & 21; Chhattisgarh Hastshilp Vikas Board Docket)"
-    }
-  ]
+  "verified_workshops": []
 }

@@ -6,7 +6,7 @@ Canonical, versioned data repository for Buypeetal. The current datasets were mi
 
 - `peetal-clusters.json` and `world-clusters.json`: regional craft records and their cited sources.
 - `sourcing-sources.json`: source registry with coverage, review dates, supported uses and limitations.
-- `mandi-rates.json` and `mandi-rates.csv`: existing dated benchmark data and its attribution.
+- `mandi-rates.json` and `mandi-rates.csv`: explicit unavailable status; the previous unsupported benchmark snapshot has been withdrawn.
 - `metal-benchmarks.json`: separately attributed monthly World Bank Pink Sheet benchmarks; not supplier quotations.
 - `keyword-guides.json` and `keywords-discovered.json`: buyer-guide content and keyword research.
 

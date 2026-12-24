@@ -122,7 +122,13 @@ def validate_json(name, value):
         require(all(isinstance(row, dict) and isinstance(row.get("keyword"), str) for row in value["keywords"]),
                 f"{name}: every keyword record needs a keyword string")
     elif name == "mandi-rates.json":
-        require(isinstance(value, dict) and isinstance(value.get("last_updated"), str), f"{name}: missing last_updated")
+        require(isinstance(value, dict) and set(value) == {"status", "currency", "notice", "benchmarks"},
+                f"{name}: unexpected rate snapshot fields")
+        require(value.get("status") == "unavailable" and value.get("currency") == "INR",
+                f"{name}: rate snapshot must remain explicitly unavailable")
+        require(isinstance(value.get("notice"), str) and value["notice"].strip(),
+                f"{name}: missing withdrawal notice")
+        require(value.get("benchmarks") == [], f"{name}: withdrawn snapshot cannot contain market values")
     elif name == "metal-benchmarks.json":
         validate_metal_benchmarks(value)
 

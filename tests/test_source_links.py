@@ -125,5 +125,18 @@ class SourceLinkTests(unittest.TestCase):
         })
 
 
+class WithdrawnRateSnapshotTests(unittest.TestCase):
+    def test_rate_snapshot_is_explicitly_unavailable_and_contains_no_market_values(self):
+        snapshot = validate_data.read_json(ROOT / "data/mandi-rates.json")
+        validate_data.validate_json("mandi-rates.json", snapshot)
+        self.assertEqual(snapshot["status"], "unavailable")
+        self.assertEqual(snapshot["benchmarks"], [])
+        self.assertNotIn("last_updated", snapshot)
+        self.assertNotIn("next_revision", snapshot)
+
+        with self.assertRaisesRegex(ValueError, "cannot contain market values"):
+            validate_data.validate_json("mandi-rates.json", {**snapshot, "benchmarks": [{"rate": 100}]})
+
+
 if __name__ == "__main__":
     unittest.main()
