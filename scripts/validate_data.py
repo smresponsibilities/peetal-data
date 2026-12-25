@@ -13,6 +13,20 @@ DATA = ROOT / "data"
 NAME_PATTERN = re.compile(r"^[a-z0-9][a-z0-9._-]*\.(json|csv)$")
 
 
+# Stable v1 inputs consumed by Buypeetal. Additional datasets are allowed.
+# Coordinate removals with the site before changing this contract.
+REQUIRED_SITE_DATASETS = frozenset({
+    "keyword-guides.json",
+    "keywords-discovered.json",
+    "mandi-rates.csv",
+    "mandi-rates.json",
+    "metal-benchmarks.json",
+    "peetal-clusters.json",
+    "sourcing-sources.json",
+    "world-clusters.json",
+})
+
+
 def require(condition, message):
     if not condition:
         raise ValueError(message)
@@ -209,9 +223,9 @@ def validate_csv(path):
     require(all(len(row) == len(rows[0]) for row in rows[1:]), f"{path.name}: row width differs from header")
 
 
-def main():
-    manifest = read_json(DATA / "manifest.json")
-    require(isinstance(manifest, dict) and manifest.get("schemaVersion") == 1, "manifest.json: unsupported schemaVersion")
+def validate_manifest(manifest):
+    version = manifest.get("schemaVersion") if isinstance(manifest, dict) else None
+    require(not isinstance(version, bool) and version == 1, "manifest.json: unsupported schemaVersion")
     files = manifest.get("files")
     require(isinstance(files, list) and files, "manifest.json: files must be a non-empty array")
 
@@ -225,6 +239,13 @@ def main():
         require(name not in declared, f"manifest.json: duplicate file {name}")
         declared[name] = fmt
 
+    missing = sorted(REQUIRED_SITE_DATASETS.difference(declared))
+    require(not missing, f"manifest.json: missing datasets required by Buypeetal: {', '.join(missing)}")
+    return declared
+
+
+def main():
+    declared = validate_manifest(read_json(DATA / "manifest.json"))
     actual = {path.name for path in DATA.iterdir() if path.is_file() and path.suffix in (".json", ".csv") and path.name != "manifest.json"}
     require(actual == set(declared), f"manifest.json: dataset list mismatch (unlisted={sorted(actual - set(declared))}, missing={sorted(set(declared) - actual)})")
 
