@@ -147,6 +147,42 @@ class AuditDigestTests(unittest.TestCase):
                         "https://github.com/owner/repo/blob/abc123/data/world-clusters.json#L4",
                     )
 
+    def test_digest_groups_international_world_record_findings(self):
+        with tempfile.TemporaryDirectory() as temp:
+            data_dir = Path(temp)
+            (data_dir / "world-clusters.json").write_text(
+                '{\n  "clusters": [\n    {\n      "slug": "lahij",\n      "country": "Azerbaijan"\n    }\n  ]\n}\n',
+                encoding="utf-8",
+            )
+            url = "https://ich.unesco.org/en/RL/copper-craftsmanship-of-lahij-00675"
+            report = self.sample_report()
+            report["results"] = [
+                {"url": url, "status": 503, "availability": "http-error", "contentVerified": False},
+            ]
+            report["uniqueUrls"] = 1
+            report["availabilityCounts"] = {"http-error": 1}
+            affected = {
+                url: [
+                    {"dataset": "world-clusters.json", "record": "lahij", "field": "sources[0]"},
+                ],
+            }
+
+            with patch.object(audit_sources, "DATA", data_dir):
+                with patch.dict(audit_sources.os.environ, {"GITHUB_REPOSITORY": "", "GITHUB_SHA": ""}):
+                    digest = audit_sources.build_digest(report, affected, [])
+
+            self.assertEqual(
+                [f"{item['dataset']}#{item['record']}" for item in digest["sourceRecords"]],
+                ["world-clusters.json#lahij"],
+            )
+            entry = digest["sourceRecords"][0]
+            self.assertIn("data/world-clusters.json#L", entry["link"])
+            self.assertEqual(entry["issues"][0]["url"], url)
+            rendered = audit_sources.render_digest(digest)
+            self.assertIn("### world-clusters.json · lahij", rendered)
+            self.assertIn("](../data/world-clusters.json#L", rendered)
+            self.assertIn(url, rendered)
+
     def test_history_keeps_last_check_and_bounds_entries(self):
         with tempfile.TemporaryDirectory() as temp:
             history_path = Path(temp) / "history.json"

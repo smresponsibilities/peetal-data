@@ -68,6 +68,47 @@ class SourceLinkTests(unittest.TestCase):
 
         self.assertTrue(required.issubset(set(audit_sources.source_urls())))
 
+    def test_every_stored_citation_url_is_in_daily_audit_input(self):
+        checked = set(audit_sources.source_urls())
+        stored = set()
+        for filename in ("peetal-clusters.json", "world-clusters.json"):
+            dataset = validate_data.read_json(ROOT / "data" / filename)
+            for row in dataset["clusters"]:
+                for source in row.get("sources", []):
+                    stored.add(source["url"])
+        registry = validate_data.read_json(ROOT / "data/sourcing-sources.json")
+        for source in registry["sources"]:
+            stored.add(source["url"])
+
+        self.assertTrue(stored)
+        self.assertEqual(stored, checked)
+
+    def test_source_registry_rows_are_in_daily_audit_input(self):
+        registry = validate_data.read_json(ROOT / "data/sourcing-sources.json")
+        required = {source["url"] for source in registry["sources"]}
+        self.assertTrue(required, "sourcing-sources.json must contain registry rows")
+        self.assertTrue(required.issubset(set(audit_sources.source_urls())))
+
+    def test_international_citation_urls_are_in_daily_audit_input(self):
+        dataset = validate_data.read_json(ROOT / "data/world-clusters.json")
+        international = {
+            source["url"]
+            for row in dataset["clusters"]
+            if row.get("country") != "India"
+            for source in row.get("sources", [])
+        }
+
+        self.assertTrue(international, "world-clusters.json must contain international citation URLs")
+        self.assertTrue(international.issubset(set(audit_sources.source_urls())))
+
+        required = {
+            "https://ich.unesco.org/en/RL/copper-craftsmanship-of-lahij-00675",
+            "https://whc.unesco.org/en/list/170",
+            "https://ci.turkpatent.gov.tr/cografi-isaretler/38030",
+            "https://www.youtube.com/watch?v=s4IpqnBW0x0",
+        }
+        self.assertTrue(required.issubset(international))
+
     def test_rejects_future_or_non_iso_source_review_dates(self):
         source = {
             "id": "test-source",
