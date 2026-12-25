@@ -1088,8 +1088,8 @@
         "sculpture"
       ],
       "focus": "Peetal and copper embossing",
-      "summary": "Pembarthi in Jangaon district is celebrated for sheet brass embossing (chitharani) and repoussé. IP India application 194 names Pembarthi Metal Craft and displays status Registered, Class 6 & 21, Certificate 143, valid through 21 December 2028. The previously cited GI application 44 concerns Kondapalli Bommallu and is not evidence for Pembarthi. Metalworkers shape sheets over natural lac tree beds (aragu) to produce temple vahanams, kalashas, and archways. Supported by Telangana State Handicrafts Development Corporation (Golconda) and Pembarthi Brass Workers Cooperative Society.",
-      "process": "Embossing cut peetal and copper sheets.",
+      "summary": "The Jangaon district administration describes Pembarthi as known for metal handicrafts and brass works; Incredible India describes its brassware legacy and artisans making brass idols, figurines, utensils and decorative items. IP India application 194 names Pembarthi Metal Craft and lists Registered, Class 6 & 21, Certificate 143 dated 06-10-2010, valid through 21-12-2028, with The Vishwakarma Brass, Copper & Silver Industrial Co-operative Society Limited as applicant. These sources support regional craft context and that GI record only; they do not verify other society affiliations, a current workshop or seller, current production, or item specifications or safety.",
+      "process": "The reviewed sources establish local metal handicrafts and brasswork but do not specify a current workshop's production methods.",
       "products": [
         "Embossed metal craft objects",
         "Temple accessories"
@@ -1338,7 +1338,7 @@
       ],
       "focus": "Bell-metal varpu cauldrons and temple vessels",
       "summary": "Mannar in Alappuzha district is described by Kerala Tourism as the state's 'Bell Metal Town', known for brass, bronze and silver work, with traditional forges producing lamps, large bells, cooking vessels, uruli and idols. The department's 2010 article describes the traditional alas (forges) and records large commissioned pieces. These tourism accounts do not verify a named workshop, current production, any seller, item alloy, lining or food-contact safety.",
-      "process": "Pit-furnace bell metal casting followed by lathe turning and manual polishing.",
+      "process": "The reviewed sources describe traditional forges and bell-metal products but do not specify a complete casting and finishing sequence.",
       "products": [
         "Varpu cooking cauldrons",
         "Uruli shallow vessels",
@@ -1499,7 +1499,7 @@
       ],
       "focus": "Brass engraving, embossing, and chased metalware",
       "summary": "D'source documents Thathera metal-vessel making in Jaipur and Jodhpur, including sheet marking, cutting, beating, joining and buffing of brass and copper utensils. The specific Thatheron ka Rasta lane history (Tripolia Bazar, 1727) and the RUDA or District Industries Centre Jaipur support listing were not re-verified in this review; confirm the current location, workshop and production directly. These sources do not verify any individual seller, alloy composition, lining or product safety.",
-      "process": "Hand chasing, chisel engraving, and lacquered oxidation on brass sheet.",
+      "process": "The cited design documentation describes sheet marking, cutting, beating, joining, grinding and buffing of brass and copper utensils; it does not establish the listed decorative product methods or current workshop practice.",
       "products": [
         "Chased brass platters",
         "Engraved planters",
@@ -1512,12 +1512,12 @@
       "sources": [
         {
           "sourceId": "india-dsource-jaipur-thathera",
-          "url": "https://www.dsource.in/gallery/thathera-jaipur",
+          "url": "https://www.dsource.in/print/gallery/thathera-jaipur",
           "title": "D'source: Thathera - Jaipur, the craft of making metal vessels",
           "checkedAt": "2026-12-24",
           "accessStatus": "content-reviewed",
-          "supports": "The design-documentation gallery describes Thathera as a hereditary community in Jaipur and Jodhpur making copper and brass utensils, and illustrates sheet marking, cutting, beating, joining, grinding and buffing steps.",
-          "limitations": "Educational craft-process documentation; it does not verify the Thatheron ka Rasta lane, a named workshop or seller, current production, alloy specification or food-contact safety."
+          "supports": "The D'source print view describes Thathera as a hereditary community in Jaipur and Jodhpur making copper and brass utensils, and documents sheet marking, cutting, beating, joining, grinding and buffing steps.",
+          "limitations": "The regular gallery response contained an extensive unrelated spam-link block; the print view was used for review. Educational process documentation only: it does not verify a named workshop or seller, current production, alloy specification or food-contact safety."
         },
         {
           "url": "https://industries.rajasthan.gov.in/content/industries/msmedepartment/ruda.html",
@@ -3004,7 +3004,7 @@
         "sculpture"
       ],
       "focus": "Hojalata traditional pierced and painted tin craft",
-      "summary": "Oaxaca de Juárez (UNESCO World Heritage Site 415) is renowned for traditional tinplate repoussé (hojalatería artística) and forged ironwork. Artisans hand-cut sheets of tinplate, punch embossed religious figures, mirror frames, and multi-pointed Christmas stars (estrellas de hojalata), finishing them with vibrant aniline lacquers. Certified and preserved by the Instituto Oaxaqueño de las Artesanías (IOA).",
+      "summary": "Oaxaca de Juárez (UNESCO World Heritage Site 415) is renowned for traditional tinplate repoussé (hojalatería artística) and forged ironwork. Artisans hand-cut sheets of tinplate, punch embossed religious figures, mirror frames, and multi-pointed Christmas stars (estrellas de hojalata), finishing them with vibrant aniline lacquers. Documented by the Instituto Oaxaqueño de las Artesanías (IOA).",
       "process": "Chisel punching, manual embossing, solder jointing, and aniline lacquering.",
       "products": [
         "Embossed tin mirrors",
@@ -3992,7 +3992,7 @@
         "hardware"
       ],
       "focus": "Bohemian artistic bronze founding and cast bells",
-      "summary": "Prague (UNESCO World Heritage Site 203) boasts a 600-year history of campanological bellfounding and coppersmithing. Master bellfounders, such as the historic Manoušek Bell Foundry (Zvonařství Manoušek) in Zbraslav and historic guilds of Malá Strana, cast and tuned church bells using bell bronze and loam sweeps. Preserved at the National Technical Museum in Prague (Národní technické muzeum).",
+      "summary": "Prague (UNESCO World Heritage Site 203) has a 600-year history of campanological bellfounding and coppersmithing. Master bellfounders, such as the historic Manoušek Bell Foundry (Zvonařství Manoušek) in Zbraslav and historic guilds of Malá Strana, cast and tuned church bells using bell bronze and loam sweeps. Preserved at the National Technical Museum in Prague (Národní technické muzeum).",
       "process": "Heavy loam sweep mold casting, tuned bell founding, and hand patination.",
       "products": [
         "Tuned cast bronze bells",

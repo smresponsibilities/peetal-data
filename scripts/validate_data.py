@@ -13,6 +13,20 @@ DATA = ROOT / "data"
 NAME_PATTERN = re.compile(r"^[a-z0-9][a-z0-9._-]*\.(json|csv)$")
 
 
+# Stable v1 inputs consumed by Buypeetal. Additional datasets are allowed.
+# Coordinate removals with the site before changing this contract.
+REQUIRED_SITE_DATASETS = frozenset({
+    "keyword-guides.json",
+    "keywords-discovered.json",
+    "mandi-rates.csv",
+    "mandi-rates.json",
+    "metal-benchmarks.json",
+    "peetal-clusters.json",
+    "sourcing-sources.json",
+    "world-clusters.json",
+})
+
+
 def require(condition, message):
     if not condition:
         raise ValueError(message)
@@ -94,6 +108,35 @@ def validate_source_links(clusters, registry, dataset="peetal-clusters.json"):
                     f"{label}: sourceId URL differs from sourcing-sources.json:{source_id}")
 
 
+
+def validate_guide_discovery(rows):
+    """Guard the records used to generate /guides/<slug>/ and its index."""
+    label = "keyword-guides.json"
+    require(isinstance(rows, list) and bool(rows), f"{label}: expected a non-empty array")
+    require(all(isinstance(row, dict) for row in rows), f"{label}: guides must be objects")
+    unique_ids(rows, "slug", label)
+    slugs = {row["slug"] for row in rows}
+    for row in rows:
+        slug = row["slug"]
+        require(re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", slug),
+                f"{label}: expected a lowercase, hyphenated URL segment, got {slug!r}")
+        for field in ("title", "h1", "description"):
+            require(isinstance(row.get(field), str) and row[field].strip(),
+                    f"{label}:{slug}: missing {field}")
+        links = row.get("sourcingLinks", [])
+        require(isinstance(links, list), f"{label}:{slug}: sourcingLinks must be an array")
+        for link in links:
+            require(isinstance(link, dict) and isinstance(link.get("url"), str) and link["url"].strip(),
+                    f"{label}:{slug}: sourcing link needs a URL")
+            url = urlsplit(link["url"])
+            # Check only direct links in the generated guides namespace. Source
+            # websites and other Buypeetal route families have separate owners.
+            if url.netloc or url.scheme or not url.path.startswith("/guides/") or url.path == "/guides/":
+                continue
+            target = url.path[len("/guides/"):].removesuffix("/")
+            require(target in slugs, f"{label}:{slug}: no guide for sourcing link {link['url']!r}")
+
+
 def validate_json(name, value):
     if name in ("peetal-clusters.json", "world-clusters.json"):
         require(isinstance(value, dict) and isinstance(value.get("clusters"), list), f"{name}: expected a clusters array")
@@ -115,14 +158,19 @@ def validate_json(name, value):
             label = f"{name}:{source.get('id')}"
             validate_citation(source, label, require_registry_fields=True)
     elif name == "keyword-guides.json":
-        require(isinstance(value, list), f"{name}: expected an array")
-        unique_ids(value, "slug", name)
+        validate_guide_discovery(value)
     elif name == "keywords-discovered.json":
         require(isinstance(value, dict) and isinstance(value.get("keywords"), list), f"{name}: expected a keywords array")
         require(all(isinstance(row, dict) and isinstance(row.get("keyword"), str) for row in value["keywords"]),
                 f"{name}: every keyword record needs a keyword string")
     elif name == "mandi-rates.json":
-        require(isinstance(value, dict) and isinstance(value.get("last_updated"), str), f"{name}: missing last_updated")
+        require(isinstance(value, dict) and set(value) == {"status", "currency", "notice", "benchmarks"},
+                f"{name}: unexpected rate snapshot fields")
+        require(value.get("status") == "unavailable" and value.get("currency") == "INR",
+                f"{name}: rate snapshot must remain explicitly unavailable")
+        require(isinstance(value.get("notice"), str) and value["notice"].strip(),
+                f"{name}: missing withdrawal notice")
+        require(value.get("benchmarks") == [], f"{name}: withdrawn snapshot cannot contain market values")
     elif name == "metal-benchmarks.json":
         validate_metal_benchmarks(value)
 
@@ -203,9 +251,9 @@ def validate_csv(path):
     require(all(len(row) == len(rows[0]) for row in rows[1:]), f"{path.name}: row width differs from header")
 
 
-def main():
-    manifest = read_json(DATA / "manifest.json")
-    require(isinstance(manifest, dict) and manifest.get("schemaVersion") == 1, "manifest.json: unsupported schemaVersion")
+def validate_manifest(manifest):
+    version = manifest.get("schemaVersion") if isinstance(manifest, dict) else None
+    require(not isinstance(version, bool) and version == 1, "manifest.json: unsupported schemaVersion")
     files = manifest.get("files")
     require(isinstance(files, list) and files, "manifest.json: files must be a non-empty array")
 
@@ -219,6 +267,13 @@ def main():
         require(name not in declared, f"manifest.json: duplicate file {name}")
         declared[name] = fmt
 
+    missing = sorted(REQUIRED_SITE_DATASETS.difference(declared))
+    require(not missing, f"manifest.json: missing datasets required by Buypeetal: {', '.join(missing)}")
+    return declared
+
+
+def main():
+    declared = validate_manifest(read_json(DATA / "manifest.json"))
     actual = {path.name for path in DATA.iterdir() if path.is_file() and path.suffix in (".json", ".csv") and path.name != "manifest.json"}
     require(actual == set(declared), f"manifest.json: dataset list mismatch (unlisted={sorted(actual - set(declared))}, missing={sorted(set(declared) - actual)})")
 

@@ -1,24 +1,3 @@
-# Buypeetal National Mandi Rate Index - Proprietary Metallurgical Benchmark
-# Published under CC BY-NC 4.0 Open Reference. Effective: 2026-10-19
-"# Statutory Sources: CBIC Notif 86/2026-Cus (N.T.), Bombay Metal Exchange Circulars, MCX Spot, BIS IS 26:2024"
-
-Section,Item / Cluster,Specification / State,Min Rate (INR),Max Rate (INR),Unit,Commercial Notes
-Primary Metals,Copper Cathode / Rod (Cu),99.99% Electrolytic Grade A,862,862,INR/kg,Source: MCX Spot Closing (2026-10-18)
-Primary Metals,Zinc Ingot (Zn),99.995% Special High Grade (SHG),286,286,INR/kg,Source: MCX Spot Closing (2026-10-18)
-Primary Metals,Virgin Tin Ingot (Sn),99.90% High Grade (IS 26:2024 Food Grade),2840,2840,INR/kg,Source: BME Spot / LME Cash Benchmark (2026-10-18)
-Brass Scrap,Moradabad Honey Scrap (Utensil & Casting Brass),"Cu ~58-60%, Zn ~38-40%, Pb <1.5%",435,455,INR/kg,"Unsorted utensil, casting, and valve scrap, dry basis Moradabad Mandi. Secondary melting grade. Requires flux refining and slag skim before thapai ingot casting."
-Brass Scrap,Sheet Cutting Scrap (Pure 60/40 or 70/30),"Cu 60-70%, Zn 30-40%, High ductility",485,515,INR/kg,"Clean industrial offcuts, punch skeleton, and circle offcuts. Premium scrap with known metallurgical provenance. Minimal oxidation or oil residue."
-Brass Scrap,Brass Borings & Machine Turnings,"Machining scrap, mixed brass grades",385,410,INR/kg,"Lathe turnings, magnetic-separated dry borings. Requires briquetting or coreless induction melt. Higher melt loss (4-7%)."
-Brass Scrap,Virgin Brass Ingot (Commercial 60/40),"Cu 60%, Zn 40%, Certified ingot grade",580,620,INR/kg,Primary smelting ingot delivered to foundry door. Primary alloy ingots for high-grade domestic and export cookware casting.
-Tin Kalai,Virgin Tin Ingot 99.9% (Banko / LME / IS 26:2024),99.9% Sn,2750,2920,INR/kg,Statutory BIS IS 26:2024 compliance. Capped lead (Pb < 0.05%) and cadmium. Melts at 231.9°C.
-Tin Kalai,Secondary / Re-refined Solder Tin (Industrial),60.0% Sn,1800,2100,INR/kg,CRITICAL HAZARD: Prohibited for culinary utensils due to toxic lead contamination (30-40% Pb).
-Kalai Labor,"Standard Open Cookware (Kadhai, Shallow Patila, Lagan)","Open wide mouth, spherical or cylindrical curve",4.5,6.5,INR/sq.inch,"Acid wash, sand scouring, sal ammoniac (nausadar) flux, virgin tin wipe, cold water quench. Turnaround: Same day / while-you-wait at local kalai shop"
-Kalai Labor,"Deep / Narrow-Mouth Vessels (Handi, Degchi, Lota)","Constricted neck, deep interior cavity",6.5,8.5,INR/sq.inch,"Requires specialized curved tongs, interior torch heating, and manual cotton swab tin spreading. Turnaround: 24–48 hours"
-Kalai Labor,Institutional & Commercial Feast Cauldrons (Degh 30kg–100kg),Large-diameter massive catering vessel,5.0,7.5,INR/sq.inch,"High-BTU blower furnace heating, multiple master kalai craftsmen working simultaneously. Turnaround: 2–4 days"
-Regional Cluster,Moradabad,Uttar Pradesh,₹450 – ₹490 / kg,₹680 – ₹950 / kg,Per kg spread,Sand-Cast Brass & Engraving Sheet
-Regional Cluster,Jagadhri,Haryana,₹520 – ₹560 / kg,₹640 – ₹820 / kg,Per kg spread,Heavy Brass Sheet & Circles (Thapai & Spun)
-Regional Cluster,Sarthebari,Assam,₹850 – ₹980 / kg,"₹1,450 – ₹2,200 / kg",Per kg spread,Forged Bell Metal (Kansa 78:22)
-Regional Cluster,Kumbakonam,Tamil Nadu,₹780 – ₹890 / kg,"₹1,250 – ₹1,800 / kg",Per kg spread,Cast Bronze & Cookware Vadasatti
-Regional Cluster,Pareo / Patna,Bihar,₹510 – ₹550 / kg,₹660 – ₹850 / kg,Per kg spread,Hand-Hammered Heavy Patila & Tasla
-Regional Cluster,Mirzapur,Uttar Pradesh,₹500 – ₹545 / kg,₹670 – ₹860 / kg,Per kg spread,Heavy Deep-Drawn Brass Sheet & Rolling Circles
-Regional Cluster,Jamnagar,Gujarat,₹460 – ₹495 / kg,₹690 – ₹920 / kg,Per kg spread,Extruded Brass Rods & Free-Cutting Scrap (IS 319)
+# No market-rate values are currently published; the previous unverified snapshot has been withdrawn.
+status,notice
+unavailable,"No verified market-rate snapshot is available."

@@ -16,6 +16,8 @@ DATA = ROOT / "data"
 CLUSTER_DATASETS = ("peetal-clusters.json", "world-clusters.json")
 STALE_REVIEW_DAYS = 90
 HISTORY_LIMIT = 30
+CHALLENGE_TEXTS = ("verify you are human", "just a moment...", "captcha", "access denied")
+RESTRICTED_HTTP_STATUSES = (401, 403, 429)
 
 
 def public_url(url):
@@ -44,6 +46,15 @@ def source_urls():
     return sorted(urls)
 
 
+def availability_for(status, body):
+    challenged = any(text in body.lower() for text in CHALLENGE_TEXTS)
+    if status in RESTRICTED_HTTP_STATUSES or challenged:
+        return "challenge-or-restricted"
+    if status >= 400:
+        return "http-error"
+    return "responded"
+
+
 def check(url):
     try:
         public_url(url)
@@ -53,14 +64,17 @@ def check(url):
         })
         opener = urllib.request.build_opener(PublicRedirect())
         with opener.open(request, timeout=15) as response:
-            body = response.read(8192).decode("utf-8", errors="replace").lower()
-            challenged = any(text in body for text in ("verify you are human", "just a moment...", "captcha", "access denied"))
+            body = response.read(8192).decode("utf-8", errors="replace")
             return {"url": url, "status": response.status,
-                    "availability": "challenge-or-restricted" if challenged else "responded",
+                    "availability": availability_for(response.status, body),
                     "contentVerified": False}
     except urllib.error.HTTPError as error:
+        try:
+            body = error.read(8192).decode("utf-8", errors="replace")
+        except (OSError, ValueError, AttributeError):
+            body = ""
         return {"url": url, "status": error.code,
-                "availability": "restricted" if error.code in (401, 403, 429) else "http-error",
+                "availability": availability_for(error.code, body),
                 "contentVerified": False}
     except (OSError, ValueError, urllib.error.URLError, TimeoutError):
         return {"url": url, "status": None, "availability": "unavailable-or-blocked", "contentVerified": False}
@@ -133,13 +147,30 @@ def record_key(item):
     return f"{item['dataset']}#{item['record']}"
 
 
+def record_line(dataset, record):
+    if dataset not in (*CLUSTER_DATASETS, "sourcing-sources.json"):
+        return None
+    field = "id" if dataset == "sourcing-sources.json" else "slug"
+    needle = f'"{field}": {json.dumps(record, ensure_ascii=False)}'
+    try:
+        lines = (DATA / dataset).read_text(encoding="utf-8-sig").splitlines()
+    except OSError:
+        return None
+    for line_number, line in enumerate(lines, start=1):
+        if line.strip().startswith(needle):
+            return line_number
+    return None
+
+
 def record_link(dataset, record):
-    target = f"data/{dataset}#{record}"
+    line = record_line(dataset, record)
+    anchor = f"#L{line}" if line else ""
+    target = f"data/{dataset}{anchor}"
     repository = os.environ.get("GITHUB_REPOSITORY")
     revision = os.environ.get("GITHUB_SHA")
     if repository and revision:
         return f"https://github.com/{repository}/blob/{revision}/{target}"
-    return target
+    return f"../{target}"
 
 
 def stale_reviews(reviews, checked_on, days=STALE_REVIEW_DAYS):

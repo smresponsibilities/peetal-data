@@ -59,7 +59,7 @@ class SourceLinkTests(unittest.TestCase):
             "https://www.tamilnadutourism.tn.gov.in/photos/art-and-culture",
             "https://www.dcmsme.gov.in/schemes/innovationclusters4.5.2011.pdf",
             "https://search.ipindia.gov.in/GIRPublicSearch/Application/Details/194",
-            "https://www.dsource.in/gallery/thathera-jaipur",
+            "https://www.dsource.in/print/gallery/thathera-jaipur",
             "https://www.keralatourism.org/destination/kunhimangalam-heritage-village-kannur-unique/706/",
             "https://www.uttarakhandtourism.gov.in/package-details/A%20WALK%20THROUGH%20THE%20BAZAARS%20OF%20ALMORA",
             "https://assam.gov.in/about-us/391",
@@ -67,6 +67,47 @@ class SourceLinkTests(unittest.TestCase):
         }
 
         self.assertTrue(required.issubset(set(audit_sources.source_urls())))
+
+    def test_every_stored_citation_url_is_in_daily_audit_input(self):
+        checked = set(audit_sources.source_urls())
+        stored = set()
+        for filename in ("peetal-clusters.json", "world-clusters.json"):
+            dataset = validate_data.read_json(ROOT / "data" / filename)
+            for row in dataset["clusters"]:
+                for source in row.get("sources", []):
+                    stored.add(source["url"])
+        registry = validate_data.read_json(ROOT / "data/sourcing-sources.json")
+        for source in registry["sources"]:
+            stored.add(source["url"])
+
+        self.assertTrue(stored)
+        self.assertEqual(stored, checked)
+
+    def test_source_registry_rows_are_in_daily_audit_input(self):
+        registry = validate_data.read_json(ROOT / "data/sourcing-sources.json")
+        required = {source["url"] for source in registry["sources"]}
+        self.assertTrue(required, "sourcing-sources.json must contain registry rows")
+        self.assertTrue(required.issubset(set(audit_sources.source_urls())))
+
+    def test_international_citation_urls_are_in_daily_audit_input(self):
+        dataset = validate_data.read_json(ROOT / "data/world-clusters.json")
+        international = {
+            source["url"]
+            for row in dataset["clusters"]
+            if row.get("country") != "India"
+            for source in row.get("sources", [])
+        }
+
+        self.assertTrue(international, "world-clusters.json must contain international citation URLs")
+        self.assertTrue(international.issubset(set(audit_sources.source_urls())))
+
+        required = {
+            "https://ich.unesco.org/en/RL/copper-craftsmanship-of-lahij-00675",
+            "https://whc.unesco.org/en/list/170",
+            "https://ci.turkpatent.gov.tr/cografi-isaretler/38030",
+            "https://www.youtube.com/watch?v=s4IpqnBW0x0",
+        }
+        self.assertTrue(required.issubset(international))
 
     def test_rejects_future_or_non_iso_source_review_dates(self):
         source = {
@@ -123,6 +164,19 @@ class SourceLinkTests(unittest.TestCase):
                 "limitations": citation["limitations"],
             }]
         })
+
+
+class WithdrawnRateSnapshotTests(unittest.TestCase):
+    def test_rate_snapshot_is_explicitly_unavailable_and_contains_no_market_values(self):
+        snapshot = validate_data.read_json(ROOT / "data/mandi-rates.json")
+        validate_data.validate_json("mandi-rates.json", snapshot)
+        self.assertEqual(snapshot["status"], "unavailable")
+        self.assertEqual(snapshot["benchmarks"], [])
+        self.assertNotIn("last_updated", snapshot)
+        self.assertNotIn("next_revision", snapshot)
+
+        with self.assertRaisesRegex(ValueError, "cannot contain market values"):
+            validate_data.validate_json("mandi-rates.json", {**snapshot, "benchmarks": [{"rate": 100}]})
 
 
 if __name__ == "__main__":
