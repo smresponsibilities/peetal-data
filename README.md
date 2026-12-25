@@ -4,11 +4,13 @@ Canonical, versioned data repository for Buypeetal. The current datasets were mi
 
 ## Datasets
 
-- `peetal-clusters.json` and `world-clusters.json`: regional craft records and their cited sources.
+- [Indian cluster records](data/peetal-clusters.json) and [world cluster records](data/world-clusters.json): regional craft records and their cited sources. Browse the [Indian craft directory](https://buypeetal.com/clusters/) or [world directory](https://buypeetal.com/clusters/world/).
 - `sourcing-sources.json`: source registry with coverage, review dates, supported uses and limitations.
 - `mandi-rates.json` and `mandi-rates.csv`: explicit unavailable status; the previous unsupported benchmark snapshot has been withdrawn.
 - `metal-benchmarks.json`: separately attributed monthly World Bank Pink Sheet benchmarks; not supplier quotations.
-- `keyword-guides.json` and `keywords-discovered.json`: buyer-guide content and keyword research.
+- [Buyer-guide records](data/keyword-guides.json) generate the [public buyer guides](https://buypeetal.com/guides/). [Discovered keywords](data/keywords-discovered.json) are research inputs, not published guides or evidence of search demand.
+
+Each buyer guide needs a stable lowercase, hyphen-separated slug, title, H1 and description. Links from one generated guide to another must resolve to a guide in the same export. These checks protect published routes and page metadata; they do not measure indexing or rankings.
 
 The directory-export and source-registry CSV and JSON files are build outputs, not independent source datasets; Buypeetal regenerates them when it builds.
 

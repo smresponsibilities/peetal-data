@@ -108,6 +108,35 @@ def validate_source_links(clusters, registry, dataset="peetal-clusters.json"):
                     f"{label}: sourceId URL differs from sourcing-sources.json:{source_id}")
 
 
+
+def validate_guide_discovery(rows):
+    """Guard the records used to generate /guides/<slug>/ and its index."""
+    label = "keyword-guides.json"
+    require(isinstance(rows, list) and bool(rows), f"{label}: expected a non-empty array")
+    require(all(isinstance(row, dict) for row in rows), f"{label}: guides must be objects")
+    unique_ids(rows, "slug", label)
+    slugs = {row["slug"] for row in rows}
+    for row in rows:
+        slug = row["slug"]
+        require(re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", slug),
+                f"{label}: expected a lowercase, hyphenated URL segment, got {slug!r}")
+        for field in ("title", "h1", "description"):
+            require(isinstance(row.get(field), str) and row[field].strip(),
+                    f"{label}:{slug}: missing {field}")
+        links = row.get("sourcingLinks", [])
+        require(isinstance(links, list), f"{label}:{slug}: sourcingLinks must be an array")
+        for link in links:
+            require(isinstance(link, dict) and isinstance(link.get("url"), str) and link["url"].strip(),
+                    f"{label}:{slug}: sourcing link needs a URL")
+            url = urlsplit(link["url"])
+            # Check only direct links in the generated guides namespace. Source
+            # websites and other Buypeetal route families have separate owners.
+            if url.netloc or url.scheme or not url.path.startswith("/guides/") or url.path == "/guides/":
+                continue
+            target = url.path[len("/guides/"):].removesuffix("/")
+            require(target in slugs, f"{label}:{slug}: no guide for sourcing link {link['url']!r}")
+
+
 def validate_json(name, value):
     if name in ("peetal-clusters.json", "world-clusters.json"):
         require(isinstance(value, dict) and isinstance(value.get("clusters"), list), f"{name}: expected a clusters array")
@@ -129,8 +158,7 @@ def validate_json(name, value):
             label = f"{name}:{source.get('id')}"
             validate_citation(source, label, require_registry_fields=True)
     elif name == "keyword-guides.json":
-        require(isinstance(value, list), f"{name}: expected an array")
-        unique_ids(value, "slug", name)
+        validate_guide_discovery(value)
     elif name == "keywords-discovered.json":
         require(isinstance(value, dict) and isinstance(value.get("keywords"), list), f"{name}: expected a keywords array")
         require(all(isinstance(row, dict) and isinstance(row.get("keyword"), str) for row in value["keywords"]),
