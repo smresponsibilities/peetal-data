@@ -1388,9 +1388,14 @@
         "url": "https://www.itl.nist.gov/div898/handbook/pmc/section2/pmc21.htm",
         "title": "NIST introduction to lot acceptance sampling",
         "desc": "See how an agreed sampling plan supports a decision about a lot."
+      },
+      {
+        "url": "/guides/split-metalware-order-between-two-addresses/",
+        "title": "Reconcile cartons across two addresses",
+        "desc": "See how one short carton changes the complete-set count."
       }
     ],
-    "lastModified": "2026-12-03"
+    "lastModified": "2026-12-27"
   },
   {
     "slug": "metalware-trial-order-below-moq",
@@ -1575,5 +1580,69 @@
       }
     ],
     "lastModified": "2026-12-12"
+  },
+  {
+    "slug": "split-metalware-order-between-two-addresses",
+    "title": "Split a Metalware Order Between Two Addresses | BuyPeetal",
+    "description": "Write a split-delivery packing list for brass thali sets. Reconcile cartons, loose pieces and missing bowls without counting the order twice.",
+    "h1": "One thali order, two delivery addresses: write the carton list first",
+    "focusProse": "You bought 24 thali sets. Sixteen are going to one kitchen and eight to another. “24 sets dispatched” tells neither kitchen what should be at its door.",
+    "prose": "Start with the set that both sides approved, in pieces. If it contains one plate, two bowls and one spoon, 24 sets means 24 plates, 48 bowls and 24 spoons. Add the quantities for the two destinations before the supplier packs them. Set out whether loose spares are replacements or extras. A bag of spare spoons cannot make up for a missing bowl.",
+    "fact": "Use one order number for the whole purchase and a different carton reference for each box. Two shipping labels do not turn one order into two orders.",
+    "steps": [
+      [
+        "Name the two drops",
+        "Give each address a short code, A or B. On the order, write the agreed number of sets beside each code. Send personal addresses and phone numbers privately to the supplier; the working tally only needs the codes."
+      ],
+      [
+        "Write the pieces on each carton line",
+        "A1 and A2 each contain eight plates, sixteen bowls and eight spoons. B1 has the same contents. Keep the label, contents and destination together when copying the list. The three lines add back to the original 24 sets."
+      ],
+      [
+        "Ask for two delivery figures",
+        "Get the charge and dispatch reference for A separately from B. Ask whether moving one carton to a later consignment changes either figure. An unknown charge stays blank until quoted."
+      ],
+      [
+        "Keep the receipt for each drop separate",
+        "If B1 is late, mark B as not received; do not record its contents as missing yet. If B1 arrived, write the actual counts against that carton. Report the carton reference and the exact difference before anyone signs off the whole purchase."
+      ]
+    ],
+    "example": {
+      "heading": "Eight plates arrived at B, but only fourteen bowls",
+      "body": "B1 should contain eight plates, sixteen bowls and eight spoons. It arrives with eight plates, fourteen bowls and eight spoons. Record “B1: two bowls short.” With two bowls per set, B currently has seven complete sets, plus one plate and one spoon. If A received both cartons intact, the order has 23 complete sets, not 24. Two replacement bowls complete the last set; do not enter them as a new order."
+    },
+    "faqs": [
+      {
+        "question": "Can one order line cover both addresses?",
+        "answer": "Yes, if you and the supplier agree. Keep the overall order total on that line and put the destination split on the packing list. The quantities for the two destinations must still add up."
+      },
+      {
+        "question": "Do we need barcodes for three cartons?",
+        "answer": "Ask the receiving sites what they require. A clear carton reference can work for a small agreed handover. If the recipient uses GS1 logistics labels, follow its label requirements rather than inventing a barcode."
+      }
+    ],
+    "sourcingLinks": [
+      {
+        "url": "/clusters/sources/",
+        "title": "Sources and verification limits",
+        "desc": "Distinguish a directory record from a supplier commitment."
+      },
+      {
+        "url": "/guides/how-to-write-metalware-sourcing-spec-sheet/",
+        "title": "Write the purchase specification",
+        "desc": "Define which pieces make up one complete set."
+      },
+      {
+        "url": "/guides/inspect-bulk-metalware-order-on-arrival/",
+        "title": "Check what arrived",
+        "desc": "Record damage and shortages against the delivered carton."
+      },
+      {
+        "url": "https://ref.gs1.org/guidelines/logistic-label/",
+        "title": "GS1 Logistic Label Guideline",
+        "desc": "For receivers that use GS1 labels: the SSCC identifies a logistics unit. The A1 and B1 examples here are local references, not GS1 identifiers."
+      }
+    ],
+    "lastModified": "2026-12-27"
   }
 ]
