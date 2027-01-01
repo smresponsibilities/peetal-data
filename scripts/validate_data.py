@@ -154,6 +154,7 @@ def validate_json(name, value):
     elif name == "sourcing-sources.json":
         require(isinstance(value, dict) and isinstance(value.get("sources"), list), f"{name}: expected a sources array")
         unique_ids(value["sources"], "id", name)
+        unique_ids(value["sources"], "url", name)
         for source in value["sources"]:
             label = f"{name}:{source.get('id')}"
             validate_citation(source, label, require_registry_fields=True)
