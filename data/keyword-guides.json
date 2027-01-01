@@ -163,9 +163,9 @@
     "title": "Metalware Sourcing Spec Sheet: What to Include | Buypeetal",
     "description": "Write a metalware spec sheet with intended use, dimensions, lining, quantity, sample requirements and delivery details suppliers can quote against.",
     "h1": "How to write a metalware sourcing spec sheet",
-    "focusProse": "Send each supplier the same brief. Put the vessel, quantity and intended use first so they know what they are quoting.",
+    "focusProse": "Start with a brief sellers can price: one item, intended use, quantity and delivery postcode. Put the drawing and version number beside it so every reply refers to the same piece.",
     "prose": "Attach a drawing or photo and label the points you need measured. Specify the finish, intended use, materials and any lining or test documentation the order requires. Ask suppliers to list deviations before quoting. Request separate charges for samples, tooling, packing, taxes and delivery. Label every revision and keep the accepted version with the written quote.",
-    "fact": "Record tolerances and inspection criteria with the supplier before moving from a quote to an order.",
+    "fact": "If you do not know a dimension or finish yet, ask suppliers to propose it and label the replies as options. Do not turn an unspecified field into a requirement by accident.",
     "steps": [
       [
         "Describe the piece",
@@ -176,8 +176,8 @@
         "Ask for lining, finish and the documentation required for the intended use."
       ],
       [
-        "Set out the quote terms",
-        "List the sample, tooling, packing, taxes, destination and delivery date to quote separately."
+        "Request a comparable total",
+        "Give one delivery postcode and needed-by date. Ask each supplier to separate samples, tooling, packing, taxes and delivery, and state what is not included."
       ]
     ],
     "faqs": [
@@ -221,7 +221,7 @@
       "heading": "Example request for a quote",
       "body": "Quote for 50 lidded serving vessels. Show the outer rim diameter, depth and net weight in your quote. List the proposed material and food-contact surface, show how the lid fits, and quote one sample plus packing and delivery separately. Flag any change to the reference drawing."
     },
-    "lastModified": "2026-12-03"
+    "lastModified": "2027-01-01"
   },
   {
     "slug": "sand-cast-vs-sheet-forged-brassware-manufacturing-guide",
@@ -1204,11 +1204,11 @@
   },
   {
     "slug": "compare-metalware-supplier-quotes",
-    "title": "How to Compare Metalware Supplier Quotes | Buypeetal",
-    "description": "Compare metalware quotes at the same order quantity and delivery postcode. Work out the delivered cost per piece with packing and setup included.",
+    "title": "Compare Metalware Quotes by Delivered Cost | Buypeetal",
+    "description": "Compare metalware quotes for the same order and postcode. Check packing, freight, tax and setup fees, then calculate the delivered cost per usable piece.",
     "h1": "How to compare metalware supplier quotes",
-    "focusProse": "Send every supplier the same item specification. Ask them to price your order quantity for the same delivery postcode. Compare the total delivered cost before dividing by the number of pieces.",
-    "prose": "Start with one written specification and confirm that each quote is for the same finish and lining. Confirm the piece count against the brief. Put tooling, packing and freight on separate lines. Check whether the price is per piece, set or carton. Ask the supplier to state whether the quoted taxes and delivery are included, and compare totals on the same basis. Keep the dispatch estimate and quote expiry beside the price.",
+    "focusProse": "Ask each supplier for one written total for the same specification, order quantity and delivery postcode. A lower unit price can still cost more at delivery.",
+    "prose": "Check whether the quoted unit is a piece, set or carton. Ask what the total includes: sample or tooling, packing, freight and tax. Mark anything not yet priced as unknown, not zero. Keep quote validity and the dispatch estimate beside the total. If the quotes use different minimum quantities, show the actual payable totals separately rather than treating them as equivalent orders.",
     "fact": "If one supplier has a higher minimum order, show the extra quantity and order total separately. The price for 150 pieces may not be available on a 100-piece order.",
     "example": {
       "heading": "Compare two quotes for 100 thalis",
@@ -1216,16 +1216,16 @@
     },
     "steps": [
       [
-        "Match the quote basis",
-        "Use one specification and order quantity for all suppliers. Give them the same delivery point."
+        "Check that the quotes describe the same order",
+        "Match the quantity, material, lining, finish and destination against one written specification."
       ],
       [
-        "List each charge once",
-        "Put sample or tooling charges on their own lines. Record freight and packing, then note how the quote handles tax."
+        "Mark charges as included, extra or unknown",
+        "Ask for the payable total in writing. If delivery, tax or setup is still unknown, leave the comparison provisional."
       ],
       [
-        "Record total and cost per piece",
-        "Divide the delivered order total by its quantity. Keep the minimum order and dispatch estimate visible."
+        "Compare the total before the cost per piece",
+        "Show the payable total and required quantity for each quote. Divide by the number of pieces included only after checking that both quotes meet the brief."
       ]
     ],
     "faqs": [
@@ -1236,6 +1236,10 @@
       {
         "question": "Should I include a separate tooling charge?",
         "answer": "Include it in the first-order comparison if you have to pay it to place that order. Show a repeat-order figure separately if the tool can be reused on the agreed terms."
+      },
+      {
+        "question": "Can I compare quotations before freight is confirmed?",
+        "answer": "Compare the known charges, but leave the delivered total provisional. Give both sellers the same delivery postcode and ask each to confirm its total in writing."
       }
     ],
     "sourcingLinks": [
@@ -1255,6 +1259,11 @@
         "desc": "See which extra costs may apply if the order crosses a border."
       },
       {
+        "url": "https://cbic-gst.gov.in/gst-invoice-rules.html",
+        "title": "CBIC tax invoice rules for India",
+        "desc": "See why quantity, unit and tax are separate invoice fields. A supplier quotation is not itself a tax invoice."
+      },
+      {
         "url": "/guides/metalware-trial-order-below-moq/",
         "title": "Ask for a smaller trial order",
         "desc": "Ask what drives the minimum order quantity."
@@ -1270,7 +1279,7 @@
         "desc": "Use one piece list and packing specification across Moradabad quote requests."
       }
     ],
-    "lastModified": "2026-12-12"
+    "lastModified": "2027-01-01"
   },
   {
     "slug": "verify-metalware-supplier-gstin",
@@ -1402,7 +1411,7 @@
     "title": "How to Ask for a Metalware Trial Order Below MOQ | Buypeetal",
     "description": "Ask a metalware supplier to quote a smaller first order using a stock design, fewer variants or a separately priced setup fee.",
     "h1": "How to ask for a metalware trial order below MOQ",
-    "focusProse": "Ask what drives the minimum order quantity. A stock vessel in an existing finish may be easier to quote in a small batch than several custom versions.",
+    "focusProse": "Decide what the trial must prove first. Use a single sample to check fit, or ask for a small batch if you need to see consistency across pieces. Ask which requirement sets the supplier’s minimum order.",
     "prose": "Separate what the trial must prove from what can wait. If you need to check fit and finish, use one existing size and finish. If you need to test a custom handle on a particular vessel, preserve that requirement and ask whether the supplier can do a paid pilot. Get the smallest workable quantity, the one-time setup cost and the later reorder minimum in writing.",
     "fact": "Confirm whether the trial uses the intended production method. A stock item may help you check one feature without answering how a custom version will be made.",
     "example": {
@@ -1419,8 +1428,8 @@
         "Say what the trial must prove and offer flexibility on the rest."
       ],
       [
-        "Get trial and reorder terms in writing",
-        "Ask about quantity, setup cost, delivery and any changes to the production method."
+        "Separate the pilot from the next order",
+        "Get the pilot quantity, setup, packing and payable total in writing. Separately ask for the repeat-order minimum and whether the same production method will be used."
       ]
     ],
     "faqs": [
@@ -1450,7 +1459,7 @@
         "desc": "Record what the trial should establish and how to check it."
       }
     ],
-    "lastModified": "2026-12-03"
+    "lastModified": "2027-01-01"
   },
   {
     "slug": "metalware-tooling-cost-repeat-order",
