@@ -1736,6 +1736,60 @@
       "accessStatus": "content-reviewed",
       "supports": "The government magazine article locates Kunhimangalam near Payyanur in Kannur district, identifies moosari artisans making bronze and bell-metal idols and lamps with traditional techniques avoiding modern machinery or moulds, and says each piece is unique.",
       "limitations": "Short magazine feature; it does not name a workshop or seller, verify current production, alloy composition or product safety."
+    },
+    {
+      "id": "india-dc-handicrafts-artisan-search",
+      "title": "Artisan Search",
+      "publisher": "Office of the Development Commissioner (Handicrafts), Ministry of Textiles",
+      "url": "https://indian.handicrafts.gov.in/en/search",
+      "countries": [
+        "India"
+      ],
+      "topics": [
+        "supplier-checks",
+        "craft-registers"
+      ],
+      "sourceType": "government",
+      "checkedAt": "2027-01-01",
+      "accessStatus": "content-reviewed",
+      "supports": "Official directory entry point with state, district and craft filters for finding registered artisans.",
+      "limitations": "Discovery only. A listing is not evidence of current contact details, supplier capacity, product compliance or authorization to republish personal information."
+    },
+    {
+      "id": "india-dgft-ecommerce-handbook",
+      "title": "E-Commerce Exports: Handbook for MSMEs",
+      "publisher": "Directorate General of Foreign Trade, Ministry of Commerce and Industry",
+      "url": "https://content.dgft.gov.in/Website/EcommExportHandbookMSME_E.pdf",
+      "countries": [
+        "India"
+      ],
+      "topics": [
+        "exports",
+        "packaging"
+      ],
+      "sourceType": "government",
+      "checkedAt": "2027-01-01",
+      "accessStatus": "content-reviewed",
+      "supports": "Official introductory handbook with sections on Indian e-commerce export documentation, packaging and logistics.",
+      "limitations": "Based on the 2023 policy context. Verify product classification, current paperwork and destination or carrier rules; does not establish shipping eligibility, fees or merchant capability."
+    },
+    {
+      "id": "india-nch-grievance-route",
+      "title": "About the National Consumer Helpline",
+      "publisher": "Department of Consumer Affairs, Government of India",
+      "url": "https://consumerhelpline.gov.in/public/about",
+      "countries": [
+        "India"
+      ],
+      "topics": [
+        "consumer-protection",
+        "supplier-checks"
+      ],
+      "sourceType": "government",
+      "checkedAt": "2027-01-01",
+      "accessStatus": "content-reviewed",
+      "supports": "Identifies the official consumer grievance registration and tracking route and explains its role.",
+      "limitations": "A grievance intake route is not a refund guarantee, statutory ruling, supplier verification or a substitute for checking current terms and remedies."
     }
   ]
 }
