@@ -905,7 +905,7 @@
       ],
       "sources": [
         {
-          "url": "https://www.wa.gov.au/organisation/department-of-planning-lands-and-heritage/heritage-council-of-western-australia",
+          "url": "https://inherit.dplh.wa.gov.au/admin/api/file/d499c73c-b891-47fc-9db6-e1f5ef4e4f1d",
           "title": "Heritage Council of WA: Midland Railway Workshops & Foundry"
         },
         {
@@ -2010,8 +2010,8 @@
       ],
       "sources": [
         {
-          "url": "https://en.unesco.org/creative-cities/isfahan",
-          "title": "UNESCO Creative Cities: Isfahan Crafts & Folk Art (Ghalamzani)"
+          "url": "https://www.unesco.org/en/creative-cities/isfahan",
+          "title": "UNESCO Creative Cities: Isfahan Crafts and Folk Art"
         },
         {
           "url": "https://whc.unesco.org/en/list/115",
@@ -2053,7 +2053,7 @@
           "title": "UNESCO World Heritage: Historic Centre of Bukhara"
         },
         {
-          "url": "https://en.unesco.org/creative-cities/bukhara",
+          "url": "https://www.unesco.org/en/creative-cities/bukhara",
           "title": "UNESCO Creative Cities: Bukhara Crafts and Folk Art"
         },
         {
@@ -2126,7 +2126,7 @@
       ],
       "sources": [
         {
-          "url": "https://en.unesco.org/creative-cities/chiang-mai",
+          "url": "https://www.unesco.org/en/creative-cities/chiang-mai-city",
           "title": "UNESCO Creative Cities: Chiang Mai Crafts and Folk Art"
         },
         {
@@ -2474,7 +2474,7 @@
       ],
       "sources": [
         {
-          "url": "https://en.unesco.org/creative-cities/ouagadougou",
+          "url": "https://www.unesco.org/en/creative-cities/ouagadougou",
           "title": "UNESCO Creative Cities: Ouagadougou Crafts and Folk Art"
         },
         {
@@ -3055,7 +3055,7 @@
       ],
       "sources": [
         {
-          "url": "https://en.unesco.org/creative-cities/san-cristobal-de-las-casas",
+          "url": "https://www.unesco.org/en/creative-cities/san-cristobal-de-las-casas",
           "title": "UNESCO Creative Cities: San Cristóbal Crafts and Folk Art"
         },
         {
@@ -3176,7 +3176,7 @@
           "title": "Roycroft Campus Corporation: Historic Copper Shop Landmark"
         },
         {
-          "url": "https://www.nps.gov/places/roycroft-campus.htm",
+          "url": "https://npgallery.nps.gov/AssetDetail/e24ab1d4-372a-4cf7-b501-8275290521c6",
           "title": "National Park Service: Roycroft Campus National Historic Landmark"
         },
         {
@@ -3215,8 +3215,8 @@
           "title": "Meriden Historical Society: Silver City Industrial Metalworking Archives"
         },
         {
-          "url": "https://connecticuthistory.org/meriden-connecticuts-silver-city/",
-          "title": "Connecticut History: Meriden Silver City Heritage"
+          "url": "https://connecticuthistory.org/meridens-silver-lining/",
+          "title": "Connecticut History: Meriden’s Silver Lining"
         },
         {
           "url": "https://www.meridenct.gov/",
@@ -3730,7 +3730,7 @@
       ],
       "sources": [
         {
-          "url": "https://whc.unesco.org/en/list/178",
+          "url": "https://whc.unesco.org/en/list/171",
           "title": "UNESCO World Heritage: Fort and Shalamar Gardens in Lahore"
         },
         {
@@ -3885,7 +3885,7 @@
       ],
       "sources": [
         {
-          "url": "https://en.unesco.org/creative-cities/saint-etienne",
+          "url": "https://www.unesco.org/en/creative-cities/saint-etienne",
           "title": "UNESCO Creative Cities: Saint-Étienne City of Design"
         },
         {
@@ -4435,8 +4435,8 @@
           "title": "Mattatuck Museum Waterbury: The Brass City Industrial Collections"
         },
         {
-          "url": "https://connecticuthistory.org/waterbury-the-brass-city/",
-          "title": "Connecticut History: The Rise of Waterbury's Brass Industry"
+          "url": "https://connecticuthistory.org/birth-of-the-brass-valley/",
+          "title": "Connecticut History: Birth of the Brass Valley"
         },
         {
           "url": "https://www.waterburyct.org/",
@@ -4548,7 +4548,7 @@
       ],
       "sources": [
         {
-          "url": "https://en.unesco.org/creative-cities/ayacucho",
+          "url": "https://www.unesco.org/en/creative-cities/ayacucho",
           "title": "UNESCO Creative Cities: Ayacucho Crafts and Folk Art"
         },
         {
