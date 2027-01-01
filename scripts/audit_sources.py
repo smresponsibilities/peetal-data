@@ -16,7 +16,8 @@ DATA = ROOT / "data"
 CLUSTER_DATASETS = ("peetal-clusters.json", "world-clusters.json")
 STALE_REVIEW_DAYS = 90
 HISTORY_LIMIT = 30
-CHALLENGE_TEXTS = ("verify you are human", "just a moment...", "captcha", "access denied")
+CHALLENGE_TEXTS = ("verify you are human", "just a moment...", "captcha", "access denied",
+                   "testing whether you are a human visitor")
 RESTRICTED_HTTP_STATUSES = (401, 403, 429)
 
 
@@ -233,12 +234,20 @@ def build_digest(report, affected, reviews, previous=None, checked_on=None):
     source_records = {}
     http_errors = []
     challenge_pages = []
+    transport_failures = []
+    partial_registry = []
     for result in report["results"]:
         url = result["url"]
         availability = result.get("availability")
+        records = affected.get(url, [])
+        for record in records:
+            if record["dataset"] == "sourcing-sources.json" and record.get("accessStatus") == "partial":
+                partial_registry.append({
+                    "record": record["record"], "url": url, "availability": availability,
+                    "status": result.get("status"), "checkedAt": record.get("checkedAt"),
+                })
         if availability == "responded":
             continue
-        records = affected.get(url, [])
         finding = {
             "url": url,
             "status": result.get("status"),
@@ -248,6 +257,8 @@ def build_digest(report, affected, reviews, previous=None, checked_on=None):
         }
         if availability == "challenge-or-restricted":
             challenge_pages.append(finding)
+        elif result.get("status") is None:
+            transport_failures.append(finding)
         else:
             http_errors.append(finding)
         for record in records:
@@ -286,6 +297,8 @@ def build_digest(report, affected, reviews, previous=None, checked_on=None):
         "sourceRecords": sorted(source_records.values(), key=lambda item: (item["dataset"], item["record"])),
         "staleReviews": sorted(stale, key=lambda item: (item["dataset"], item["record"], item["field"])),
         "httpErrors": http_errors,
+        "transportFailures": transport_failures,
+        "partialRegistry": sorted(partial_registry, key=lambda item: item["record"]),
         "challengePages": challenge_pages,
         "factsChanged": False,
     }
@@ -330,22 +343,33 @@ def render_digest(digest):
             lines.append(f"- {item['dataset']}#{item['record']} · {item['field']} · {item['date']} ({item['ageDays']} days)")
     else:
         lines.append("None.")
-    lines += ["", "## HTTP errors", ""]
-    if digest["httpErrors"]:
-        for finding in digest["httpErrors"]:
-            status = f"HTTP {finding['status']}" if finding["status"] is not None else "no HTTP status"
+    for heading, findings in (
+        ("HTTP errors", digest["httpErrors"]),
+        ("No HTTP response (not evidence of a missing page)", digest["transportFailures"]),
+        ("Challenge pages", digest["challengePages"]),
+    ):
+        lines += ["", f"## {heading}", ""]
+        if not findings:
+            lines.append("None.")
+        for finding in findings:
+            code = finding["status"]
+            status = f"HTTP {code}" if code is not None else "no HTTP status"
+            if heading == "HTTP errors":
+                if 500 <= code < 600:
+                    status += "; server error, recheck before replacing"
+                elif code in (404, 410):
+                    status += "; review the cited page or a primary-source successor"
             records = ", ".join(sorted({f"{r['dataset']}#{r['record']}" for r in finding["records"]})) or "no affected record linked"
             lines.append(f"- {finding['url']} — {finding['availability']} ({status}) · affected: {records}")
-    else:
-        lines.append("None.")
-    lines += ["", "## Challenge pages", ""]
-    if digest["challengePages"]:
-        for finding in digest["challengePages"]:
-            status = f"HTTP {finding['status']}" if finding["status"] is not None else "no HTTP status"
-            records = ", ".join(sorted({f"{r['dataset']}#{r['record']}" for r in finding["records"]})) or "no affected record linked"
-            lines.append(f"- {finding['url']} — {finding['availability']} ({status}) · affected: {records}")
-    else:
-        lines.append("None.")
+
+    lines += ["", "## Registry entries still awaiting content review", "",
+              "A responding URL can still be partial. This queue never changes a source’s review status.", ""]
+    if not digest["partialRegistry"]:
+        lines.append("None in the checked URLs.")
+    for row in digest["partialRegistry"]:
+        code = row["status"]
+        status = f"HTTP {code}" if code is not None else "no HTTP status"
+        lines.append(f"- {row['record']} · {row['availability']} ({status}) · {row['url']}")
     lines += ["", "## Notice", "", digest["notice"], ""]
     return "\n".join(lines)
 

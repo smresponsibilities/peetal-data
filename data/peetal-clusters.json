@@ -204,10 +204,10 @@
           "sourceId": "india-handicrafts-swamimalai",
           "url": "https://handicrafts.nic.in/crafts/All_Crafts/Craft_Categories/Metal/Bronze_Metal/Swamimalai_Bronze_Icons/SwamimalaiBronzeWebPage.html",
           "title": "Development Commissioner for Handicrafts: Swamimalai Bronze Icons",
-          "checkedAt": "2026-11-24",
-          "accessStatus": "partial",
-          "supports": "Existing official craft-page reference; its substantive content could not be read during this audit.",
-          "limitations": "No craft technique, current maker, product, registration or safety claim was verified from this page."
+          "checkedAt": "2027-01-01",
+          "accessStatus": "content-reviewed",
+          "supports": "The craft description explains the lost-wax sequence: the wax model is enclosed in clay, the wax is removed and the cast icon is finished by hand.",
+          "limitations": "Process description only. Do not infer an alloy recipe, geographic registration, maker authorization or the material of a particular icon from this page."
         },
         {
           "sourceId": "india-tn-tourism-swamimalai-bronze",
