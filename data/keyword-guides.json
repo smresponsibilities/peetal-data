@@ -1593,7 +1593,7 @@
   {
     "slug": "split-metalware-order-between-two-addresses",
     "title": "Split a Metalware Order Between Two Addresses | BuyPeetal",
-    "description": "Write a split-delivery packing list for brass thali sets. Reconcile cartons, loose pieces and missing bowls without counting the order twice.",
+    "description": "Split a brass thali order across two addresses. Request separate delivery quotes, label cartons, and reconcile missing pieces without counting the order twice.",
     "h1": "One thali order, two delivery addresses: write the carton list first",
     "focusProse": "You bought 24 thali sets. Sixteen are going to one kitchen and eight to another. “24 sets dispatched” tells neither kitchen what should be at its door.",
     "prose": "Start with the set that both sides approved, in pieces. If it contains one plate, two bowls and one spoon, 24 sets means 24 plates, 48 bowls and 24 spoons. Add the quantities for the two destinations before the supplier packs them. Set out whether loose spares are replacements or extras. A bag of spare spoons cannot make up for a missing bowl.",
@@ -1628,6 +1628,10 @@
       {
         "question": "Do we need barcodes for three cartons?",
         "answer": "Ask the receiving sites what they require. A clear carton reference can work for a small agreed handover. If the recipient uses GS1 logistics labels, follow its label requirements rather than inventing a barcode."
+      },
+      {
+        "question": "Can I estimate two delivery charges from one quote?",
+        "answer": "Not reliably. Ask for the packed weight and outside dimensions of each carton, then get a separate quote for each destination postcode using the same service and extras. For example, if A’s freight is quoted and B’s is not, keep the delivered total pending. Do not divide the original single-address quote by the number of sets."
       }
     ],
     "sourcingLinks": [
@@ -1650,8 +1654,18 @@
         "url": "https://ref.gs1.org/guidelines/logistic-label/",
         "title": "GS1 Logistic Label Guideline",
         "desc": "For receivers that use GS1 labels: the SSCC identifies a logistics unit. The A1 and B1 examples here are local references, not GS1 identifiers."
+      },
+      {
+        "url": "https://www.indiapost.gov.in/calculate-postage",
+        "title": "India Post postage calculator",
+        "desc": "Shows the origin, destination and parcel details requested for a postal estimate. It is not the supplier’s confirmed delivery price."
+      },
+      {
+        "url": "/guides/compare-metalware-supplier-quotes/",
+        "title": "Compare the total delivered cost",
+        "desc": "Compare the two drops together only once both charges and any extras are confirmed."
       }
     ],
-    "lastModified": "2026-12-27"
+    "lastModified": "2027-01-01"
   }
 ]
