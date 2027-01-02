@@ -1002,33 +1002,28 @@
       "categories": [
         "silverwork"
       ],
-      "focus": "Silver craft and filigree",
-      "summary": "Kotagede in the Special Region of Yogyakarta is the historic capital of the Mataram Sultanate (16th century) and the center of Javanese fine silver and brass repoussé (kerajinan perak). Artisans hammer and chase floral lotus and batiking motifs into sheets anchored on tree-resin beds (jabung). Protected by Dinas Kebudayaan DIY (Cultural Office of Yogyakarta) and the Ministry of Tourism & Creative Economy (Kemenparekraf).",
-      "process": "Silver craft and filigree described by the tourism source.",
+      "focus": "Hand-worked silver in Kotagede",
+      "summary": "Yogyakarta’s city culture office traces silverworking in Kotagede from household objects to commissions for the royal court. Its account describes silver jewellery, coins and household pieces. The place name alone does not identify the maker or tell you how much silver is in an item.",
+      "process": "Hand-working is documented; ask the maker which parts of the particular piece are cast, soldered or shaped by hand.",
       "products": [
-        "Silver tea sets",
-        "Silver jewelry",
-        "Filigree brooches"
+        "Silver jewellery",
+        "Household silverwork"
       ],
       "questions": [
-        "Ask whether components are cast, fabricated or worked as filigree.",
-        "For a tea set, obtain documentation for intended food contact and any interior finish."
+        "Which parts are solid silver, plated or made from another metal? Ask for the material description in writing.",
+        "For a vessel intended for drinks, ask which surface touches the drink and what evidence covers that finish."
       ],
       "sources": [
         {
-          "url": "https://budaya.jogjaprov.go.id/",
-          "title": "Dinas Kebudayaan DIY: Warisan Kerajinan Perak Kotagede"
-        },
-        {
-          "url": "https://www.indonesia.travel/",
-          "title": "Wonderful Indonesia: Kotagede Silver and Brass Heritage"
-        },
-        {
-          "url": "https://kemenparekraf.go.id/",
-          "title": "Kemenparekraf: Sentra Kerajinan Logam Kotagede"
+          "url": "https://kebudayaan.jogjakota.go.id/page/index/kerajinan-perak-kotagede",
+          "title": "Yogyakarta City Culture Office: Kerajinan Perak Kotagede",
+          "accessStatus": "content-reviewed",
+          "checkedAt": "2027-01-01",
+          "supports": "Local account of Kotagede silverworking, its historic royal customers and the objects made.",
+          "limitations": "Cultural documentation does not establish the metal content, food-contact suitability or origin of an individual item."
         }
       ],
-      "reviewed": "2026-10-19"
+      "reviewed": "2027-01-01"
     },
     {
       "slug": "bidar",
@@ -2225,36 +2220,37 @@
       "locality": "Special Region of Yogyakarta",
       "kind": "Living craft tradition",
       "categories": [
-        "hardware",
-        "dining"
+        "hardware"
       ],
-      "focus": "Forged bronze gamelan gong and metalcraft",
-      "summary": "Yogyakarta is the heart of Javanese gamelan metallurgy, inscribed in 2021 on the UNESCO Representative List of the Intangible Cultural Heritage of Humanity (01607). Master gong-makers (empu) heat high-tin bronze ingots (gangsa, strictly 10 parts copper to 3 parts tin) over charcoal bellows hearths, rhythmically sledgehammering glowing bronze into resonant kettle-gongs (bonang) and suspended gongs (gong ageng).",
-      "process": "Heavy open-hearth hammer forging of bronze ingots and acoustic pitch tuning.",
+      "focus": "Gamelan gongs from Bantul, Yogyakarta",
+      "summary": "Bantul Regency documented a gong made by a Bangunjiwo gamelan maker for its 2008 exhibition. That is local evidence of gong-making. UNESCO’s 2021 inscription concerns the Indonesian gamelan tradition, not a particular workshop, alloy or product.",
+      "process": "The local account identifies the maker and the exhibition gong, not its alloy recipe or a standard method for every gong.",
       "products": [
-        "Gamelan bronze gongs",
-        "Ceremonial cymbals",
-        "Cast metal fittings"
+        "Gamelan gongs"
       ],
       "questions": [
-        "Confirm bronze alloy ratio and verify acoustic pitch stability.",
-        "Check forged wall thickness and inspect for structural microfractures."
+        "Which workshop made this instrument, and what metal does it use?",
+        "If it must fit an existing ensemble, ask for its dimensions and a recording against your reference pitch."
       ],
       "sources": [
         {
-          "url": "https://ich.unesco.org/en/RL/gamelan-01607",
-          "title": "UNESCO: Gamelan Intangible Cultural Heritage of Humanity"
+          "url": "https://bantulkab.go.id/berita/detail/247.html",
+          "title": "Bantul Regency: the gong made for the 2008 Bantul Expo",
+          "accessStatus": "content-reviewed",
+          "checkedAt": "2027-01-01",
+          "supports": "Documents one exhibition gong and the maker from Bangunjiwo, Bantul.",
+          "limitations": "A dated record, not a directory of active suppliers or proof of alloy or tuning."
         },
         {
-          "url": "https://budaya.jogjaprov.go.id/",
-          "title": "Dinas Kebudayaan DIY: Sentra Pembuatan Gamelan Yogyakarta"
-        },
-        {
-          "url": "https://jogjakota.go.id/",
-          "title": "Pemerintah Kota Yogyakarta: Warisan Metalurgi Gamelan"
+          "url": "https://www.unesco.org/en/articles/gamelan-another-indonesian-tradition-unesco-representative-list-intangible-cultural-heritage",
+          "title": "UNESCO: Gamelan joins the Representative List",
+          "accessStatus": "content-reviewed",
+          "checkedAt": "2027-01-01",
+          "supports": "The 2021 inscription concerns Indonesian gamelan; gongs are part of the ensemble.",
+          "limitations": "Not a designation of a Yogyakarta product or an endorsement of a supplier."
         }
       ],
-      "reviewed": "2026-10-19"
+      "reviewed": "2027-01-01"
     },
     {
       "slug": "phuoc-kieu",
@@ -3003,33 +2999,37 @@
       "categories": [
         "sculpture"
       ],
-      "focus": "Hojalata traditional pierced and painted tin craft",
-      "summary": "Oaxaca de Juárez (UNESCO World Heritage Site 415) is renowned for traditional tinplate repoussé (hojalatería artística) and forged ironwork. Artisans hand-cut sheets of tinplate, punch embossed religious figures, mirror frames, and multi-pointed Christmas stars (estrellas de hojalata), finishing them with vibrant aniline lacquers. Documented by the Instituto Oaxaqueño de las Artesanías (IOA).",
-      "process": "Chisel punching, manual embossing, solder jointing, and aniline lacquering.",
+      "focus": "Hojalata: cut and embossed tinplate",
+      "summary": "Mexico’s cultural inventory records tinplate work in Oaxaca de Juárez, including frames, lamps and ornaments. Pieces can be left unpainted or coloured. The National Museum of Popular Cultures documents one example from Oaxaca: a painted sun with pierced and incised details.",
+      "process": "Makers cut sheet metal, emboss some designs and solder parts together. A finish described for one object is not a specification for the next.",
       "products": [
-        "Embossed tin mirrors",
-        "Sacred hearts (milagros)",
-        "Pierced tin lanterns"
+        "Tinplate frames",
+        "Lamps",
+        "Painted ornaments"
       ],
       "questions": [
-        "Ask whether frames are solid tinplate or lightweight aluminum foil.",
-        "Inspect solder seams on hanging mirrors to ensure load-bearing stability."
+        "Is this piece unpainted, lacquered or finished another way? Ask how to clean it.",
+        "For a hanging frame or lamp, ask for the mounting dimensions and a photo of the back before ordering."
       ],
       "sources": [
         {
-          "url": "https://whc.unesco.org/en/list/415",
-          "title": "UNESCO World Heritage: Historic Centre of Oaxaca"
+          "url": "https://sic.cultura.gob.mx/ficha.php?table=artepmex&table_id=42",
+          "title": "Mexico, Secretaría de Cultura: Figuras de hojalata",
+          "accessStatus": "content-reviewed",
+          "checkedAt": "2027-01-01",
+          "supports": "Names Oaxaca de Juárez and documents common forms, sheet-metal cutting, embossing, joining and finishes.",
+          "limitations": "Documents the tradition, not the composition or safety of any item offered for sale."
         },
         {
-          "url": "https://www.oaxaca.gob.mx/ioa/",
-          "title": "Instituto Oaxaqueño de las Artesanías: Hojalatería Artística"
-        },
-        {
-          "url": "https://www.gob.mx/fonart",
-          "title": "FONART: Artesanías Tradicionales de Oaxaca"
+          "url": "https://mncp.cultura.gob.mx/obras-2/sol-de-hojalata/",
+          "title": "Museo Nacional de Culturas Populares: Sol de hojalata",
+          "accessStatus": "content-reviewed",
+          "checkedAt": "2027-01-01",
+          "supports": "Collection record for a single painted tinplate sun from Oaxaca, including its recorded techniques.",
+          "limitations": "The state-level attribution of this object is not maker or town attribution for another piece."
         }
       ],
-      "reviewed": "2026-10-19"
+      "reviewed": "2027-01-01"
     },
     {
       "slug": "san-cristobal",

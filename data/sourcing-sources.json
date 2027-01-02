@@ -87,10 +87,10 @@
         "gifting"
       ],
       "sourceType": "government",
-      "checkedAt": "2026-11-18",
-      "accessStatus": "partial",
-      "supports": "Official parcel declaration entry point, identified by search and cached page access.",
-      "limitations": "Live reader encountered an access challenge and a later fetch returned 403. Detailed current rules were not reviewed; open official guidance manually."
+      "checkedAt": "2027-01-01",
+      "accessStatus": "content-reviewed",
+      "supports": "For a private parcel that needs declaring, Finnish Customs explains where the recipient starts after the carrier’s arrival notice and why the contents and value matter.",
+      "limitations": "Private parcels only. The page separates business clearance. No declaration filed, charge estimated or delivery time verified."
     },
     {
       "id": "is-imports",
@@ -481,7 +481,7 @@
       "id": "ca-mail",
       "title": "Importing by mail",
       "publisher": "Canada Border Services Agency",
-      "url": "https://cbsa-asfc.gc.ca/import/personal-personnel/postal-postale-eng.html",
+      "url": "https://www.cbsa-asfc.gc.ca/import/personal-personnel/postal-postale-eng.html",
       "countries": [
         "Canada"
       ],
@@ -490,10 +490,10 @@
         "gifting"
       ],
       "sourceType": "government",
-      "checkedAt": "2026-11-18",
-      "accessStatus": "partial",
-      "supports": "Official postal-import guidance identified by search.",
-      "limitations": "Direct reading timed out. Detailed content remains unreviewed; use official current guidance and distinguish mail from courier shipments."
+      "checkedAt": "2027-01-01",
+      "accessStatus": "content-reviewed",
+      "supports": "CBSA explains the sender’s customs declaration and how international mail presented by Canada Post is screened.",
+      "limitations": "Postal mail, not private courier brokerage. No shipment, tariff classification, duty amount or clearance time was verified."
     },
     {
       "id": "ch-online",
@@ -1147,10 +1147,10 @@
       "countries": ["India"],
       "topics": ["craft-history", "provenance"],
       "sourceType": "government",
-      "checkedAt": "2026-11-24",
-      "accessStatus": "partial",
-      "supports": "Official craft-page reference was opened, but its substantive content could not be read in this review.",
-      "limitations": "No craft technique, current maker, product, registration or safety claim was verified from this page."
+      "checkedAt": "2027-01-01",
+      "accessStatus": "content-reviewed",
+      "supports": "The craft description explains the lost-wax sequence: the wax model is enclosed in clay, the wax is removed and the cast icon is finished by hand.",
+      "limitations": "Process description only. Do not infer an alloy recipe, geographic registration, maker authorization or the material of a particular icon from this page."
     },
     {
       "id": "india-handicrafts-nachiarkoil",
