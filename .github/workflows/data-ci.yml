@@ -2,7 +2,7 @@ name: Peetal data CI
 
 on:
   push:
-    branches: [main]
+    branches: [main, integration/moonshot]
   pull_request:
     branches: [main]
   workflow_dispatch:
